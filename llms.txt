@@ -77,6 +77,7 @@ No. La Declaración de la Renta se presupuesta aparte desde 65 EUR + IVA, según
 - [Gastos deducibles de autónomos](https://clavia.es/blog/gastos-deducibles-autonomos-2026)
 - [Cuánto cuesta ser autónomo](https://clavia.es/blog/cuanto-cuesta-ser-autonomo-2026)
 - [Verifactu y facturación](https://clavia.es/blog/verifactu-factura-electronica-autonomos)
+- [VeriFactu: ¿aplazamiento a 2028?](https://clavia.es/blog/verifactu-aplazamiento-octubre-2028-que-dice-el-boe): el 5 de octubre de 2026 Hacienda anunció su previsión de aplazar VeriFactu a octubre de 2028, pero no está publicado en el BOE; las fechas vigentes siguen siendo el 1 de enero y el 1 de julio de 2027
 - [De autónomo a SL: cuándo compensa (2026)](https://clavia.es/blog/autonomo-a-sociedad-limitada-cuando-compensa-2026): comparativa IS 19%/21% vs IRPF con 3 escenarios de retención, cuota societaria 2026 y mito de los 60.000€
 - [Regularización anual de cuotas de autónomos: cómo revisar la resolución](https://clavia.es/blog/regularizacion-cuotas-autonomos-2026-que-hacer): qué comprobar en una resolución de regularización RETA, plazos de pago y devolución, y qué hacer si no se está de acuerdo
 - [Vinted, Wallapop y TikTok Shop: cuándo tributa y cuándo darte de alta](https://clavia.es/blog/vinted-wallapop-tiktok-shop-dac7-autonomos-2026): DAC7 y Modelo 238, umbral de exclusión informativa (menos de 30 ventas y no superar 2.000€), venta ocasional vs. actividad económica
