@@ -130,7 +130,7 @@ nav.nav-dark:not(.stuck) .ham span{background:#fff!important}
 </div>
 <div class="legal-hero">
   <h1>Política de Privacidad</h1>
-  <p>Última actualización: octubre 2026</p>
+  <p>Última actualización: noviembre 2026</p>
 </div>
 <div class="legal-body">
 
@@ -160,7 +160,7 @@ nav.nav-dark:not(.stuck) .ham span{background:#fff!important}
 <ul>
   <li><strong>Base jurídica:</strong> Ejecución del contrato (art. 6.1.b RGPD) y obligación legal (art. 6.1.c RGPD) para los plazos de conservación documental</li>
           <li><strong>Conservación:</strong> Durante la vigencia del contrato y posteriormente: 6 años conforme al Código de Comercio (art. 30), 4 años conforme a la Ley General Tributaria (art. 66), y 5 años conforme a la normativa de prevención del blanqueo de capitales cuando sea aplicable</li>
-          <li><strong>Encargados del tratamiento:</strong> Google LLC (Google Drive, almacenamiento de documentación), GoCardless Ltd. (domiciliación SEPA), Stripe Inc. (pagos puntuales)</li>
+          <li><strong>Encargados del tratamiento:</strong> Google LLC (Google Drive, solo documentación histórica no migrada), Supabase Inc. (base de datos y autenticación, región UE), Cloudflare, Inc. (Worker, Pages y almacenamiento R2 en la UE), Resend, Inc. (correo transaccional), GoCardless Ltd. (domiciliación SEPA) y Stripe Inc. (pagos puntuales)</li>
 </ul>
 
 <p><strong>2.3 Comunicaciones comerciales</strong></p>
@@ -181,12 +181,30 @@ nav.nav-dark:not(.stuck) .ham span{background:#fff!important}
           <li><strong>Derecho a retirar el consentimiento:</strong> Puedes rechazar estas cookies en cualquier momento desde el aviso de cookies del sitio web.</li>
 </ul>
 
+<p><strong>2.5 Portal del cliente (portal.clavia.es)</strong></p>
+<p>Si eres cliente y usas el portal, tratamos los datos necesarios para prestarte el servicio digital: datos identificativos y de contacto, documentos que subes (facturas, justificantes, liquidaciones), datos de tu contabilidad (facturas emitidas y recibidas, asientos, impuestos), datos de tus modelos fiscales y, solo si decides conectar tu banco, los movimientos bancarios que autorices. La finalidad es organizar tu documentación, calcular tus modelos, permitir la revisión por Clavia y publicarte la información que te corresponde.</p>
+<ul>
+  <li><strong>Base jurídica:</strong> ejecución del contrato (art. 6.1.b RGPD) y obligación legal contable y fiscal (art. 6.1.c RGPD)</li>
+  <li><strong>Conservación:</strong> durante la relación y los plazos legales del apartado 2.2. Los documentos originales se conservan en almacenamiento privado; el borrado se atiende cuando no exista obligación legal de conservación</li>
+  <li><strong>Encargados del tratamiento:</strong> Supabase Inc. (autenticación, base de datos y registro de actividad, región UE), Cloudflare, Inc. (Worker, Pages y R2 con jurisdicción UE), Resend, Inc. (correo de acceso y recuperación), Synci (conexión bancaria de solo lectura, solo si la activas), OpenRouter (lectura automática de facturas con endpoint UE y retención cero, solo si subes un documento) y Stripe/GoCardless (cobro de cuotas)</li>
+  <li><strong>Datos bancarios:</strong> no almacenamos tus claves bancarias. La conexión se realiza mediante el proveedor autorizado y puedes revocarla; los movimientos se guardan para conciliar tu contabilidad</li>
+  <li><strong>Decisiones automatizadas:</strong> la lectura automática de facturas propone datos y puede contabilizar solo cuando no hay dudas; queda marcada para revisión humana y nunca adopta por sí sola una decisión con efectos jurídicos sobre ti</li>
+</ul>
+
+<p><strong>2.6 Notas, recordatorios y soporte</strong></p>
+<p>Las notas, recordatorios y conversaciones con el asistente son datos privados de cada usuario y no se comparten con otros clientes. Los tickets de soporte los ve únicamente el personal autorizado de Clavia. Conservación: mientras la cuenta esté activa y, después, el tiempo necesario para atender responsabilidades. Puedes solicitar su borrado.</p>
+
 <h2>3. Transferencias internacionales de datos</h2>
 <p>Algunos de nuestros encargados del tratamiento tienen su sede fuera del Espacio Económico Europeo (EEE). Las garantías aplicables son las siguientes:</p>
 <ul>
   <li><strong>Google LLC (EEUU):</strong> Transferencia amparada por la Decisión de adecuación de la Comisión Europea sobre el Marco de Privacidad de Datos UE-EE.UU. (Data Privacy Framework, julio 2023).</li>
+  <li><strong>Supabase Inc.:</strong> proyecto alojado en la región <code>eu-central-1</code> (Frankfurt). No se prevé transferencia fuera del EEE para la base de datos.</li>
+  <li><strong>Cloudflare, Inc.:</strong> Worker y Pages en la red global; el bucket R2 de documentos de clientes tiene jurisdicción UE. Cuando exista transferencia, se aplican las cláusulas contractuales tipo.</li>
+  <li><strong>OpenRouter (lectura de facturas):</strong> endpoint <code>eu.openrouter.ai</code>, retención cero, sin recogida de datos y sin proveedores de reserva. Si el proveedor implicara una transferencia, se ampara en cláusulas contractuales tipo.</li>
+  <li><strong>Resend, Inc. (EEUU):</strong> correo transaccional; cláusulas contractuales tipo y configuración de retención mínima.</li>
           <li><strong>Cloudflare, Inc. y Resend, Inc. (EEUU):</strong> Cuando exista una transferencia internacional, se aplicarán las garantías exigibles conforme al RGPD, incluidas en su caso las cláusulas contractuales tipo de la Comisión Europea.</li>
           <li><strong>Stripe Inc. (EEUU):</strong> Transferencia amparada por el Data Privacy Framework.</li>
+  <li><strong>Synci:</strong> proveedor de conexión bancaria; solo se activa si el cliente lo solicita y con su consentimiento.</li>
 
           <li><strong>GoCardless Ltd. (Reino Unido):</strong> Transferencia amparada por la Decisión de adecuación de la Comisión Europea para el Reino Unido (junio 2021).</li>
 </ul>
@@ -214,12 +232,15 @@ nav.nav-dark:not(.stuck) .ham span{background:#fff!important}
 <p>Si consideras que el tratamiento de tus datos no se ajusta a la normativa vigente, tienes derecho a presentar una reclamación ante la <strong>Agencia Española de Protección de Datos (AEPD)</strong>, autoridad de control competente, a través de <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>.</p>
 
 <h2>6. Decisiones automatizadas y elaboración de perfiles</h2>
-<p>Clavia no realiza ningún tipo de decisión automatizada ni elaboración de perfiles que produzca efectos jurídicos o afecte significativamente a los interesados.</p>
+<p>Clavia no realiza elaboración de perfiles ni decisiones automatizadas que produzcan efectos jurídicos o afecten significativamente a los interesados. La lectura automática de facturas es una ayuda: los datos quedan sujetos a revisión humana y las facturas dudosas no se contabilizan solas. Los modelos fiscales se calculan con reglas deterministas y su presentación la decide y confirma una persona.</p>
 
 <h2>7. Cookies</h2>
-<p>Utilizamos cookies técnicas y, con consentimiento, tecnologías analíticas y de medición publicitaria. Puedes consultar el detalle completo en nuestra <a href="cookies.html" style="color:var(--coral)">Política de cookies</a>.</p>
+<p>La web pública utiliza cookies técnicas y, con consentimiento, tecnologías analíticas y de medición publicitaria; puedes consultar el detalle en la <a href="cookies.html" style="color:var(--coral)">Política de cookies</a>. El portal del cliente no carga cookies publicitarias ni analítica de terceros: usa almacenamiento local técnico para mantener la sesión y las preferencias de tema.</p>
 
-<h2>8. Modificaciones</h2>
+<h2>8. Condiciones del portal</h2>
+<p>El uso del portal se rige además por las <a href="portal-condiciones.html" style="color:var(--coral)">Condiciones de uso del portal del cliente</a>, que forman parte de esta información.</p>
+
+<h2>9. Modificaciones</h2>
 <p>Podemos actualizar esta política para adaptarla a cambios normativos o en nuestros servicios. La versión vigente siempre estará disponible en esta página con la fecha de última actualización. Los cambios sustanciales se notificarán por email a los clientes activos.</p>
 
 </div>
@@ -267,6 +288,7 @@ nav.nav-dark:not(.stuck) .ham span{background:#fff!important}
       <div class="fleg">
         <a href="privacidad.html">Política de privacidad</a>
         <a href="aviso-legal.html">Aviso legal</a>
+        <a href="portal-condiciones.html">Condiciones del portal</a>
         <a href="cookies.html">Política de cookies</a>
       </div>
     </div>
