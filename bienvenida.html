@@ -10,8 +10,8 @@
 <style>
 /* ── Variables ─────────────────────────────────────────────────────────── */
 :root {
-  --ink:#101828; --ink2:#3D2E26;
-  --coral:#6FC194; --coral-l:#FDF0EB; --coral-m:#F5C4B0;
+  --ink:#19392f; --ink2:#3D2E26;
+  --coral:#a85637; --coral-l:#FDF0EB; --coral-m:#F5C4B0;
   --sage:#3D9166; --sage-l:#EAF4EF; --sage-m:#A8D4BC;
   --cream:#FAF7F2; --cream2:#F3EDE4;
   --grey:#7A6A60; --grey-l:#F5F0EB; --grey-m:#DDD5CC;
@@ -92,7 +92,7 @@ a{color:inherit;text-decoration:none}
 .step-desc{font-size:13.5px;color:var(--grey);line-height:1.65}
 .step-tag{display:inline-block;font-size:10px;font-weight:700;padding:2px 8px;border-radius:100px;letter-spacing:.3px;margin-bottom:6px}
 .t-day5{background:rgba(61,145,102,.12);color:var(--sage)}
-.t-trimestral{background:rgba(111,193,148,.12);color:var(--coral)}
+.t-trimestral{background:rgba(168,86,55,.12);color:var(--coral)}
 .t-siempre{background:rgba(37,99,235,.1);color:var(--blue)}
 
 /* ── Calendar strip ─────────────────────────────────────────────────────── */
@@ -211,6 +211,7 @@ a{color:inherit;text-decoration:none}
 }
 </style>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("consent","default",localStorage.getItem("clavia_consent")==="accepted"?{analytics_storage:"granted",ad_storage:"granted",ad_user_data:"granted",ad_personalization:"granted"}:{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",wait_for_update:500});(function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-JMYYM5NKN8";document.head.appendChild(s)})();gtag("js",new Date());gtag("config","G-JMYYM5NKN8");gtag("config","AW-17976955492",{"allow_enhanced_conversions":true});</script>
+<link rel="stylesheet" href="/assets/gestoria/tema-nuevo.css">
 </head>
 <body>
 
@@ -274,7 +275,7 @@ a{color:inherit;text-decoration:none}
         <div class="step-body">
           <span class="step-tag t-day5">Día 5 de cada mes</span>
           <div class="step-title">Nos mandas las facturas del mes anterior</div>
-          <div class="step-desc">Subes al Google Drive compartido las facturas del mes anterior separadas en dos carpetas: emitidas y recibidas. Tienes hasta el día 5 del mes siguiente.</div>
+          <div class="step-desc">Subes a tu portal de cliente las facturas y justificantes del mes anterior, emitidos y recibidos. Tienes hasta el día 5 del mes siguiente.</div>
         </div>
       </div>
 
@@ -386,30 +387,21 @@ a{color:inherit;text-decoration:none}
 
     <div style="height:28px"></div>
 
-    <!-- Drive -->
+    <!-- Portal -->
     <div class="drive-box">
       <div class="drive-box-head">
         <div class="drive-box-ico">📁</div>
         <div>
           <div class="drive-box-title">Cómo mandarnos la documentación</div>
-          <div class="drive-box-sub">Google Drive compartido — sin emails con adjuntos</div>
+          <div class="drive-box-sub">Tu portal de cliente — sin emails con adjuntos</div>
         </div>
       </div>
       <div class="drive-box-body">
-        Te creamos una carpeta de Google Drive con tu nombre. Dentro encontrarás una carpeta por cada mes. Solo tienes que abrir la del mes en curso y arrastrar tus archivos — desde el ordenador o desde el móvil. Sin emails con adjuntos, sin WhatsApps con 40 PDFs.
-      </div>
-      <div class="drive-path">
-        <div class="drive-folder">📁 Tu nombre</div>
-        <span class="drive-arrow">›</span>
-        <div class="drive-folder">📂 01_Enero</div>
-        <span class="drive-arrow">›</span>
-        <div class="drive-folder">📂 02_Febrero</div>
-        <span class="drive-arrow">›</span>
-        <div class="drive-folder" style="color:var(--grey);opacity:.6">...</div>
+        Accedes a tu portal en portal.clavia.es y subes allí tus facturas, tickets y justificantes, desde el ordenador o desde el móvil. Quedan guardados en tu espacio privado y tu gestor los revisa desde allí. Sin emails con adjuntos, sin WhatsApps con 40 PDFs.
       </div>
       <div class="drive-tip">
         <span style="font-size:17px;flex-shrink:0">📱</span>
-        <span><strong>Consejo:</strong> instala Google Drive en el móvil. Puedes fotografiar un ticket y subirlo en 10 segundos desde donde estés — sin esperar a llegar a casa.</span>
+        <span><strong>Consejo:</strong> puedes fotografiar un ticket y subirlo en segundos desde donde estés, sin esperar a llegar a casa.</span>
       </div>
     </div>
   </div>
@@ -423,34 +415,20 @@ a{color:inherit;text-decoration:none}
     <div class="sec-header">
       <div class="sec-num"><span class="sec-num-badge">3</span>Acceso a Hacienda</div>
       <h2 class="sec-h2">Cómo accedemos<br>a Hacienda <em>en tu nombre</em></h2>
-      <p class="sec-lead">Para presentar tus impuestos necesitamos poder acceder a la Sede Electrónica de la AEAT. Tienes tres opciones — elige la que más cómoda te resulte, y puedes cambiar cuando quieras.</p>
+      <p class="sec-lead">Para presentar tus impuestos necesitamos poder actuar ante la Sede Electrónica de la AEAT. Lo hacemos con un apoderamiento: lo autorizas tú una sola vez.</p>
     </div>
 
-    <div class="auth-grid">
+    <div class="auth-grid" style="grid-template-columns:1fr;max-width:640px">
       <div class="auth-card rec">
-        <div class="auth-rec-badge">RECOMENDADO</div>
         <div class="auth-emoji">🔐</div>
-        <div class="auth-letter">Opción A</div>
         <div class="auth-title">Apoderamiento en la AEAT</div>
-        <div class="auth-body">Nos autorizas una sola vez en la Sede Electrónica. A partir de ahí actuamos directamente sin molestarte. Cero trabajo para ti cada trimestre.</div>
-      </div>
-      <div class="auth-card opt">
-        <div class="auth-emoji">🔑</div>
-        <div class="auth-letter">Opción B</div>
-        <div class="auth-title">Cl@ve o certificado digital</div>
-        <div class="auth-body">Cada vez que hay que presentar algo, nos facilitas acceso puntual con tu Cl@ve PIN o certificado digital. Algo más de gestión, máximo control.</div>
-      </div>
-      <div class="auth-card opt">
-        <div class="auth-emoji">📋</div>
-        <div class="auth-letter">Opción C</div>
-        <div class="auth-title">Tú presentas el borrador</div>
-        <div class="auth-body">Nosotros preparamos todo y te mandamos el borrador listo para presentar. Tú lo revisas y lo presentas con tus propias credenciales.</div>
+        <div class="auth-body">Nos autorizas una sola vez, online, en la Sede Electrónica de la AEAT con tu Cl@ve o certificado digital. A partir de ahí podemos actuar en los trámites acordados sin pedirte claves cada trimestre. Te enviamos las instrucciones por escrito.</div>
       </div>
     </div>
 
     <div class="auth-note">
       <span style="font-size:18px;flex-shrink:0">💡</span>
-      <span>Si no sabes cuál elegir, te recomendamos la <strong>Opción A</strong> — es la más cómoda y la que usan la mayoría de nuestros clientes. El proceso dura menos de 5 minutos y te guiamos paso a paso cuando llegue el momento.</span>
+      <span>El apoderamiento no es un acceso libre a tu vida fiscal: es una autorización concreta para los trámites tributarios que correspondan a tu servicio.</span>
     </div>
   </div>
 </section>
@@ -463,15 +441,15 @@ a{color:inherit;text-decoration:none}
     <div class="sec-header">
       <div class="sec-num"><span class="sec-num-badge">4</span>Tus pagos</div>
       <h2 class="sec-h2">Automático y<br><em>sin sorpresas</em></h2>
-      <p class="sec-lead">Domicilias el pago una sola vez y ya no tienes que pensar en ello. Cada mes recibes tu factura con el desglose de IVA.</p>
+      <p class="sec-lead">Configuras el pago una sola vez y ya no tienes que pensar en ello. Cada mes recibes tu factura con el desglose de IVA.</p>
     </div>
 
     <div class="pay-grid">
       <div class="pay-card">
         <div class="pay-card-ico">💳</div>
         <div class="pay-card-label">Forma de pago</div>
-        <div class="pay-card-value">GoCardless o Stripe</div>
-        <div class="pay-card-body">Recibes una invitación por email para configurar la domiciliación SEPA desde GoCardless — sin compartir tu IBAN directamente. Si prefieres pagar con tarjeta, también puedes hacerlo a través de Stripe.</div>
+        <div class="pay-card-value">Stripe</div>
+        <div class="pay-card-body">Recibes un enlace por email para configurar el pago con Stripe. Clavia no ve los datos completos de tu medio de pago.</div>
       </div>
       <div class="pay-card">
         <div class="pay-card-ico">📅</div>
@@ -506,13 +484,13 @@ a{color:inherit;text-decoration:none}
       <tbody>
         <tr>
           <td class="plan-name">Completo</td>
-          <td class="plan-price-cell">54,95 € <span style="font-size:11px;color:var(--grey);font-weight:400">+ IVA</span></td>
-          <td style="font-size:12.5px;color:var(--grey)">303 · 130 · 111 · 115 · 349 · Anuales habituales · 1 epígrafe · Hasta 75 facturas/trimestre · Atención directa y personalizada de tu gestor</td>
+          <td class="plan-price-cell">49 € <span style="font-size:11px;color:var(--grey);font-weight:400">+ IVA</span></td>
+          <td style="font-size:12.5px;color:var(--grey)">Portal y asesor personal · Modelos aplicables · Hasta 75 documentos gestionados/trimestre en total entre facturas emitidas y recibidas, tickets y rectificativas; duplicados no cuentan</td>
         </tr>
         <tr>
           <td class="plan-name">Premium</td>
-          <td class="plan-price-cell">74,95 € <span style="font-size:11px;color:var(--grey);font-weight:400">+ IVA</span></td>
-          <td style="font-size:12.5px;color:var(--grey)">Todo lo anterior · Hasta 2 epígrafes · De 76 a 150 facturas/trimestre · Modelo 369 OSS cuando proceda · Consultas y previsión fiscal trimestral por escrito</td>
+          <td class="plan-price-cell">64 € <span style="font-size:11px;color:var(--grey);font-weight:400">+ IVA</span></td>
+          <td style="font-size:12.5px;color:var(--grey)">Portal y asesor personal · Modelos aplicables · Liquidaciones y cobros agrupados complejos con volumen y tareas definidos en una propuesta individual antes de firmar</td>
         </tr>
       </tbody>
     </table>
@@ -545,21 +523,21 @@ a{color:inherit;text-decoration:none}
         <span class="check-ico">✅</span>
         <div class="check-body">
           <div class="check-title">Pago configurado</div>
-          <div class="check-desc">Te hemos enviado la invitación de GoCardless para la domiciliación SEPA. Si prefieres tarjeta, usa el enlace de Stripe que encontrarás en ese mismo email.</div>
+          <div class="check-desc">Te hemos enviado por email el enlace de Stripe para configurar el pago de tu cuota.</div>
         </div>
       </div>
       <div class="check-item">
         <span class="check-ico">📁</span>
         <div class="check-body">
-          <div class="check-title">Acepta la invitación de Google Drive</div>
-          <div class="check-desc">Te llegará un email de Google. Al aceptarlo tienes tu carpeta lista para subir facturas desde el primer momento.</div>
+          <div class="check-title">Accede a tu portal de cliente</div>
+          <div class="check-desc">Entra en portal.clavia.es con tu cuenta. Desde el primer momento puedes subir facturas y justificantes.</div>
         </div>
       </div>
       <div class="check-item">
         <span class="check-ico">🔐</span>
         <div class="check-body">
-          <div class="check-title">Cuéntanos qué método prefieres para Hacienda</div>
-          <div class="check-desc">Apoderamiento, Cl@ve o que tú presentes el borrador. Si no sabes cuál elegir, te explicamos las ventajas de cada uno sin compromiso.</div>
+          <div class="check-title">Autoriza a Clavia en la AEAT</div>
+          <div class="check-desc">Haz el apoderamiento una sola vez en la Sede Electrónica de la AEAT. Te enviamos las instrucciones por escrito.</div>
         </div>
       </div>
       <div class="check-item">

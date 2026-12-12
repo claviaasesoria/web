@@ -16,7 +16,7 @@
 <meta name="twitter:title" content="Gestoría Online para Autónomos en España · Clavia">
 <meta name="twitter:description" content="Gestoría online para autónomos en España: IVA, IRPF, retenciones e intracomunitarias con precios y alcance claros.">
 <meta name="twitter:image" content="https://clavia.es/social.png">
-<meta name="description" content="Gestoría online para autónomos en España: IVA, IRPF, retenciones e intracomunitarias desde 54,95 € + IVA al mes, sin permanencia.">
+<meta name="description" content="Gestoría online para autónomos en España: IVA, IRPF, retenciones e intracomunitarias desde 49 € + IVA al mes, sin permanencia.">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20260823-2">
 <link rel="apple-touch-icon" href="/assets/favicon.svg?v=20260823-2">
 <link rel="preload" href="/fonts/6NU78FyLNQOQZAnv9bYEvDiIdE9Ea92uemAk_WBq8U_9v0c2Wa0KxCFTeP2Xz5fU8w.woff2" as="font" type="font/woff2" crossorigin>
@@ -320,15 +320,45 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
   .fbot{flex-direction:column;text-align:center}.orb{width:400px;height:400px;top:-60px;right:-100px}
   .puntual-grid{grid-template-columns:1fr}
 }
+
+/* VÍDEO PORTAL (gestoría) */
+.pvideo{padding:0 0 100px}
+.pvideo-grid{display:grid;grid-template-columns:.8fr 1.7fr;gap:48px;align-items:center}
+.pvideo .section-header{margin-bottom:0}
+.pvideo-list{list-style:none;margin-top:22px;display:flex;flex-direction:column;gap:10px;font-size:15px;color:var(--ink2)}
+.pvideo-list li{display:flex;gap:10px}
+.pvideo-list li::before{content:'✓';color:var(--sage);font-weight:800}
+.pvideo-frame{background:#0b1220;border-radius:24px;padding:10px;box-shadow:0 2px 4px rgba(16,24,40,.04),0 32px 64px -16px rgba(16,24,40,.28)}
+.pvideo-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:15px;background:#0b1220}
+.pvideo-note{margin-top:12px;font-size:12.5px;color:var(--grey)}
+.pvideo details{margin-top:14px;font-size:14px;color:var(--ink2)}
+.pvideo summary{cursor:pointer;font-weight:600;color:var(--forest2)}
+.pvideo details ol{margin:10px 0 0 18px;display:flex;flex-direction:column;gap:6px}
+@media(max-width:900px){.pvideo-grid{grid-template-columns:1fr;gap:28px}}
 </style>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',localStorage.getItem('clavia_consent')==='accepted'?{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'}:{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-JMYYM5NKN8';document.head.appendChild(s)})();gtag('js',new Date());gtag('config','G-JMYYM5NKN8');gtag('config','AW-17976955492',{'allow_enhanced_conversions':true});gtag('config','AW-18046267747')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://clavia.es/#video-portal",
+  "name": "Clavia en 36 segundos: tu gestoría online y tu portal de cliente",
+  "description": "Cómo trabaja Clavia: subes la foto de tus facturas, la IA lee los datos y tu gestor los revisa, la contabilidad queda al día, el gestor prepara y presenta tus modelos 303 y 130 y tú lo ves todo en tu portal. Capturas reales del portal con datos ficticios.",
+  "thumbnailUrl": ["https://clavia.es/assets/gestoria/clavia-gestoria-demo-poster.jpg"],
+  "uploadDate": "2026-12-03",
+  "duration": "PT36S",
+  "contentUrl": "https://clavia.es/assets/gestoria/clavia-gestoria-demo.mp4",
+  "inLanguage": "es-ES",
+  "publisher": {"@id": "https://clavia.es/#organization"}
+}
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "AccountingService",
   "@id": "https://clavia.es/#organization",
   "name": "Clavia",
-  "description": "Gestoría fiscal y contable online para autónomos en el territorio fiscal común español. IVA, IRPF, retenciones e intracomunitarias desde 54,95 € + IVA al mes, sin permanencia. Con sede en Valencia, atendemos digitalmente en toda España dentro de ese ámbito.",
+  "description": "Gestoría fiscal y contable online para autónomos en el territorio fiscal común español. IVA, IRPF, retenciones e intracomunitarias desde 49 € + IVA al mes, sin permanencia. Con sede en Valencia, atendemos digitalmente en toda España dentro de ese ámbito.",
   "url": "https://clavia.es",
   "logo": "https://clavia.es/favicon.svg",
   "email": "info@clavia.es",
@@ -346,7 +376,7 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
     {"@type": "City", "name": "Massamagrell"}
   ],
   "serviceType": ["Gestoría fiscal", "Gestoría online autónomos", "Contabilidad para autónomos", "Declaración de IVA", "Declaración de IRPF", "Declaración de la Renta", "Asesoría fiscal autónomos"],
-  "priceRange": "54,95€–74,95€ + IVA/mes",
+  "priceRange": "49€–64€ + IVA/mes",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Valencia",
@@ -390,8 +420,8 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
   "@type": "OfferCatalog",
   "name": "Planes de gestoría online para autónomos",
   "itemListElement": [
-    {"@type": "Offer", "name": "Plan Completo", "price": "54.95", "priceCurrency": "EUR", "description": "1 epígrafe, hasta 75 facturas por trimestre, modelos 303, 130, 111, 115 y 349, y anuales cuando proceda. IVA no incluido.", "url": "https://clavia.es/#precios"},
-    {"@type": "Offer", "name": "Plan Premium", "price": "74.95", "priceCurrency": "EUR", "description": "Todo el Plan Completo, hasta 2 epígrafes, de 76 a 150 facturas por trimestre, modelo 369 OSS cuando proceda, consultas personalizadas y previsión trimestral escrita. IVA no incluido.", "url": "https://clavia.es/#precios"}
+    {"@type": "Offer", "name": "Plan Completo", "price": "49.00", "priceCurrency": "EUR", "description": "hasta 75 documentos gestionados por trimestre entre emitidas, recibidas, tickets y rectificativas, modelos 303, 130, 111, 115 y 349, y anuales cuando proceda. IVA no incluido.", "url": "https://clavia.es/#precios"},
+    {"@type": "Offer", "name": "Plan Premium", "price": "64.00", "priceCurrency": "EUR", "description": "Asesor personal, portal, modelos fiscales aplicables y gestión de liquidaciones de plataformas y cobros agrupados complejos dentro de una propuesta individual de tareas y volumen. IVA no incluido.", "url": "https://clavia.es/#precios"}
   ]
 }
 </script>
@@ -402,7 +432,7 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
   "mainEntity": [
     {"@type": "Question", "name": "¿Puedo cancelar en cualquier momento?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, sin permanencia ni penalización. Solo pedimos un preaviso de 15 días naturales para cerrar correctamente la gestión, documentación pendiente y próximos vencimientos. Sin costes de salida."}},
     {"@type": "Question", "name": "¿Puedo empezar aunque tenga gestoría ahora?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Te guiamos para solicitar a tu gestoría anterior los libros contables y modelos presentados. Normalmente en menos de una semana tienes todo listo para continuar sin interrupciones."}},
-    {"@type": "Question", "name": "¿Qué plan necesito?", "acceptedAnswer": {"@type": "Answer", "text": "El Plan Completo cubre 1 epígrafe y hasta 75 facturas por trimestre. El Plan Premium incluye todo lo anterior, hasta 2 epígrafes y de 76 a 150 facturas por trimestre, además de consultas personalizadas y previsión trimestral por escrito."}},
+    {"@type": "Question", "name": "¿Qué plan necesito?", "acceptedAnswer": {"@type": "Answer", "text": "Completo incluye portal y asesor personal, con hasta 75 documentos gestionados por trimestre entre facturas emitidas y recibidas, tickets y rectificativas; los duplicados no cuentan. Premium requiere propuesta individual para liquidaciones y cobros agrupados complejos."}},
     {"@type": "Question", "name": "¿Cómo os envío mis facturas?", "acceptedAnswer": {"@type": "Answer", "text": "Por email o WhatsApp. Cualquier formato — foto con el móvil, PDF, Excel. Nos adaptamos a lo que sea más cómodo para ti."}},
     {"@type": "Question", "name": "¿La Renta y los requerimientos de la AEAT están incluidos?", "acceptedAnswer": {"@type": "Answer", "text": "No. La declaración de la Renta y los requerimientos de la AEAT quedan fuera de la cuota mensual y se presupuestan aparte según el caso."}},
     {"@type": "Question", "name": "¿Podéis gestionar ingresos de plataformas digitales?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Stripe, PayPal, Patreon, YouTube, Twitch, AdSense, clientes del extranjero. Incluimos los modelos informativos necesarios en el plan correspondiente."}}
@@ -473,21 +503,21 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
         </div>
         <div class="trust" style="animation:fadeUp .5s .45s both">
           <div class="trust-i"><span class="dot"></span>Sin permanencia</div>
-          <div class="trust-i"><span class="dot"></span>Desde 54,95€ + IVA/mes</div>
+          <div class="trust-i"><span class="dot"></span>Desde 49€ + IVA/mes</div>
           <div class="trust-i"><span class="dot"></span>Asesor personal estable</div>
           <div class="trust-i"><span class="dot"></span>100% online</div>
         </div>
       </div>
       <div class="hero-card">
         <div class="plan-tier">Plan Completo</div>
-        <div class="plan-price"><sup>€</sup>54,95</div>
+        <div class="plan-price"><sup>€</sup>49</div>
         <div class="plan-mo">/ mes + IVA</div>
         <div class="plan-sep"></div>
         <ul class="plan-feats">
           <li><span class="ck"></span>Modelos ordinarios cuando proceda: 303, 130, 111, 115 y 349</li>
           <li><span class="ck"></span>Resúmenes anuales habituales: 390, 190 y 347 si corresponde</li>
-          <li><span class="ck"></span>1 epígrafe de actividad</li>
-          <li><span class="ck"></span>Hasta 75 facturas al trimestre</li>
+          <li><span class="ck"></span>Portal y asesor personal incluidos</li>
+          <li><span class="ck"></span>Hasta 75 documentos gestionados al trimestre en total entre emitidas, recibidas, tickets y rectificativas; duplicados no cuentan</li>
           <li><span class="ck"></span>Atención directa y personalizada de tu gestor por email y WhatsApp</li>
           <li><span class="ck"></span>Sin permanencia</li>
         </ul>
@@ -528,7 +558,7 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
 <section class="stats">
   <div class="wrap">
     <div class="stats-grid rv">
-      <div class="stat"><div class="stat-n">54,95<span class="unit">€</span></div><div class="stat-l">Precio de entrada + IVA al mes</div></div>
+      <div class="stat"><div class="stat-n">49<span class="unit">€</span></div><div class="stat-l">Precio de entrada + IVA al mes</div></div>
       <div class="stat"><div class="stat-n">2<span class="unit">x</span></div><div class="stat-l">Planes mensuales con alcance claro</div></div>
       <div class="stat"><div class="stat-n">0<span class="unit">x</span></div><div class="stat-l">Meses de permanencia</div></div>
       <div class="stat"><div class="stat-n">0<span class="unit">€</span></div><div class="stat-l">Costes de cancelación</div></div>
@@ -553,6 +583,51 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
   </div>
 </section>
 
+<!-- VÍDEO PORTAL -->
+<section class="pvideo" id="portal" aria-labelledby="pvideo-h">
+  <div class="wrap pvideo-grid">
+    <div class="section-header rv">
+      <div class="eyebrow">Tu portal de cliente</div>
+      <h2 id="pvideo-h">Míralo en<br><em>36 segundos</em></h2>
+      <p>Subes la foto de tus facturas y nosotros nos encargamos. Tú lo ves todo, cuando quieras, desde tu portal.</p>
+      <ul class="pvideo-list">
+        <li>La IA lee tus facturas y tu gestor las revisa</li>
+        <li>Tu 303 y tu 130, preparados y presentados</li>
+        <li>Ingresos, gastos y resultado, siempre al día</li>
+      </ul>
+    </div>
+    <div class="rv" style="transition-delay:.15s">
+      <div class="pvideo-frame">
+        <video id="pvideo" muted playsinline loop controls preload="none" width="1920" height="1080"
+          poster="/assets/gestoria/clavia-gestoria-demo-poster.jpg"
+          data-src-hd="/assets/gestoria/clavia-gestoria-demo.mp4" data-src-sd="/assets/gestoria/clavia-gestoria-demo-720p.mp4"
+          aria-describedby="pvideo-transcript">
+          <a href="/assets/gestoria/clavia-gestoria-demo.mp4">Descargar el vídeo de Clavia (MP4)</a>
+        </video>
+      </div>
+      <p class="pvideo-note">36 s · sin sonido · capturas reales del portal con datos de ejemplo ficticios.</p>
+      <details id="pvideo-transcript">
+        <summary>Qué se ve en el vídeo</summary>
+        <ol>
+          <li>Haces una foto de la factura: la IA lee proveedor, NIF, fecha, base, IVA y total, y tu gestor lo revisa.</li>
+          <li>La factura queda contabilizada y visible en tu portal.</li>
+          <li>Tu gestor prepara y presenta tus modelos 303 y 130; tú ves cada casilla.</li>
+          <li>Ingresos, gastos y resultado del año, mes a mes.</li>
+          <li>Libros, balance y cuenta de resultados, descargables cuando los necesites.</li>
+        </ol>
+      </details>
+    </div>
+  </div>
+  <script>
+  (function(){var v=document.getElementById('pvideo');if(!v)return;
+    var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function load(){if(!v.getAttribute('src'))v.src=(window.innerWidth<900?v.dataset.srcSd:v.dataset.srcHd)}
+    if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load();if(!reduce){var p=v.play();if(p&&p.catch)p.catch(function(){})}}else if(!v.paused){v.pause()}})},{threshold:.35}).observe(v)}else{load()}
+    v.addEventListener('play',function(){if(typeof gtag!=='undefined')gtag('event','video_play',{video:'demo_gestoria'})},{once:true});
+  })();
+  </script>
+</section>
+
 <!-- PRICING -->
 <section class="pricing" id="precios">
   <div class="wrap">
@@ -564,14 +639,14 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
     <div class="plans-grid">
       <div class="plan rv" style="transition-delay:.1s">
         <div class="plan-tier">Plan Completo</div>
-        <div class="plan-price"><sup>€</sup>54,95</div>
+        <div class="plan-price"><sup>€</sup>49</div>
         <div class="plan-mo">/ mes + IVA</div>
         <div class="plan-sep"></div>
         <ul class="plan-feats">
           <li><span class="ck"></span>Modelos 303, 130, 111, 115 y 349 cuando proceda</li>
           <li><span class="ck"></span>Resúmenes anuales habituales: 390, 190 y 347 si corresponde</li>
-          <li><span class="ck"></span>1 epígrafe de actividad</li>
-          <li><span class="ck"></span>Hasta 75 facturas al trimestre</li>
+          <li><span class="ck"></span>Hasta 75 documentos gestionados en total por trimestre</li>
+          <li><span class="ck"></span>Hasta 75 documentos gestionados al trimestre en total</li>
           <li><span class="ck"></span>Atención directa por email y WhatsApp</li>
           <li><span class="ck"></span>Sin permanencia</li>
         </ul>
@@ -579,16 +654,15 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
       </div>
       <div class="plan hi rv" style="transition-delay:.2s">
         <div class="plan-tier">Plan Premium</div>
-        <div class="plan-price"><sup>€</sup>74,95</div>
+        <div class="plan-price"><sup>€</sup>64</div>
         <div class="plan-mo">/ mes + IVA</div>
         <div class="plan-sep"></div>
         <ul class="plan-feats">
           <li><span class="ck"></span>Todo lo incluido en Plan Completo</li>
-          <li><span class="ck"></span>De 76 a 150 facturas al trimestre</li>
-          <li><span class="ck"></span>Hasta 2 epígrafes de actividad</li>
-          <li><span class="ck"></span>Modelo 369 OSS cuando proceda</li>
-          <li><span class="ck"></span>Consultas fiscales personalizadas</li>
-          <li><span class="ck"></span>Revisión y previsión fiscal trimestral por escrito</li>
+          <li><span class="ck"></span>Liquidaciones y cobros agrupados complejos de alcance pactado</li>
+          <li><span class="ck"></span>Volumen y tareas definidos antes de la firma</li>
+          <li><span class="ck"></span>Portal y asesor personal incluidos</li>
+          <li><span class="ck"></span>Propuesta individual para casos de mayor intensidad</li>
           <li><span class="ck"></span>Atención directa y personalizada de tu gestor</li>
         </ul>
         <button class="plan-btn" onclick="window.location.href='/empezar'">Consultar Plan Premium</button>
@@ -597,7 +671,7 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
     <div class="scope-block rv" style="transition-delay:.25s">
       <div class="scope-card">
         <h3>Qué va aparte</h3>
-        <p><strong>Altas, bajas, declaración de la Renta, requerimientos de la AEAT, regularizaciones, recursos, sanciones y trimestres anteriores</strong> quedan fuera de la cuota mensual y se presupuestan aparte. Los expedientes con 3 o más epígrafes, más de 150 facturas trimestrales o complejidad extraordinaria se valoran previamente.</p>
+        <p><strong>Altas, bajas, declaración de la Renta, requerimientos de la AEAT, regularizaciones, recursos, sanciones y trimestres anteriores</strong> quedan fuera de la cuota mensual y se presupuestan aparte. En Completo, tickets y rectificativas cuentan una unidad y los duplicados no se repiten; superar 75 documentos al trimestre exige revisión y presupuesto previos, sin recargo automático. Premium requiere propuesta individual antes de firmar.</p>
       </div>
       <div class="scope-card">
         <h3>Cómo atendemos</h3>
@@ -605,7 +679,7 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
       </div>
     </div>
     <div style="margin-top:20px;padding:0 4px">
-      <p style="font-size:11px;color:rgba(255,255,255,.28);line-height:1.8;font-family:var(--mono)">La declaración de la Renta y los requerimientos de la AEAT quedan fuera de cuota y se presupuestan aparte según el caso. Los expedientes con tres o más epígrafes, más de 150 facturas trimestrales o complejidad extraordinaria se valoran previamente.</p>
+      <p style="font-size:11px;color:rgba(255,255,255,.28);line-height:1.8;font-family:var(--mono)">La declaración de la Renta y los requerimientos de la AEAT quedan fuera de cuota y se presupuestan aparte según el caso. Los expedientes con volumen superior al acordado o complejidad extraordinaria se valoran previamente.</p>
       <p style="font-size:13px;text-align:center;margin-top:16px"><a href="/autonomos" style="color:rgba(255,255,255,.72);text-decoration:underline;text-underline-offset:4px">Ver la página completa de gestoría online para autónomos</a></p>
     </div>
     <div class="puntual-block rv" style="transition-delay:.25s">
@@ -762,9 +836,9 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
         <span style="font-size:13px;color:var(--coral);font-weight:600">Leer la guía →</span>
       </a>
       <a href="/blog/verifactu-aplazamiento-octubre-2028-que-dice-el-boe" style="background:var(--forest);border-radius:16px;padding:28px;text-decoration:none;display:flex;flex-direction:column;gap:12px;transition:box-shadow .2s;position:relative;overflow:hidden" onmouseover="this.style.boxShadow='0 8px 32px rgba(28,14,8,.25)'" onmouseout="this.style.boxShadow='none'">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--coral);font-weight:700">Facturación · Novedades · Nuevo</div>
-        <h3 style="font-family:var(--serif);font-size:20px;font-weight:400;color:#fff;line-height:1.25">¿VeriFactu se aplaza a 2028? Lo que dice el BOE hoy</h3>
-        <p style="font-size:14px;color:rgba(255,255,255,.55);line-height:1.7;flex:1">Hacienda lo anunció el 5 de octubre de 2026, pero no está publicado en el BOE. Las fechas vigentes siguen siendo 2027.</p>
+         <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--coral);font-weight:700">Facturación · Novedades · Actualizado</div>
+         <h3 style="font-family:var(--serif);font-size:20px;font-weight:400;color:#fff;line-height:1.25">VeriFactu: aplazamiento oficial a 2028</h3>
+         <p style="font-size:14px;color:rgba(255,255,255,.55);line-height:1.7;flex:1">El RDL 43/2026 ya está publicado: adaptación de los sistemas afectados antes del 6 de octubre de 2028.</p>
         <span style="font-size:13px;color:var(--coral);font-weight:600">Leer →</span>
       </a>
       <a href="/blog/regularizacion-cuotas-autonomos-2026-que-hacer" style="background:var(--forest);border-radius:16px;padding:28px;text-decoration:none;display:flex;flex-direction:column;gap:12px;transition:box-shadow .2s;position:relative;overflow:hidden" onmouseover="this.style.boxShadow='0 8px 32px rgba(28,14,8,.25)'" onmouseout="this.style.boxShadow='none'">
@@ -892,7 +966,7 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
       <div class="faq-rows rv" style="transition-delay:.15s">
         <div class="frow"><button class="fq" onclick="doFaq(this)">¿Puedo cancelar en cualquier momento?<span class="fq-ico">+</span></button><div class="fa">Sí, sin permanencia ni penalización. Solo pedimos un preaviso de 15 días naturales para cerrar correctamente la gestión, documentación pendiente y próximos vencimientos. Sin costes de salida.</div></div>
         <div class="frow"><button class="fq" onclick="doFaq(this)">¿Puedo empezar aunque tenga gestoría ahora?<span class="fq-ico">+</span></button><div class="fa">Sí. Te guiamos para solicitar a tu gestoría anterior los libros contables y modelos presentados. Normalmente en menos de una semana tienes todo listo para continuar sin interrupciones.</div></div>
-        <div class="frow"><button class="fq" onclick="doFaq(this)">¿Qué plan necesito?<span class="fq-ico">+</span></button><div class="fa">El Plan Completo cubre 1 epígrafe y hasta 75 facturas por trimestre. El Plan Premium incluye todo lo anterior, hasta 2 epígrafes y de 76 a 150 facturas por trimestre, además de consultas personalizadas y previsión trimestral por escrito.</div></div>
+        <div class="frow"><button class="fq" onclick="doFaq(this)">¿Qué plan necesito?<span class="fq-ico">+</span></button><div class="fa">El Plan Completo cubre hasta 75 documentos gestionados por trimestre entre emitidas, recibidas, tickets y rectificativas. El Plan Premium incluye todo lo anterior, liquidaciones y cobros agrupados complejos dentro de un alcance pactado, además de consultas personalizadas y previsión trimestral por escrito.</div></div>
         <div class="frow"><button class="fq" onclick="doFaq(this)">¿Cómo os envío mis facturas?<span class="fq-ico">+</span></button><div class="fa">Por email o WhatsApp. Cualquier formato — foto con el móvil, PDF, Excel. Nos adaptamos a lo que sea más cómodo para ti.</div></div>
         <div class="frow"><button class="fq" onclick="doFaq(this)">¿La Renta y los requerimientos de la AEAT están incluidos?<span class="fq-ico">+</span></button><div class="fa">No. La declaración de la Renta y los requerimientos de la AEAT quedan fuera de la cuota mensual y se presupuestan aparte según el caso.</div></div>
         <div class="frow"><button class="fq" onclick="doFaq(this)">¿Podéis gestionar ingresos de plataformas digitales?<span class="fq-ico">+</span></button><div class="fa">Sí. Stripe, PayPal, Patreon, YouTube, Twitch, AdSense, clientes del extranjero. Incluimos los modelos informativos necesarios en el plan correspondiente.</div></div>
@@ -967,8 +1041,8 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
       <div>
         <div class="fh">Servicios</div>
         <ul class="fli">
-          <li><a href="#precios">Plan Completo — 54,95€ + IVA/mes</a></li>
-          <li><a href="#precios">Plan Premium — 74,95€ + IVA/mes</a></li>
+          <li><a href="#precios">Plan Completo — 49€ + IVA/mes</a></li>
+          <li><a href="#precios">Plan Premium — 64€ + IVA/mes</a></li>
           <li><a href="/autonomos">Gestoría autónomos</a></li>
           <li><a href="/empezar">Recibir propuesta</a></li>
         </ul>

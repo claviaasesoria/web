@@ -9,12 +9,12 @@
   <link rel="stylesheet" href="/fonts/fonts.css">
   <style>
     :root {
-      --cream: #f5f9f6;
+      --cream: #f0ede4;
       --panel: #ffffff;
-      --ink: #101828;
-      --ink-soft: #344054;
-      --muted: #667085;
-      --line: rgba(16, 24, 40, .12);
+      --ink: #19392f;
+      --ink-soft: #2f4a40;
+      --muted: #56695f;
+      --line: rgba(25,57,47, .12);
       --lime: #3d9166;
       --lime-dark: #256f4b;
       --danger: #b42318;
@@ -31,7 +31,7 @@
     .eyebrow { margin: 0 0 14px; color: var(--lime); letter-spacing: .14em; text-transform: uppercase; font-size: 11px; font-weight: 800; }
     h1 { margin: 0; max-width: 640px; font-family: var(--serif); font-size: clamp(38px, 6vw, 56px); line-height: 1.03; font-weight: 500; letter-spacing: -.035em; }
     .intro { max-width: 590px; margin: 18px 0 32px; color: var(--muted); font-size: 17px; line-height: 1.65; }
-    .card { padding: clamp(24px, 5vw, 40px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); box-shadow: 0 18px 60px rgba(16,24,40,.07); }
+    .card { padding: clamp(24px, 5vw, 40px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); box-shadow: 0 18px 60px rgba(25,57,47,.07); }
     .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
     .field { display: grid; gap: 8px; margin-bottom: 18px; }
     .field.full { grid-column: 1 / -1; }
@@ -51,26 +51,60 @@
     .result.error { display: block; color: var(--danger); background: #fef3f2; border: 1px solid #fecdca; }
     .fineprint { margin: 22px 0 0; color: var(--muted); font-size: 12px; line-height: 1.55; text-align: center; }
     @media (max-width: 620px) { .main { padding-top: 40px; } .grid { grid-template-columns: 1fr; gap: 0; } }
-    .cookie-banner{position:fixed;bottom:0;left:0;right:0;background:#101828;z-index:999;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:2px solid #6FC194;transform:translateY(0);transition:transform .4s}
+    /* Dirección editorial de la nueva home: se conserva intacto el formulario y su envío. */
+    body { background: #f0ede4; color: #19392f; }
+    .nav { background: #f0ede4; border-color: #cbd0c2; padding-inline: max(24px, calc((100vw - 1300px)/2)); }
+    .brand { color: #19392f; font-weight: 500; }
+    .main { width: min(100%, 1380px); padding: 92px 40px 120px; }
+    .consult-top { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid #19392f; padding-top: 14px; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; }
+    .consult-top span:last-child { color: #56695f; }
+    .eyebrow { margin-top: 74px; color: #a85637; }
+    h1 { font-size: clamp(62px, 7vw, 106px); max-width: 850px; color: #19392f; }
+    .intro { max-width: 680px; color: #56695f; }
+    .consult-layout { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, .8fr); gap: 8%; align-items: start; margin-top: 65px; }
+    .card { padding: 26px 0 0; border: 0; border-top: 2px solid #19392f; border-radius: 0; background: transparent; box-shadow: none; }
+    .card h2, .consult-aside h2 { font: 400 clamp(36px, 4vw, 55px)/1.04 var(--serif); letter-spacing: -.035em; color: #19392f; margin: 0 0 18px; }
+    .consult-hint { color: #56695f; font-size: 14px; line-height: 1.55; margin: 0 0 35px; }
+    .grid { gap: 2px 20px; }
+    label { color: #19392f; }
+    label em { color: #a85637; }
+    input, select, textarea { background: #f8f6ef; border-color: #cbd0c2; border-radius: 0; color: #19392f; }
+    input:focus, select:focus, textarea:focus { border-color: #19392f; box-shadow: 0 0 0 2px rgba(25,57,47,.16); }
+    .consent, .fineprint { color: #56695f; }
+    .submit { justify-content: space-between; padding-inline: 18px; border-radius: 0; background: #19392f; }
+    .submit:hover { background: #316148; }
+    .consult-aside { border-top: 2px solid #19392f; padding-top: 26px; }
+    .consult-aside .eyebrow { margin: 0 0 40px; }
+    .consult-aside p { color: #56695f; font-size: 16px; line-height: 1.6; }
+    .consult-aside a { display: inline-block; border-bottom: 1px solid #19392f; padding-bottom: 8px; margin-top: 30px; font-size: 13px; font-weight: 700; }
+    .consult-aside .consult-note { border-top: 1px solid #cbd0c2; margin-top: 65px; padding-top: 18px; font-size: 13px; }
+    @media (max-width: 800px) { .consult-layout { grid-template-columns: 1fr; gap: 65px; } }
+    @media (max-width: 620px) { .main { padding: 65px 24px 80px; } .eyebrow { margin-top: 55px; } h1 { font-size: clamp(53px, 12vw, 80px); } .consult-layout { margin-top: 45px; } }
+    .cookie-banner{position:fixed;bottom:0;left:0;right:0;background:#19392f;z-index:999;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:2px solid #a85637;transform:translateY(0);transition:transform .4s}
     .cookie-banner.hidden{transform:translateY(110%)}
     .cookie-banner p{font-size:13px;color:rgba(255,255,255,.55);margin:0}
-    .cookie-banner a{color:#6FC194}
+    .cookie-banner a{color:#a85637}
     .cookie-btns{display:flex;gap:10px;flex-shrink:0}
-    .cb-accept{background:#6FC194;color:#fff;border:none;padding:9px 20px;border-radius:5px;cursor:pointer;font-size:11px;letter-spacing:1px;font-family:var(--sans)}
+    .cb-accept{background:#a85637;color:#fff;border:none;padding:9px 20px;border-radius:5px;cursor:pointer;font-size:11px;letter-spacing:1px;font-family:var(--sans)}
     .cb-reject{background:transparent;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.4);padding:9px 16px;border-radius:5px;cursor:pointer;font-size:11px;font-family:var(--sans)}
   </style>
   <!-- El tracker conserva atribución de Google/UTM sin disparar conversiones aquí. -->
   <script src="/assets/clavia-tracking.js?v=20260914-2"></script>
   <script>ClaviaTracking.init({trackClicks:true})</script>
+<link rel="stylesheet" href="/assets/gestoria/tema-nuevo.css">
 </head>
 <body>
   <nav class="nav"><a class="brand" href="/"><span>clavia</span><span class="dot"></span></a></nav>
   <main class="main">
+    <div class="consult-top"><span>02 / Consulta</span><span>Por email o WhatsApp</span></div>
     <p class="eyebrow">Consulta gratuita · sin compromiso</p>
     <h1>Cuéntanos tu caso.</h1>
     <p class="intro">Escríbenos tu situación y te respondemos por email o WhatsApp con orientación clara, sin tecnicismos. No hace falta que sepas qué plan necesitas todavía.</p>
 
+    <div class="consult-layout">
     <section class="card" aria-labelledby="form-title">
+      <h2 id="form-title">Empezamos por escucharte.</h2>
+      <p class="consult-hint">Los campos con * son obligatorios. No hace falta compartir NIF, IBAN ni documentos en esta primera consulta.</p>
       <form id="consulta-form" novalidate>
         <div class="grid">
           <div class="field full">
@@ -108,6 +142,8 @@
         <p class="result" id="result" role="status" aria-live="polite"></p>
       </form>
     </section>
+    <aside class="consult-aside"><p class="eyebrow">También para Premium</p><h2>¿Ingresos de plataformas?</h2><p>Si cobras en liquidaciones o pagos agrupados, cuéntanos qué plataforma usas y cuántos movimientos hay. Definiremos las tareas antes de proponerte el alcance Premium.</p><a href="/autonomos">Ver los planes ↗</a><p class="consult-note">Tu consulta se envía al equipo de Clavia. La propuesta y el alcance se confirman después por escrito.</p></aside>
+    </div>
     <p class="fineprint">Respondemos en horario laboral lo antes posible. Tus datos solo se usan para atender tu consulta.</p>
   </main>
 
