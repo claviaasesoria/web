@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Clavia">
-  <circle cx="256" cy="256" r="244" fill="#ffffff" stroke="#dde3ea" stroke-width="16"/>
-  <text x="258" y="348" text-anchor="middle" font-family="Georgia,serif" font-size="310" fill="#101828">c</text>
-  <circle cx="368" cy="118" r="44" fill="#3D9166"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Clavia"><circle cx="256" cy="256" r="244" fill="#f0ede4" stroke="#cbd0c2" stroke-width="14"/><path transform="translate(180.34,348) scale(0.15500,-0.15500)" d="M938 693Q938 641 904.0 607.0Q870 573 813 573Q757 573 726.5 604.5Q696 636 696 689V725Q696 794 652.0 835.5Q608 877 532 877Q462 877 408.0 836.0Q354 795 323.5 719.0Q293 643 293 539Q293 410 335.5 321.5Q378 233 453.0 187.0Q528 141 624 141Q714 141 781.0 181.0Q848 221 880 292Q893 308 901.5 314.0Q910 320 920 320Q933 320 938.5 308.5Q944 297 943 282Q936 196 883.0 127.0Q830 58 742.5 17.5Q655 -23 542 -23Q404 -23 298.0 34.5Q192 92 132.0 198.0Q72 304 72 448Q72 591 133.0 706.0Q194 821 304.0 888.0Q414 955 563 955Q679 955 763.5 919.0Q848 883 893.0 823.5Q938 764 938 693Z" fill="#19392f"/><circle cx="368" cy="118" r="44" fill="#3d9166"/></svg>
