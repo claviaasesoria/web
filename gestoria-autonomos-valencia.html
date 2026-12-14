@@ -205,9 +205,19 @@ footer{background:var(--forest);color:rgba(255,255,255,.5);padding:34px 0;font-s
 </script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("consent","default",localStorage.getItem("clavia_consent")==="accepted"?{analytics_storage:"granted",ad_storage:"granted",ad_user_data:"granted",ad_personalization:"granted"}:{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",wait_for_update:500});(function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-JMYYM5NKN8";document.head.appendChild(s)})();gtag("js",new Date());gtag("config","G-JMYYM5NKN8");gtag("config","AW-17976955492",{"allow_enhanced_conversions":true});</script>
 <link rel="stylesheet" href="/assets/gestoria/tema-nuevo.css">
+<link rel="stylesheet" href="/assets/gestoria/site-shell.css?v=20261214">
 </head>
 <body>
-<nav><div class="wrap nav"><a href="/" class="logo">clavia<span class="dot"></span></a><div class="nav-links"><a href="/#precios">Precios</a><a href="/sobre-clavia">Sobre Clavia</a><a class="nav-cta" href="/empezar">Recibir propuesta</a></div></div></nav>
+<div class="sh-header" role="banner">
+  <div class="sh-inner">
+    <a class="sh-logo" href="/" aria-label="Clavia, volver al inicio"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a>
+    <div class="sh-desktop-nav" role="navigation" aria-label="Navegación principal"><a href="/#proceso">Cómo funciona</a><a href="/#portal">El portal</a><a href="/especialidades/">Especialidades</a><a href="/#precios">Planes</a><a href="/guias-autonomos">Guías</a><a href="/blog/">Blog</a></div>
+    <a href="/consulta/" class="sh-action">Cuéntanos tu caso <span aria-hidden="true">↗</span></a>
+    <button class="sh-toggle" type="button" aria-controls="sh-mobile-nav" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
+  </div>
+  <div class="sh-mobile-nav" id="sh-mobile-nav" role="navigation" aria-label="Menú móvil" hidden><a href="/#proceso">Cómo funciona</a><a href="/#portal">El portal</a><a href="/especialidades/">Especialidades</a><a href="/#precios">Planes</a><a href="/guias-autonomos">Guías fiscales</a><a href="/blog/">Blog</a><a href="/sobre-clavia">Sobre Clavia</a><a href="/consulta/">Cuéntanos tu caso</a></div>
+</div>
+
 <main>
   <section class="hero"><div class="wrap hero-grid">
     <div>
@@ -268,7 +278,8 @@ footer{background:var(--forest);color:rgba(255,255,255,.5);padding:34px 0;font-s
 
   <section class="cta"><div class="wrap"><h2>Cuéntanos tu situación</h2><p>Indícanos tu actividad, volumen y lo que necesitas. Te responderemos por email con el plan y el alcance que encajen mejor.</p><a class="btn" href="/empezar">Recibir propuesta por email</a></div></section>
 </main>
-<footer><div class="wrap footer"><a href="/" class="logo">clavia<span class="dot"></span></a><div class="footer-links"><a href="/gestoria-autonomos-valencia">Gestoría en Valencia</a><a href="/horta-nord">Horta Nord</a><a href="/sobre-clavia">Sobre Clavia</a><a href="/aviso-legal">Aviso legal</a></div></div></footer>
+<div class="sh-footer" role="contentinfo"><div class="sh-footer-inner"><a class="sh-logo" href="/" aria-label="Clavia, volver al inicio"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a><div class="sh-footer-cols"><p>Gestoría online para autónomos en España.<br>Atención desde Valencia por email y WhatsApp.<br><a href="mailto:info@clavia.es">info@clavia.es</a></p><div><a href="/autonomos">Gestoría</a><a href="/alta-autonomo">Alta de autónomo</a><a href="/especialidades/">Especialidades</a><a href="/tramites">Trámites</a></div><div><a href="/guias-autonomos">Guías</a><a href="/blog/">Blog</a><a href="/sobre-clavia">Sobre Clavia</a><a href="/criterios-editoriales">Criterios editoriales</a></div><div><a href="/aviso-legal">Aviso legal</a><a href="/privacidad">Privacidad</a><a href="/cookies">Cookies</a><a href="/seguridad">Seguridad</a></div></div></div></div>
+
 <div class="cookie-banner" id="cookieBanner">
   <p>Usamos cookies técnicas y analíticas para mejorar tu experiencia. <a href="/cookies">Política de cookies</a></p>
   <div class="cookie-btns"><button class="cb-reject" onclick="rejectCookies()">Solo necesarias</button><button class="cb-accept" onclick="acceptCookies()">Aceptar</button></div>
@@ -288,5 +299,6 @@ function rejectCookies(){
 }
 if(localStorage.getItem('clavia_consent')) document.getElementById('cookieBanner').classList.add('hidden');
 </script>
+<script src="/assets/gestoria/site-shell.js?v=20261214" defer></script>
 </body>
 </html>

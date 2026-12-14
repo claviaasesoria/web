@@ -441,21 +441,21 @@ nav.stuck{background:rgba(253,240,232,.94);backdrop-filter:blur(20px);border-bot
 }
 </script>
 <link rel="stylesheet" href="/assets/gestoria/tema-nuevo.css">
+<link rel="stylesheet" href="/assets/gestoria/site-shell.css?v=20261214">
 </head>
 <body>
 
 <!-- NAV MINIMAL -->
-<nav id="nav">
-  <div class="wrap">
-    <div class="nav-row">
-      <a href="/" class="logo">
-        <span class="logo-text">clavia</span>
-        <span class="logo-dot"></span>
-      </a>
-      <a href="/consulta" class="nav-cta" id="nav-cta-btn">Cuéntanos tu caso →</a>
-    </div>
+<div class="sh-header" role="banner">
+  <div class="sh-inner">
+    <a class="sh-logo" href="/" aria-label="Clavia, volver al inicio"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a>
+    <div class="sh-desktop-nav" role="navigation" aria-label="Navegación principal"><a href="/#proceso">Cómo funciona</a><a href="/#portal">El portal</a><a href="/especialidades/">Especialidades</a><a href="/#precios">Planes</a><a href="/guias-autonomos">Guías</a><a href="/blog/">Blog</a></div>
+    <a href="/consulta/" class="sh-action">Cuéntanos tu caso <span aria-hidden="true">↗</span></a>
+    <button class="sh-toggle" type="button" aria-controls="sh-mobile-nav" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
   </div>
-</nav>
+  <div class="sh-mobile-nav" id="sh-mobile-nav" role="navigation" aria-label="Menú móvil" hidden><a href="/#proceso">Cómo funciona</a><a href="/#portal">El portal</a><a href="/especialidades/">Especialidades</a><a href="/#precios">Planes</a><a href="/guias-autonomos">Guías fiscales</a><a href="/blog/">Blog</a><a href="/sobre-clavia">Sobre Clavia</a><a href="/consulta/">Cuéntanos tu caso</a></div>
+</div>
+
 
 <!-- HERO -->
 <section class="hero">
@@ -975,26 +975,13 @@ nav.stuck{background:rgba(253,240,232,.94);backdrop-filter:blur(20px);border-bot
 </section>
 
 <!-- FOOTER MINI -->
-<footer class="footer-mini">
-  <div class="wrap">
-    <div class="footer-mini-inner">
-      <a href="/" class="flogo">
-        <span class="flogo-w">clavia</span>
-        <span class="flogo-d"></span>
-      </a>
-      <div class="footer-links">
-        <a href="/aviso-legal.html">Aviso legal</a>
-        <a href="/privacidad.html">Privacidad</a>
-        <a href="/cookies.html">Cookies</a>
-      </div>
-    </div>
-  </div>
-</footer>
+<div class="sh-footer" role="contentinfo"><div class="sh-footer-inner"><a class="sh-logo" href="/" aria-label="Clavia, volver al inicio"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a><div class="sh-footer-cols"><p>Gestoría online para autónomos en España.<br>Atención desde Valencia por email y WhatsApp.<br><a href="mailto:info@clavia.es">info@clavia.es</a></p><div><a href="/autonomos">Gestoría</a><a href="/alta-autonomo">Alta de autónomo</a><a href="/especialidades/">Especialidades</a><a href="/tramites">Trámites</a></div><div><a href="/guias-autonomos">Guías</a><a href="/blog/">Blog</a><a href="/sobre-clavia">Sobre Clavia</a><a href="/criterios-editoriales">Criterios editoriales</a></div><div><a href="/aviso-legal">Aviso legal</a><a href="/privacidad">Privacidad</a><a href="/cookies">Cookies</a><a href="/seguridad">Seguridad</a></div></div></div></div>
+
 
 <script>
 // Nav scroll
 window.addEventListener('scroll',()=>{
-  document.getElementById('nav').classList.toggle('stuck',window.scrollY>40)
+  document.getElementById('nav')?.classList.toggle('stuck',window.scrollY>40)
 })
 
 // FAQ
@@ -1022,7 +1009,7 @@ document.querySelectorAll('[id$="-btn"]').forEach(btn=>{
 <script src="/assets/clavia-openai-pixel.js?v=20260907-2"></script>
 
 <div class="cookie-banner" id="cookieBanner">
-  <p>Usamos cookies técnicas y analíticas para mejorar tu experiencia. <a href="/cookies.html">Política de cookies</a></p>
+  <p>Usamos cookies técnicas y analíticas para mejorar tu experiencia. <a href="/cookies">Política de cookies</a></p>
   <div class="cookie-btns">
     <button class="cb-reject" onclick="rejectCookies()">Solo necesarias</button>
     <button class="cb-accept" onclick="acceptCookies()">Aceptar</button>
@@ -1035,5 +1022,6 @@ function rejectCookies(){localStorage.setItem('clavia_consent','rejected');docum
 if(localStorage.getItem('clavia_consent')){document.getElementById('cookieBanner').classList.add('hidden')}
 </script>
 
+<script src="/assets/gestoria/site-shell.js?v=20261214" defer></script>
 </body>
 </html>

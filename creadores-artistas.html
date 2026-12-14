@@ -145,16 +145,19 @@ footer{background:var(--forest);padding:44px 0 28px;border-top:1px solid rgba(25
 {"@context":"https://schema.org","@type":"WebPage","@id":"https://clavia.es/creadores-artistas","url":"https://clavia.es/creadores-artistas","name":"Gestoría para Creadores, Músicos y Artistas · Clavia","datePublished":"2026-06-02","dateModified":"2026-06-02","mainEntityOfPage":{"@type":"WebPage","@id":"https://clavia.es/creadores-artistas"}}
 </script>
 <link rel="stylesheet" href="/assets/gestoria/tema-nuevo.css">
+<link rel="stylesheet" href="/assets/gestoria/site-shell.css?v=20261214">
 </head>
 <body>
-<nav id="nav">
-  <div class="wrap">
-    <div class="nav-row">
-      <a href="/" class="logo"><span class="logo-text">clavia</span><span class="logo-dot"></span></a>
-      <a href="/empezar" class="nav-cta" id="nav-cta-btn">Cuéntanos tu caso →</a>
-    </div>
+<div class="sh-header" role="banner">
+  <div class="sh-inner">
+    <a class="sh-logo" href="/" aria-label="Clavia, volver al inicio"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a>
+    <div class="sh-desktop-nav" role="navigation" aria-label="Navegación principal"><a href="/#proceso">Cómo funciona</a><a href="/#portal">El portal</a><a href="/especialidades/">Especialidades</a><a href="/#precios">Planes</a><a href="/guias-autonomos">Guías</a><a href="/blog/">Blog</a></div>
+    <a href="/consulta/" class="sh-action">Cuéntanos tu caso <span aria-hidden="true">↗</span></a>
+    <button class="sh-toggle" type="button" aria-controls="sh-mobile-nav" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
   </div>
-</nav>
+  <div class="sh-mobile-nav" id="sh-mobile-nav" role="navigation" aria-label="Menú móvil" hidden><a href="/#proceso">Cómo funciona</a><a href="/#portal">El portal</a><a href="/especialidades/">Especialidades</a><a href="/#precios">Planes</a><a href="/guias-autonomos">Guías fiscales</a><a href="/blog/">Blog</a><a href="/sobre-clavia">Sobre Clavia</a><a href="/consulta/">Cuéntanos tu caso</a></div>
+</div>
+
 
 <section class="hero">
   <div class="wrap">
@@ -281,22 +284,11 @@ footer{background:var(--forest);padding:44px 0 28px;border-top:1px solid rgba(25
   </div>
 </section>
 
-<footer>
-  <div class="wrap">
-    <div class="footer-row">
-      <a href="/" class="logo"><span class="logo-text" style="color:#fff">clavia</span><span class="logo-dot"></span></a>
-      <div class="copy">© 2026 Clavia · Gestoría online para autónomos</div>
-      <div class="footer-links">
-        <a href="/privacidad">Privacidad</a>
-        <a href="/aviso-legal">Aviso legal</a>
-        <a href="/cookies">Cookies</a>
-      </div>
-    </div>
-  </div>
-</footer>
+<div class="sh-footer" role="contentinfo"><div class="sh-footer-inner"><a class="sh-logo" href="/" aria-label="Clavia, volver al inicio"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a><div class="sh-footer-cols"><p>Gestoría online para autónomos en España.<br>Atención desde Valencia por email y WhatsApp.<br><a href="mailto:info@clavia.es">info@clavia.es</a></p><div><a href="/autonomos">Gestoría</a><a href="/alta-autonomo">Alta de autónomo</a><a href="/especialidades/">Especialidades</a><a href="/tramites">Trámites</a></div><div><a href="/guias-autonomos">Guías</a><a href="/blog/">Blog</a><a href="/sobre-clavia">Sobre Clavia</a><a href="/criterios-editoriales">Criterios editoriales</a></div><div><a href="/aviso-legal">Aviso legal</a><a href="/privacidad">Privacidad</a><a href="/cookies">Cookies</a><a href="/seguridad">Seguridad</a></div></div></div></div>
+
 
 <script>
-window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('stuck',window.scrollY>40)})
+window.addEventListener('scroll',()=>{document.getElementById('nav')?.classList.toggle('stuck',window.scrollY>40)})
 function doFaq(btn){const row=btn.closest('.frow');const was=row.classList.contains('open');document.querySelectorAll('.frow.open').forEach(r=>r.classList.remove('open'));if(!was)row.classList.add('open')}
 function trackCTA(id){if(typeof gtag!=='undefined'){gtag('event','click_cta',{event_category:'CTA',event_label:id})}}
 document.querySelectorAll('[id$="-btn"]').forEach(btn=>btn.addEventListener('click',()=>trackCTA(btn.id)))
@@ -307,7 +299,7 @@ document.querySelectorAll('[id$="-btn"]').forEach(btn=>btn.addEventListener('cli
 <script>ClaviaTracking.init({gtag:false})</script>
 
 <div class="cookie-banner" id="cookieBanner">
-  <p>Usamos cookies técnicas y analíticas para mejorar tu experiencia. <a href="/cookies.html">Política de cookies</a></p>
+  <p>Usamos cookies técnicas y analíticas para mejorar tu experiencia. <a href="/cookies">Política de cookies</a></p>
   <div class="cookie-btns">
     <button class="cb-reject" onclick="rejectCookies()">Solo necesarias</button>
     <button class="cb-accept" onclick="acceptCookies()">Aceptar</button>
@@ -319,5 +311,6 @@ function acceptCookies(){localStorage.setItem('clavia_consent','accepted');docum
 function rejectCookies(){localStorage.setItem('clavia_consent','rejected');document.getElementById('cookieBanner').classList.add('hidden');gtag('consent','update',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})}
 if(localStorage.getItem('clavia_consent')){document.getElementById('cookieBanner').classList.add('hidden')}
 </script>
+<script src="/assets/gestoria/site-shell.js?v=20261214" defer></script>
 </body>
 </html>

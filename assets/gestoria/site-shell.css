@@ -1,0 +1,145 @@
+/* Capa común de las páginas interiores de clavia.es (cabecera, pie, botones, cabeceras de página).
+   Reproduce el diseño de la home (nueva-home.css) sobre las páginas que aún traen su CSS propio.
+   Se carga la ÚLTIMA, después de tema-nuevo.css / guia-fiscal.css y de los <style> de cada página.
+   Los componentes compartidos usan el prefijo sh- para no chocar con clases antiguas. */
+
+.sh-header,.sh-mobile-nav,.sh-footer,.sh-skip{
+  --sh-paper:#f0ede4;--sh-paper-soft:#f8f6ef;--sh-ink:#19392f;--sh-muted:#56695f;
+  --sh-line:#cbd0c2;--sh-sage:#3d9166;--sh-rust:#a85637;--sh-field:#d7dece;
+  --sh-serif:NewsreaderClavia,Georgia,serif;--sh-sans:Arial,Helvetica,sans-serif;
+}
+.sh-header,.sh-header *,.sh-mobile-nav,.sh-mobile-nav *,.sh-footer,.sh-footer *{box-sizing:border-box;border-radius:0}
+.sh-header a,.sh-mobile-nav a,.sh-footer a{text-decoration:none;color:inherit}
+
+/* Cabecera */
+.sh-header{position:relative;z-index:50;display:block;background:var(--sh-paper);border-bottom:1px solid var(--sh-line);color:var(--sh-ink);font-family:var(--sh-sans);width:100%}
+.sh-inner{max-width:1380px;height:81px;padding:0 40px;margin:0 auto;display:flex;align-items:center;gap:40px}
+.sh-logo{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;line-height:1}
+.sh-logo span{font:500 29px/1 FrauncesClavia,Georgia,serif;letter-spacing:-.02em;color:var(--sh-ink)}
+.sh-logo i{display:block;width:7px;height:7px;border-radius:50%!important;background:var(--sh-sage);margin-bottom:13px}
+.sh-desktop-nav{margin-left:auto;display:flex;gap:28px}
+.sh-desktop-nav a{font-size:12px;line-height:1.2;transition:opacity .2s;color:var(--sh-ink)}
+.sh-desktop-nav a:hover,.sh-footer a:hover{opacity:.6}
+.sh-action{display:inline-flex;justify-content:space-between;gap:26px;border:1px solid var(--sh-ink);padding:11px 15px;font-size:12px;line-height:1.2;color:var(--sh-ink);background:transparent;transition:background .3s,color .3s}
+.sh-action:hover{background:var(--sh-ink);color:var(--sh-paper)}
+.sh-toggle{display:none;border:0;background:none;color:var(--sh-ink);width:40px;height:40px;place-content:center;gap:6px;cursor:pointer;padding:0}
+.sh-toggle span{display:block;width:25px;height:1.5px;background:currentColor;transition:transform .3s}
+.sh-toggle[aria-expanded=true] span:first-child{transform:translateY(3.75px) rotate(45deg)}
+.sh-toggle[aria-expanded=true] span:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+.sh-mobile-nav[hidden]{display:none}
+.sh-mobile-nav{position:absolute;z-index:60;left:0;right:0;top:81px;background:var(--sh-paper);padding:20px 26px 35px;border-bottom:1px solid var(--sh-ink);box-shadow:0 20px 24px rgba(24,56,45,.08);font-family:var(--sh-sans)}
+.sh-mobile-nav a{display:block;border-bottom:1px solid var(--sh-line);padding:15px 0;font:28px/1 var(--sh-serif);color:var(--sh-ink)}
+.sh-skip{position:absolute;z-index:100;top:-60px;left:8px;background:var(--sh-ink);color:#fff;padding:10px;font:13px var(--sh-sans)}
+.sh-skip:focus{top:8px}
+@media(max-width:1050px){.sh-desktop-nav{display:none}.sh-toggle{display:grid;margin-left:0}.sh-action{margin-left:auto}}
+@media(max-width:700px){.sh-inner{height:72px;padding:0 23px}.sh-action{display:none}.sh-toggle{margin-left:auto}.sh-mobile-nav{top:72px}}
+
+/* Pie */
+.sh-footer{display:block;background:var(--sh-field);color:var(--sh-ink);font-family:var(--sh-sans);width:100%;clear:both}
+.sh-footer-inner{max-width:1380px;margin:0 auto;padding:70px 40px 35px}
+.sh-footer .sh-logo{margin-bottom:65px}
+.sh-footer-cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;border-top:1px solid var(--sh-ink);padding-top:24px}
+.sh-footer-cols p{font-size:15px;line-height:1.6;margin:0;color:var(--sh-ink)}
+.sh-footer-cols>div{display:flex;flex-direction:column;gap:12px}
+.sh-footer-cols a{font-size:13px;line-height:1.3;color:var(--sh-ink)}
+.sh-footer-cols p a{font-size:inherit;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){
+  .sh-footer-inner{padding:60px 24px 30px}
+  .sh-footer-cols{grid-template-columns:1fr 1fr;gap:30px}
+  .sh-footer-cols p{grid-column:1/-1}
+  .sh-footer .sh-logo{margin-bottom:45px}
+  .sh-footer{background:var(--sh-paper);border-top:1px solid var(--sh-line)}
+}
+
+/* Cookies: mismo aspecto en todas las páginas, aunque el marcado antiguo varíe */
+.cookie-banner{background:#19392f!important;color:#e4e6dc!important;border-top:2px solid #a85637!important}
+.cookie-banner p,.cookie-banner span{color:#e4e6dc!important}
+.cookie-banner a{color:#fff!important;text-decoration:underline!important}
+.cookie-banner button{border-radius:0!important;font:600 12px Arial,Helvetica,sans-serif!important;padding:10px 16px!important;cursor:pointer}
+.cookie-banner .cb-accept,.cookie-banner .accept{background:#a85637!important;border:1px solid #a85637!important;color:#fff!important}
+.cookie-banner .cb-reject,.cookie-banner .reject{background:transparent!important;border:1px solid #e4e6dc!important;color:#fff!important}
+
+.sh-logo i.sh-dot{border-radius:50%!important}
+
+/* ============ Botones: mismos que la home ============
+   Principal = barra sólida de tinta verde (como «Consultar este plan»).
+   Secundario = borde fino (como «Cuéntanos tu caso» de la cabecera). */
+.nav-cta,.btn-coral,.btn-main,.btn-main-lg,.cta-btn,.ph-cta,.cta,.plan-btn,.btn-contratar,.btn-primary,.panel-btn,.hcard-btn,.card-btn,.btn-escribir,.nl-btn,.btn-final,.primary{
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  background:#19392f!important;color:#f0ede4!important;border:1px solid #19392f!important;border-radius:0!important;
+  box-shadow:none!important;font:600 13px/1.2 Arial,Helvetica,sans-serif!important;letter-spacing:0!important;text-transform:none!important;
+  padding:14px 24px!important;text-decoration:none!important;transform:none!important;transition:background .25s,color .25s,border-color .25s}
+.nav-cta:hover,.btn-coral:hover,.btn-main:hover,.btn-main-lg:hover,.cta-btn:hover,.ph-cta:hover,.cta:hover,.plan-btn:hover,.btn-contratar:hover,.btn-primary:hover,.panel-btn:hover,.hcard-btn:hover,.card-btn:hover,.btn-escribir:hover,.nl-btn:hover,.btn-final:hover,.primary:hover{
+  background:#a85637!important;border-color:#a85637!important;color:#fff!important;opacity:1!important}
+.btn-outline,.btn-ghost,.btn-alt,.btn-secondary,.cta-sec,.btn-sec{
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  background:transparent!important;color:#19392f!important;border:1px solid #19392f!important;border-radius:0!important;box-shadow:none!important;
+  font:600 13px/1.2 Arial,Helvetica,sans-serif!important;padding:14px 24px!important;text-decoration:none!important;transition:background .25s,color .25s}
+.btn-outline:hover,.btn-ghost:hover,.btn-alt:hover,.btn-secondary:hover,.cta-sec:hover,.btn-sec:hover{background:#19392f!important;color:#f0ede4!important}
+/* Sobre fondo oscuro, los botones se invierten */
+.cta-band .nav-cta,.cta-band .btn-coral,.cta-band .btn-main,.cta-band .cta-btn,.cta-band .ph-cta,.cta-band .cta,
+.art-cta .btn-coral,.art-cta .btn-main,.art-cta .cta,.cta-final .btn-coral,.cta-final .btn-main,.cta-final .cta,.cta-final .btn-main-lg,
+.hero-panel .btn-main,.hero-panel .panel-btn,.price-card .btn-main,.price-card .plan-btn,.plan.featured .plan-btn,.plan-featured .plan-btn{
+  background:#f0ede4!important;color:#19392f!important;border-color:#f0ede4!important}
+.cta-band .nav-cta:hover,.cta-band .btn-coral:hover,.cta-band .btn-main:hover,.cta-band .cta-btn:hover,.cta-band .ph-cta:hover,.cta-band .cta:hover,
+.art-cta .btn-coral:hover,.art-cta .btn-main:hover,.art-cta .cta:hover,.cta-final .btn-coral:hover,.cta-final .btn-main:hover,.cta-final .cta:hover,.cta-final .btn-main-lg:hover,
+.hero-panel .btn-main:hover,.hero-panel .panel-btn:hover,.price-card .btn-main:hover,.price-card .plan-btn:hover,.plan.featured .plan-btn:hover,.plan-featured .plan-btn:hover{
+  background:#a85637!important;color:#fff!important;border-color:#a85637!important}
+.cta-band .btn-outline,.cta-band .btn-ghost,.cta-final .btn-outline,.cta-final .btn-ghost,.cta-final .cta-sec,.art-cta .btn-outline{color:#f0ede4!important;border-color:#f0ede4!important}
+.cta-band .btn-outline:hover,.cta-band .btn-ghost:hover,.cta-final .btn-outline:hover,.cta-final .btn-ghost:hover,.cta-final .cta-sec:hover,.art-cta .btn-outline:hover{background:#f0ede4!important;color:#19392f!important}
+
+/* ============ Cabeceras de página: papel, como la home ============ */
+.art-hero,.blog-hero,.page-hero{background:#f0ede4!important;color:#19392f!important;border-bottom:1px solid #cbd0c2!important;padding-top:72px!important;padding-bottom:60px!important;min-height:0!important}
+.art-hero::before,.art-hero::after,.blog-hero::before,.blog-hero::after,.page-hero::before,.page-hero::after{display:none!important}
+.art-hero h1,.blog-hero h1,.page-hero h1{color:#19392f!important;font-size:clamp(38px,5vw,64px)!important;line-height:1.02!important;letter-spacing:-.035em!important}
+.art-hero h1 em,.blog-hero h1 em,.page-hero h1 em{color:#a85637!important;font-style:normal!important}
+.art-hero p,.blog-hero p,.page-hero p,.art-excerpt,.art-meta,.art-meta *,.art-hero .sub,.page-hero .sub{color:#56695f!important}
+.art-meta a{color:#56695f!important;text-decoration:none}
+.art-tag,.art-breadcrumb,.art-breadcrumb a,.bh-label,.ph-label,.ph-tag,.hero-label,.page-hero .eyebrow,.blog-hero .eyebrow,.page-hero [class*="label"],.page-hero [class*="eyebrow"],.page-hero [class*="tag"]{color:#a85637!important}
+.page-hero small,.page-hero .ph-note,.page-hero [class*="note"],.blog-hero [class*="note"]{color:#56695f!important}
+
+/* Titulares y acentos del contenido: acento óxido, sin cursiva */
+h1 em,h2 em,h3 em{font-style:normal!important;color:#a85637}
+
+/* ============ Índice del blog ============ */
+.bl-shell{max-width:1380px;margin:0 auto;padding:0 40px}
+.bl-hero{background:#f0ede4;border-bottom:1px solid #cbd0c2;padding:90px 0 70px}
+.bl-eyebrow{font:10px/1.4 Arial,Helvetica,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:#a85637;margin:0 0 24px}
+.bl-hero h1{font:400 clamp(52px,7.4vw,112px)/.96 NewsreaderClavia,Georgia,serif;letter-spacing:-.045em;color:#19392f;margin:0 0 34px;max-width:1100px}
+.bl-hero h1 em{font-style:normal;color:#a85637}
+.bl-lead{font:clamp(16px,1.6vw,20px)/1.55 Arial,Helvetica,sans-serif;color:#56695f;max-width:620px;margin:0}
+.bl-main{background:#f0ede4;padding:56px 0 100px}
+.bl-bytopic{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;border-top:1px solid #19392f;padding:22px 0 26px;margin-bottom:12px}
+.bl-bytopic strong{display:block;font:400 24px/1.15 NewsreaderClavia,Georgia,serif;color:#19392f;margin-bottom:6px}
+.bl-bytopic span{font:14px/1.5 Arial,Helvetica,sans-serif;color:#56695f}
+.bl-link{display:inline-flex;gap:26px;border-bottom:1px solid currentColor;padding-bottom:8px;font:600 13px Arial,Helvetica,sans-serif;color:#19392f;text-decoration:none}
+.bl-link i,.bl-more i{font-style:normal}
+.bl-filters{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 44px}
+.bl-filter{background:transparent;border:1px solid #19392f;color:#19392f;font:12px/1 Arial,Helvetica,sans-serif;padding:11px 16px;cursor:pointer;border-radius:0;transition:background .25s,color .25s}
+.bl-filter:hover,.bl-filter.active{background:#19392f;color:#f0ede4}
+.bl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.bl-card{display:flex;flex-direction:column;gap:14px;border-top:1px solid #19392f;padding:22px 0 38px;text-decoration:none;color:#19392f;transition:opacity .2s}
+.bl-card[hidden]{display:none}
+.bl-card:hover{opacity:.7}
+.bl-tag{font:10px/1.5 Arial,Helvetica,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:#a85637}
+.bl-card h2{font:400 28px/1.08 NewsreaderClavia,Georgia,serif;letter-spacing:-.025em;margin:0;color:#19392f}
+.bl-card p{font:14px/1.6 Arial,Helvetica,sans-serif;color:#56695f;margin:0}
+.bl-more{margin-top:auto;font:600 13px Arial,Helvetica,sans-serif;color:#19392f}
+.bl-newsletter{border-top:1px solid #19392f;margin-top:30px;padding-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.bl-newsletter h3{font:400 34px/1.05 NewsreaderClavia,Georgia,serif;letter-spacing:-.03em;color:#19392f;margin:0 0 10px}
+.bl-newsletter p{font:14px/1.6 Arial,Helvetica,sans-serif;color:#56695f;margin:0}
+.bl-newsletter .nl-form{display:flex;gap:10px;max-width:none;margin:0}
+.bl-newsletter .nl-input{flex:1;padding:14px 16px;border:1px solid #19392f;border-radius:0;background:transparent;font:14px Arial,Helvetica,sans-serif;color:#19392f;outline:none}
+.bl-newsletter .nl-input:focus{border-color:#a85637}
+@media(max-width:1000px){.bl-grid{grid-template-columns:1fr 1fr}.bl-newsletter{grid-template-columns:1fr}}
+@media(max-width:700px){.bl-shell{padding:0 24px}.bl-hero{padding:56px 0 48px}.bl-grid{grid-template-columns:1fr}.bl-newsletter .nl-form{flex-direction:column}}
+
+/* Cabeceras de páginas legales */
+.legal-hero{background:#f0ede4!important;border-bottom:1px solid #cbd0c2!important;padding:72px 40px 56px!important}
+.legal-hero h1{color:#19392f!important;font-size:clamp(36px,4.4vw,56px)!important;line-height:1.02!important;letter-spacing:-.035em!important}
+.legal-hero p,.legal-hero [class*="meta"],.legal-hero [class*="update"]{color:#56695f!important}
+.page-hero [class*="byline"],.page-hero [class*="meta"],.page-hero [class*="sub"]{color:#56695f!important}
+.page-hero [class*="byline"] a{color:#19392f!important}
+.page-hero .btn-main,.page-hero .ph-cta,.page-hero .cta{color:#f0ede4!important}
+/* Botón principal sobre cabeceras de papel: aplica el estilo de botón general (no heredar color de enlace) */
+.page-hero a.ph-cta,.page-hero a.btn-main,.page-hero a.cta,.art-hero a.btn-main{color:#f0ede4!important}

@@ -132,206 +132,65 @@ nav.nav-dark:not(.stuck) .nav-links a:hover{color:#fff}
 nav.nav-dark:not(.stuck) .ham span{background:#fff}
 </style>
 <link rel="stylesheet" href="/assets/gestoria/tema-nuevo.css">
+<link rel="stylesheet" href="/assets/gestoria/site-shell.css?v=20261214">
 </head>
 <body>
-<nav id="nav" class="nav-dark">
-  <div class="wrap">
-    <div class="nav-row">
-      <a href="../index.html" class="logo">
-        <span class="logo-text">clavia</span>
-        <span class="logo-dot"></span>
-      </a>
-      <ul class="nav-links">
-        <li><a href="../index.html#como-funciona">Cómo funciona</a></li>
-          <li><a href="../index.html#precios">Precios</a></li>
-          <li><a href="../index.html#por-que">Por qué Clavia</a></li>
-          <li><a href="../index.html#sobre-clavia">Sobre Clavia</a></li>
-          <li><a href="/guias-autonomos">Guías fiscales</a></li>
-          <li><a href="../index.html#faq">FAQ</a></li>
-          <li><a href="/empezar" class="nav-cta">Empezar ahora</a></li>
-      </ul>
-      <div class="ham" onclick="toggleMenu()"><span></span><span></span><span></span></div>
-    </div>
+<div class="sh-header" role="banner">
+  <div class="sh-inner">
+    <a class="sh-logo" href="/" aria-label="Clavia, volver al inicio"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a>
+    <div class="sh-desktop-nav" role="navigation" aria-label="Navegación principal"><a href="/#proceso">Cómo funciona</a><a href="/#portal">El portal</a><a href="/especialidades/">Especialidades</a><a href="/#precios">Planes</a><a href="/guias-autonomos">Guías</a><a href="/blog/">Blog</a></div>
+    <a href="/consulta/" class="sh-action">Cuéntanos tu caso <span aria-hidden="true">↗</span></a>
+    <button class="sh-toggle" type="button" aria-controls="sh-mobile-nav" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
   </div>
-</nav>
-<div class="mob" id="mob">
-  <span class="mob-x" onclick="toggleMenu()">×</span>
-  <a href="../index.html#como-funciona" onclick="toggleMenu()">Cómo funciona</a>
-  <a href="../index.html#precios" onclick="toggleMenu()">Precios</a>
-  <a href="../index.html#por-que" onclick="toggleMenu()">Por qué Clavia</a>
-  <a href="../index.html#sobre-mi" onclick="toggleMenu()">Sobre mí</a>
-  <a href="../index.html#faq" onclick="toggleMenu()">FAQ</a>
-  <a href="/empezar" onclick="toggleMenu()" style="color:var(--coral)">Empezar ahora →</a>
+  <div class="sh-mobile-nav" id="sh-mobile-nav" role="navigation" aria-label="Menú móvil" hidden><a href="/#proceso">Cómo funciona</a><a href="/#portal">El portal</a><a href="/especialidades/">Especialidades</a><a href="/#precios">Planes</a><a href="/guias-autonomos">Guías fiscales</a><a href="/blog/">Blog</a><a href="/sobre-clavia">Sobre Clavia</a><a href="/consulta/">Cuéntanos tu caso</a></div>
 </div>
-<div class="blog-hero">
-  <div class="blog-hero-inner">
-    <div class="bh-tag">Blog fiscal · Clavia</div>
-    <h1>Fiscalidad explicada <br><em>sin tecnicismos</em></h1>
-    <p>Guías prácticas, novedades de Hacienda y recursos útiles para autónomos que quieren entender sus obligaciones fiscales sin volverse locos.</p>
-  </div>
-</div>
-  <div class="blog-wrap">
-  <div style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:30px;padding:18px 20px;background:var(--cream2);border:1px solid var(--line);border-radius:8px">
-    <div><strong style="display:block;font-family:var(--serif);font-size:20px;font-weight:400;margin-bottom:3px">¿Buscas una respuesta por tema?</strong><span style="font-size:13px;color:var(--grey)">Consulta el mapa de altas, trimestres, facturación, Renta y Seguridad Social.</span></div>
-    <a href="/guias-autonomos" style="font-size:13px;color:var(--coral);font-weight:700;white-space:nowrap">Ver todas las guías →</a>
-  </div>
-  <div class="categories">
-    <button class="cat-btn active">Todos</button>
-    <button class="cat-btn">IRPF y Renta</button>
-    <button class="cat-btn">IVA</button>
-    <button class="cat-btn">Autónomos</button>
-    <button class="cat-btn">Novedades AEAT</button>
-  </div>
-  <!-- Artículos destacados -->
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-bottom:16px">
-    <a href="/blog/verifactu-aplazamiento-octubre-2028-que-dice-el-boe" style="background:var(--forest);border-radius:16px;padding:28px;text-decoration:none;display:flex;flex-direction:column;gap:12px;transition:box-shadow .2s;position:relative;overflow:hidden" onmouseover="this.style.boxShadow='0 8px 32px rgba(28,14,8,.25)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--coral);font-weight:700">Facturación · Novedades · Nuevo</div>
-      <h2 style="font-family:var(--serif);font-size:20px;font-weight:400;color:#fff;line-height:1.25;margin:0">VeriFactu: aplazamiento oficial a 2028</h2>
-      <p style="font-size:13px;color:rgba(255,255,255,.45);line-height:1.65;margin:0">El RDL 43/2026 ya está publicado: el plazo para adaptar los sistemas afectados llega a octubre de 2028.</p>
-      <span style="font-size:13px;color:var(--coral);font-weight:600">Leer →</span>
-    </a>
-    <a href="/blog/regularizacion-cuotas-autonomos-2026-que-hacer" style="background:var(--forest);border-radius:16px;padding:28px;text-decoration:none;display:flex;flex-direction:column;gap:12px;transition:box-shadow .2s;position:relative;overflow:hidden" onmouseover="this.style.boxShadow='0 8px 32px rgba(28,14,8,.25)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--coral);font-weight:700">Seguridad Social · RETA · Nuevo</div>
-      <h2 style="font-family:var(--serif);font-size:20px;font-weight:400;color:#fff;line-height:1.25;margin:0">Regularización anual de cuotas: cómo revisar la resolución</h2>
-      <p style="font-size:13px;color:rgba(255,255,255,.45);line-height:1.65;margin:0">Qué revisar en Import@ss: ejercicio, datos utilizados, plazos de pago o devolución y vías indicadas en tu resolución.</p>
-      <span style="font-size:13px;color:var(--coral);font-weight:600">Leer →</span>
-    </a>
-    <a href="/blog/vinted-wallapop-tiktok-shop-dac7-autonomos-2026" style="background:var(--forest);border-radius:16px;padding:28px;text-decoration:none;display:flex;flex-direction:column;gap:12px;transition:box-shadow .2s;position:relative;overflow:hidden" onmouseover="this.style.boxShadow='0 8px 32px rgba(28,14,8,.25)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--coral);font-weight:700">DAC7 · Marketplaces</div>
-      <h2 style="font-family:var(--serif);font-size:20px;font-weight:400;color:#fff;line-height:1.25;margin:0">Vinted, Wallapop y TikTok Shop: Cuándo Tributa y Cuándo Darte de Alta</h2>
-      <p style="font-size:13px;color:rgba(255,255,255,.45);line-height:1.65;margin:0">DAC7 obliga a las plataformas a informar desde 30 ventas o más de 2.000€/año. Lo que de verdad decide si pagas: objetos usados vs. reventa habitual.</p>
-      <span style="font-size:13px;color:var(--coral);font-weight:600">Leer →</span>
-    </a>
-    <a href="/blog/impuestos-influencers-creadores-contenido-2026" style="background:var(--forest);border-radius:16px;padding:28px;text-decoration:none;display:flex;flex-direction:column;gap:12px;transition:box-shadow .2s;position:relative;overflow:hidden" onmouseover="this.style.boxShadow='0 8px 32px rgba(28,14,8,.25)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--coral);font-weight:700">Influencers · Creadores</div>
-      <h2 style="font-family:var(--serif);font-size:20px;font-weight:400;color:#fff;line-height:1.25;margin:0">Impuestos de Influencers y Plataformas Extranjeras</h2>
-      <p style="font-size:13px;color:rgba(255,255,255,.45);line-height:1.65;margin:0">DAC7, IVA con plataformas extranjeras, W-8BEN y gastos deducibles. Guía fiscal completa para creadores de contenido en España.</p>
-      <span style="font-size:13px;color:var(--coral);font-weight:600">Leer →</span>
-    </a>
-    <a href="/blog/regularizacion-cuotas-reta-renta-2025" style="background:var(--forest);border-radius:16px;padding:28px;text-decoration:none;display:flex;flex-direction:column;gap:12px;transition:box-shadow .2s;position:relative;overflow:hidden" onmouseover="this.style.boxShadow='0 8px 32px rgba(28,14,8,.25)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--coral);font-weight:700">Renta 2025 · Novedad</div>
-      <h2 style="font-family:var(--serif);font-size:20px;font-weight:400;color:#fff;line-height:1.25;margin:0">Casillas 0196 y 0197: la Regularización RETA que el Borrador No Rellena</h2>
-      <p style="font-size:13px;color:rgba(255,255,255,.45);line-height:1.65;margin:0">Más de 1,5 millones de autónomos deben declararlo manualmente. Si confirmas el borrador sin revisarlo, puede costarte dinero.</p>
-      <span style="font-size:13px;color:var(--coral);font-weight:600">Leer →</span>
-    </a>
-    <a href="/blog/renta-2025-autonomos" style="background:var(--forest);border-radius:16px;padding:28px;text-decoration:none;display:flex;flex-direction:column;gap:12px;transition:box-shadow .2s;position:relative;overflow:hidden" onmouseover="this.style.boxShadow='0 8px 32px rgba(28,14,8,.25)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--coral);font-weight:700">IRPF · Renta 2025</div>
-      <h2 style="font-family:var(--serif);font-size:20px;font-weight:400;color:#fff;line-height:1.25;margin:0">La Renta 2025 para Autónomos: el Borrador No Vale Nada y Hacienda Ya lo Sabe Todo</h2>
-      <p style="font-size:13px;color:rgba(255,255,255,.45);line-height:1.65;margin:0">Todo lo que debes revisar antes del 30 de junio: deducciones olvidadas, errores frecuentes y plazos clave.</p>
-      <span style="font-size:13px;color:var(--coral);font-weight:600">Leer →</span>
-    </a>
-    <a href="/blog/verifactu-factura-electronica-autonomos" style="background:#fff;border-radius:16px;padding:28px;border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column;gap:12px;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 8px 32px rgba(25,57,47,.1)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--sage);font-weight:700">Facturación · Novedades</div>
-      <h2 style="font-family:var(--serif);font-size:20px;font-weight:400;color:var(--ink);line-height:1.25;margin:0">VeriFactu para Autónomos: Requisitos y Plazos de 2027</h2>
-      <p style="font-size:13px;color:var(--grey);line-height:1.65;margin:0">Qué exige a los sistemas de facturación, en qué se diferencia de la factura electrónica y cuándo deben adaptarse los autónomos.</p>
-      <span style="font-size:13px;color:var(--coral);font-weight:600">Leer →</span>
-    </a>
-    <a href="/blog/cuota-autonomos-2026-ingresos-reales" style="background:#fff;border-radius:16px;padding:28px;border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column;gap:12px;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 8px 32px rgba(25,57,47,.1)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--sage);font-weight:700">Seguridad Social · Cuota</div>
-      <h2 style="font-family:var(--serif);font-size:20px;font-weight:400;color:var(--ink);line-height:1.25;margin:0">Cuota de Autónomos 2026 por Ingresos Reales</h2>
-      <p style="font-size:13px;color:var(--grey);line-height:1.65;margin:0">El sistema de ingresos reales cambia tu cuota cada año. Así funciona, cómo calcularla y cuándo cambiarla.</p>
-      <span style="font-size:13px;color:var(--coral);font-weight:600">Leer →</span>
-    </a>
-    <a href="/blog/autonomo-a-sociedad-limitada-cuando-compensa-2026" style="background:#fff;border-radius:16px;padding:28px;border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column;gap:12px;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 8px 32px rgba(25,57,47,.1)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--sage);font-weight:700">Fiscalidad · SL vs Autónomo</div>
-      <h2 style="font-family:var(--serif);font-size:20px;font-weight:400;color:var(--ink);line-height:1.25;margin:0">De Autónomo a SL: Cuándo Compensa de Verdad (con Números 2026)</h2>
-      <p style="font-size:13px;color:var(--grey);line-height:1.65;margin:0">IS 19%/21% vs IRPF, 3 escenarios de retención y la subida de la cuota societaria a 448€/mes — el mito de los 60.000€ desmontado.</p>
-      <span style="font-size:13px;color:var(--coral);font-weight:600">Leer →</span>
-    </a>
-  </div>
 
-  <!-- Más artículos -->
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:72px">
-    <a href="/blog/iva-franquiciado-autonomos" style="background:#fff;border-radius:12px;padding:20px;border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column;gap:8px;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 4px 16px rgba(28,14,8,.08)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--sage);font-weight:700">IVA · Actualidad</div>
-      <h2 style="font-family:var(--serif);font-size:16px;font-weight:400;color:var(--ink);line-height:1.3;margin:0">IVA Franquiciado para Autónomos: Estado Real en España</h2>
-      <span style="font-size:12px;color:var(--coral);font-weight:600;margin-top:auto">Leer →</span>
-    </a>
-    <a href="/blog/gastos-deducibles-autonomos-2026" style="background:#fff;border-radius:12px;padding:20px;border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column;gap:8px;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 4px 16px rgba(28,14,8,.08)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--sage);font-weight:700">IRPF · Deducciones</div>
-      <h2 style="font-family:var(--serif);font-size:16px;font-weight:400;color:var(--ink);line-height:1.3;margin:0">Gastos Deducibles para Autónomos: la Guía Completa 2026</h2>
-      <span style="font-size:12px;color:var(--coral);font-weight:600;margin-top:auto">Leer →</span>
-    </a>
-    <a href="/blog/cuanto-cuesta-ser-autonomo-2026" style="background:#fff;border-radius:12px;padding:20px;border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column;gap:8px;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 4px 16px rgba(28,14,8,.08)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--sage);font-weight:700">Costes · RETA</div>
-      <h2 style="font-family:var(--serif);font-size:16px;font-weight:400;color:var(--ink);line-height:1.3;margin:0">¿Cuánto Cuesta Ser Autónomo en 2026? La Cuenta Completa</h2>
-      <span style="font-size:12px;color:var(--coral);font-weight:600;margin-top:auto">Leer →</span>
-    </a>
-    <a href="/blog/bizum-hacienda-autonomos-2026" style="background:#fff;border-radius:12px;padding:20px;border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column;gap:8px;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 4px 16px rgba(28,14,8,.08)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--sage);font-weight:700">Novedades · Hacienda</div>
-      <h2 style="font-family:var(--serif);font-size:16px;font-weight:400;color:var(--ink);line-height:1.3;margin:0">Bizum y Hacienda en 2026: Qué se Informa Realmente</h2>
-      <span style="font-size:12px;color:var(--coral);font-weight:600;margin-top:auto">Leer →</span>
-    </a>
-    <a href="/blog/retencion-irpf-facturas-autonomos" style="background:#fff;border-radius:12px;padding:20px;border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column;gap:8px;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 4px 16px rgba(28,14,8,.08)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--sage);font-weight:700">IRPF · Facturación</div>
-      <h2 style="font-family:var(--serif);font-size:16px;font-weight:400;color:var(--ink);line-height:1.3;margin:0">Retención IRPF en Facturas: Cuándo Ponerla y Cuándo No</h2>
-      <span style="font-size:12px;color:var(--coral);font-weight:600;margin-top:auto">Leer →</span>
-    </a>
-    <a href="/blog/impuestos-actores-ingresos-esporadicos-2026" style="background:#fff;border-radius:12px;padding:20px;border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column;gap:8px;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 4px 16px rgba(28,14,8,.08)'" onmouseout="this.style.boxShadow='none'">
-      <div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--sage);font-weight:700">Actores · Artistas</div>
-      <h2 style="font-family:var(--serif);font-size:16px;font-weight:400;color:var(--ink);line-height:1.3;margin:0">Hacienda y los Actores: IRPF con Ingresos Esporádicos y Mixtos</h2>
-      <span style="font-size:12px;color:var(--coral);font-weight:600;margin-top:auto">Leer →</span>
-    </a>
+<section class="bl-hero">
+  <div class="bl-shell">
+    <p class="bl-eyebrow">Blog fiscal · Clavia</p>
+    <h1>Fiscalidad explicada <em>sin tecnicismos.</em></h1>
+    <p class="bl-lead">Guías prácticas, novedades de Hacienda y recursos útiles para autónomos que quieren entender sus obligaciones fiscales sin volverse locos.</p>
   </div>
-  <div class="newsletter">
-    <h3>Novedades fiscales en tu bandeja</h3>
-    <p>Una vez al mes, un resumen de los cambios que afectan a los autónomos. Sin spam, sin letra pequeña.</p>
-    <div class="nl-form">
-      <input type="email" class="nl-input" placeholder="tu@email.com">
-      <button class="nl-btn">Suscribirme</button>
+</section>
+<main class="bl-main" id="contenido">
+  <div class="bl-shell">
+    <div class="bl-bytopic"><div><strong>¿Buscas una respuesta por tema?</strong><span>Consulta el mapa de altas, trimestres, facturación, Renta y Seguridad Social.</span></div><a class="bl-link" href="/guias-autonomos">Ver todas las guías <i aria-hidden="true">↗</i></a></div>
+    <div class="bl-filters" role="group" aria-label="Filtrar artículos por tema">
+      <button type="button" class="bl-filter active" data-filter="all">Todos</button>
+      <button type="button" class="bl-filter" data-filter="irpf">IRPF y Renta</button>
+      <button type="button" class="bl-filter" data-filter="iva">IVA y facturación</button>
+      <button type="button" class="bl-filter" data-filter="autonomos">Autónomos</button>
+      <button type="button" class="bl-filter" data-filter="novedades">Novedades AEAT</button>
     </div>
-  </div>
-</div>
-<footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <a href="../index.html" class="flogo">
-          <span class="flogo-w">clavia</span>
-          <span class="flogo-d"></span>
-        </a>
-        <p class="ftag">Gestoría online para autónomos, creativos y emprendedores digitales.</p>
-        <p class="ftag" style="margin-top:8px;font-size:11px;opacity:.5"><a href="mailto:info@clavia.es" style="color:inherit">info@clavia.es</a><br><a href="https://wa.me/34634450038" target="_blank" rel="noopener" style="color:inherit">634 450 038</a></p>
-      </div>
-      <div>
-        <div class="fh">Servicios</div>
-        <ul class="fli">
-          <li><a href="../index.html#precios">Completo — 49€ + IVA/mes</a></li>
-          <li><a href="../index.html#precios">Premium — 64€ + IVA/mes</a></li>
-          <li><a href="/empezar">Recibir propuesta</a></li>
-        </ul>
-      </div>
-      <div>
-        <div class="fh">Empresa</div>
-        <ul class="fli">
-          <li><a href="../index.html#como-funciona">Cómo funciona</a></li>
-          <li><a href="../index.html#sobre-clavia">Sobre Clavia</a></li>
-          <li><a href="../index.html#por-que">Por qué Clavia</a></li>
-          <li><a href="../index.html#faq">FAQ</a></li>
-          <li><a href="../blog/index.html">Blog fiscal</a></li>
-          <li><a href="/guias-autonomos">Guías para autónomos</a></li>
-        </ul>
-      </div>
-      <div>
-        <div class="fh">Especialidades</div>
-        <ul class="fli">
-          <li><a href="../especialidades/musicos-artistas">Músicos y artistas</a></li>
-          <li><a href="../especialidades/freelances-digitales">Freelances digitales</a></li>
-          <li><a href="../especialidades/influencers">Influencers y creadores</a></li>
-          <li><a href="../especialidades/nomadas-digitales">Nómadas digitales</a></li>
-        </ul>
-      </div>
+    <div class="bl-grid">
+<a class="bl-card" href="/blog/verifactu-aplazamiento-octubre-2028-que-dice-el-boe" data-cat="iva novedades"><span class="bl-tag">Facturación · Novedades · Nuevo</span><h2>VeriFactu: aplazamiento oficial a 2028</h2><p>El RDL 43/2026 ya está publicado: el plazo para adaptar los sistemas afectados llega a octubre de 2028.</p><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
+      <a class="bl-card" href="/blog/regularizacion-cuotas-autonomos-2026-que-hacer" data-cat="autonomos novedades"><span class="bl-tag">Seguridad Social · RETA · Nuevo</span><h2>Regularización anual de cuotas: cómo revisar la resolución</h2><p>Qué revisar en Import@ss: ejercicio, datos utilizados, plazos de pago o devolución y vías indicadas en tu resolución.</p><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
+      <a class="bl-card" href="/blog/vinted-wallapop-tiktok-shop-dac7-autonomos-2026" data-cat="autonomos"><span class="bl-tag">DAC7 · Marketplaces</span><h2>Vinted, Wallapop y TikTok Shop: Cuándo Tributa y Cuándo Darte de Alta</h2><p>DAC7 obliga a las plataformas a informar desde 30 ventas o más de 2.000€/año. Lo que de verdad decide si pagas: objetos usados vs. reventa habitual.</p><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
+      <a class="bl-card" href="/blog/impuestos-influencers-creadores-contenido-2026" data-cat="autonomos"><span class="bl-tag">Influencers · Creadores</span><h2>Impuestos de Influencers y Plataformas Extranjeras</h2><p>DAC7, IVA con plataformas extranjeras, W-8BEN y gastos deducibles. Guía fiscal completa para creadores de contenido en España.</p><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
+      <a class="bl-card" href="/blog/regularizacion-cuotas-reta-renta-2025" data-cat="irpf autonomos novedades"><span class="bl-tag">Renta 2025 · Novedad</span><h2>Casillas 0196 y 0197: la Regularización RETA que el Borrador No Rellena</h2><p>Más de 1,5 millones de autónomos deben declararlo manualmente. Si confirmas el borrador sin revisarlo, puede costarte dinero.</p><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
+      <a class="bl-card" href="/blog/renta-2025-autonomos" data-cat="irpf novedades"><span class="bl-tag">IRPF · Renta 2025</span><h2>La Renta 2025 para Autónomos: el Borrador No Vale Nada y Hacienda Ya lo Sabe Todo</h2><p>Todo lo que debes revisar antes del 30 de junio: deducciones olvidadas, errores frecuentes y plazos clave.</p><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
+      <a class="bl-card" href="/blog/verifactu-factura-electronica-autonomos" data-cat="iva novedades"><span class="bl-tag">Facturación · Novedades</span><h2>VeriFactu para Autónomos: Requisitos y Plazos de 2027</h2><p>Qué exige a los sistemas de facturación, en qué se diferencia de la factura electrónica y cuándo deben adaptarse los autónomos.</p><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
+      <a class="bl-card" href="/blog/cuota-autonomos-2026-ingresos-reales" data-cat="autonomos"><span class="bl-tag">Seguridad Social · Cuota</span><h2>Cuota de Autónomos 2026 por Ingresos Reales</h2><p>El sistema de ingresos reales cambia tu cuota cada año. Así funciona, cómo calcularla y cuándo cambiarla.</p><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
+      <a class="bl-card" href="/blog/autonomo-a-sociedad-limitada-cuando-compensa-2026" data-cat="autonomos"><span class="bl-tag">Fiscalidad · SL vs Autónomo</span><h2>De Autónomo a SL: Cuándo Compensa de Verdad (con Números 2026)</h2><p>IS 19%/21% vs IRPF, 3 escenarios de retención y la subida de la cuota societaria a 448€/mes — el mito de los 60.000€ desmontado.</p><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
+      <a class="bl-card" href="/blog/iva-franquiciado-autonomos" data-cat="iva novedades"><span class="bl-tag">IVA · Actualidad</span><h2>IVA Franquiciado para Autónomos: Estado Real en España</h2><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
+      <a class="bl-card" href="/blog/gastos-deducibles-autonomos-2026" data-cat="irpf"><span class="bl-tag">IRPF · Deducciones</span><h2>Gastos Deducibles para Autónomos: la Guía Completa 2026</h2><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
+      <a class="bl-card" href="/blog/cuanto-cuesta-ser-autonomo-2026" data-cat="autonomos"><span class="bl-tag">Costes · RETA</span><h2>¿Cuánto Cuesta Ser Autónomo en 2026? La Cuenta Completa</h2><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
+      <a class="bl-card" href="/blog/bizum-hacienda-autonomos-2026" data-cat="novedades"><span class="bl-tag">Novedades · Hacienda</span><h2>Bizum y Hacienda en 2026: Qué se Informa Realmente</h2><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
+      <a class="bl-card" href="/blog/retencion-irpf-facturas-autonomos" data-cat="irpf iva"><span class="bl-tag">IRPF · Facturación</span><h2>Retención IRPF en Facturas: Cuándo Ponerla y Cuándo No</h2><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
+      <a class="bl-card" href="/blog/impuestos-actores-ingresos-esporadicos-2026" data-cat="irpf autonomos novedades"><span class="bl-tag">Actores · Artistas</span><h2>Hacienda y los Actores: IRPF con Ingresos Esporádicos y Mixtos</h2><span class="bl-more">Leer <i aria-hidden="true">↗</i></span></a>
     </div>
-    <div class="fbot">
-      <div class="fcp">© 2026 Clavia · clavia.es · Gestoría online para autónomos</div>
-      <div class="fleg">
-        <a href="../privacidad.html">Política de privacidad</a>
-        <a href="../aviso-legal.html">Aviso legal</a>
-        <a href="../cookies.html">Política de cookies</a>
+    <div class="bl-newsletter">
+      <h3>Novedades fiscales en tu bandeja</h3>
+      <p>Una vez al mes, un resumen de los cambios que afectan a los autónomos. Sin spam, sin letra pequeña.</p>
+      <div class="nl-form">
+        <input type="email" class="nl-input" placeholder="tu@email.com" aria-label="Tu email">
+        <button class="nl-btn" type="button">Suscribirme</button>
       </div>
     </div>
   </div>
-</footer>
+</main>
+<div class="sh-footer" role="contentinfo"><div class="sh-footer-inner"><a class="sh-logo" href="/" aria-label="Clavia, volver al inicio"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a><div class="sh-footer-cols"><p>Gestoría online para autónomos en España.<br>Atención desde Valencia por email y WhatsApp.<br><a href="mailto:info@clavia.es">info@clavia.es</a></p><div><a href="/autonomos">Gestoría</a><a href="/alta-autonomo">Alta de autónomo</a><a href="/especialidades/">Especialidades</a><a href="/tramites">Trámites</a></div><div><a href="/guias-autonomos">Guías</a><a href="/blog/">Blog</a><a href="/sobre-clavia">Sobre Clavia</a><a href="/criterios-editoriales">Criterios editoriales</a></div><div><a href="/aviso-legal">Aviso legal</a><a href="/privacidad">Privacidad</a><a href="/cookies">Cookies</a><a href="/seguridad">Seguridad</a></div></div></div></div>
+
 <div class="cookie-banner" id="cookieBanner">
   <p>Usamos cookies técnicas y analíticas para mejorar tu experiencia. <a href="../cookies.html">Política de cookies</a></p>
   <div class="cookie-btns">
@@ -349,12 +208,15 @@ function toggleMenu(){document.getElementById('mob').classList.toggle('open')}
 function doFaq(btn){const row=btn.closest('.frow');const was=row.classList.contains('open');document.querySelectorAll('.frow.open').forEach(r=>r.classList.remove('open'));if(!was)row.classList.add('open')}
 const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');obs.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
-document.querySelectorAll('.cat-btn').forEach(btn=>{
+document.querySelectorAll('.bl-filter').forEach(btn=>{
   btn.addEventListener('click',()=>{
-    document.querySelectorAll('.cat-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.bl-filter').forEach(b=>b.classList.remove('active'));
     btn.classList.add('active');
+    const f=btn.dataset.filter;
+    document.querySelectorAll('.bl-card').forEach(c=>{c.hidden=!(f==='all'||c.dataset.cat.split(' ').includes(f))});
   });
 });
 </script>
+<script src="/assets/gestoria/site-shell.js?v=20261214" defer></script>
 </body>
 </html>

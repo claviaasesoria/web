@@ -114,14 +114,19 @@ footer a{color:var(--grey2);text-decoration:underline;text-underline-offset:3px}
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cuánto cuesta el alta en Hacienda?","acceptedAnswer":{"@type":"Answer","text":"El alta en Hacienda mediante el Modelo 036 tiene un coste de 49€ + IVA, pago único. Incluye orientación para elegir el epígrafe IAE correcto."}},{"@type":"Question","name":"¿Qué incluye un trimestre suelto?","acceptedAnswer":{"@type":"Answer","text":"El servicio de trimestre suelto cuesta 119€ + IVA e incluye la preparación y presentación del Mod. 303 (IVA) y el Mod. 130 (IRPF fraccionado). No incluye modelos anuales ni declaraciones informativas posteriores. Modelos adicionales como el 111, 115 o 349 se añaden a 29€ + IVA cada uno."}},{"@type":"Question","name":"¿Puedo contratar solo la declaración de la Renta?","acceptedAnswer":{"@type":"Answer","text":"Sí. La declaración de la Renta como servicio puntual tiene un coste desde 65€ + IVA según complejidad. El importe se confirma antes de empezar."}}]}
 </script>
 <link rel="stylesheet" href="/assets/gestoria/tema-nuevo.css">
+<link rel="stylesheet" href="/assets/gestoria/site-shell.css?v=20261214">
 </head>
 <body>
-<nav>
-  <a href="/" class="logo">
-    <span class="logo-text">clavia</span><span class="logo-dot"></span>
-  </a>
-  <a href="/empezar" class="back">← Volver</a>
-</nav>
+<div class="sh-header" role="banner">
+  <div class="sh-inner">
+    <a class="sh-logo" href="/" aria-label="Clavia, volver al inicio"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a>
+    <div class="sh-desktop-nav" role="navigation" aria-label="Navegación principal"><a href="/#proceso">Cómo funciona</a><a href="/#portal">El portal</a><a href="/especialidades/">Especialidades</a><a href="/#precios">Planes</a><a href="/guias-autonomos">Guías</a><a href="/blog/">Blog</a></div>
+    <a href="/consulta/" class="sh-action">Cuéntanos tu caso <span aria-hidden="true">↗</span></a>
+    <button class="sh-toggle" type="button" aria-controls="sh-mobile-nav" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
+  </div>
+  <div class="sh-mobile-nav" id="sh-mobile-nav" role="navigation" aria-label="Menú móvil" hidden><a href="/#proceso">Cómo funciona</a><a href="/#portal">El portal</a><a href="/especialidades/">Especialidades</a><a href="/#precios">Planes</a><a href="/guias-autonomos">Guías fiscales</a><a href="/blog/">Blog</a><a href="/sobre-clavia">Sobre Clavia</a><a href="/consulta/">Cuéntanos tu caso</a></div>
+</div>
+
 
 <main>
   <div class="eyebrow">Sin suscripción</div>
@@ -231,11 +236,11 @@ footer a{color:var(--grey2);text-decoration:underline;text-underline-offset:3px}
   </div>
 </main>
 
-<footer>
-  <a href="/privacidad">Privacidad</a> · <a href="/aviso-legal">Aviso legal</a> · clavia.es
-</footer>
+<div class="sh-footer" role="contentinfo"><div class="sh-footer-inner"><a class="sh-logo" href="/" aria-label="Clavia, volver al inicio"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a><div class="sh-footer-cols"><p>Gestoría online para autónomos en España.<br>Atención desde Valencia por email y WhatsApp.<br><a href="mailto:info@clavia.es">info@clavia.es</a></p><div><a href="/autonomos">Gestoría</a><a href="/alta-autonomo">Alta de autónomo</a><a href="/especialidades/">Especialidades</a><a href="/tramites">Trámites</a></div><div><a href="/guias-autonomos">Guías</a><a href="/blog/">Blog</a><a href="/sobre-clavia">Sobre Clavia</a><a href="/criterios-editoriales">Criterios editoriales</a></div><div><a href="/aviso-legal">Aviso legal</a><a href="/privacidad">Privacidad</a><a href="/cookies">Cookies</a><a href="/seguridad">Seguridad</a></div></div></div></div>
+
 <script>function toggleFaq(btn){const a=btn.nextElementSibling;const open=btn.classList.toggle('open');a.classList.toggle('open',open)}</script>
 <script src="/assets/clavia-tracking.js?v=20260826-1"></script>
 <script>ClaviaTracking.init({trackClicks:true})</script>
+<script src="/assets/gestoria/site-shell.js?v=20261214" defer></script>
 </body>
 </html>
