@@ -19,8 +19,8 @@
   --gold:#B45309; --gold-l:#FFFBEB;
   --border:#E8DDD5;
   --serif:'Fraunces',Georgia,serif;
-  --sans:'DM Sans',system-ui,sans-serif;
-  --mono:'DM Mono',monospace;
+  --sans:NewsreaderClavia,Georgia,serif;
+  --mono:NewsreaderClavia,Georgia,serif;
   --r:10px; --r-sm:6px;
   --sh:0 2px 12px rgba(28,20,16,.06), 0 1px 3px rgba(28,20,16,.04);
   --sh-lg:0 8px 32px rgba(28,20,16,.1), 0 2px 8px rgba(28,20,16,.06);
@@ -28,7 +28,7 @@
 
 /* ── Reset ─────────────────────────────────────────────────────────────── */
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;font-size:16px}
+html{scroll-behavior:smooth;font-size:17px}
 body{background:var(--cream);font-family:var(--sans);color:var(--ink);line-height:1.6;overflow-x:hidden}
 img{max-width:100%}
 a{color:inherit;text-decoration:none}
@@ -48,66 +48,66 @@ a{color:inherit;text-decoration:none}
 .hero-logo{display:flex;align-items:baseline;gap:2px;margin-bottom:32px}
 .hero-logo-text{font-family:var(--serif);font-size:22px;font-weight:400;color:#fff;letter-spacing:-.5px}
 .hero-logo-dot{width:6px;height:6px;background:var(--coral);border-radius:50%;margin-bottom:10px}
-.hero-tag{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:100px;padding:5px 14px;font-size:12px;color:rgba(255,255,255,.6);letter-spacing:.5px;text-transform:uppercase;font-weight:500;margin-bottom:20px}
+.hero-tag{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:100px;padding:5px 14px;font-size:13px;color:rgba(255,255,255,.6);letter-spacing:.5px;text-transform:uppercase;font-weight:500;margin-bottom:20px}
 .hero-tag-dot{width:6px;height:6px;background:var(--sage-m);border-radius:50%;flex-shrink:0}
 .hero-h1{font-family:var(--serif);font-size:clamp(36px,6vw,54px);font-weight:300;color:#fff;line-height:1.08;margin-bottom:8px;letter-spacing:-.5px}
 .hero-h1 em{font-style:italic;color:var(--coral)}
-.hero-sub{font-size:16px;color:rgba(255,255,255,.55);line-height:1.7;max-width:480px;margin-bottom:36px;font-weight:300}
+.hero-sub{font-size:17px;color:rgba(255,255,255,.55);line-height:1.7;max-width:480px;margin-bottom:36px;font-weight:300}
 .hero-pills{display:flex;flex-wrap:wrap;gap:10px}
-.hero-pill{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:9px 14px;font-size:13px;color:rgba(255,255,255,.75);font-weight:400}
-.hero-pill-ico{font-size:15px}
+.hero-pill{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:9px 14px;font-size:14px;color:rgba(255,255,255,.75);font-weight:400}
+.hero-pill-ico{font-size:16px}
 .hero-pill strong{color:#fff;font-weight:600}
-.hero-scroll{margin-top:44px;display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.3);font-size:12px;letter-spacing:.5px;text-transform:uppercase}
+.hero-scroll{margin-top:44px;display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.3);font-size:13px;letter-spacing:.5px;text-transform:uppercase}
 .hero-scroll-line{width:32px;height:1px;background:rgba(255,255,255,.2)}
 
 /* ── Steps nav ─────────────────────────────────────────────────────────── */
 .steps-nav{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
 .steps-nav-inner{display:flex;overflow-x:auto;scrollbar-width:none;max-width:720px;margin:0 auto}
 .steps-nav-inner::-webkit-scrollbar{display:none}
-.nav-item{display:flex;align-items:center;gap:8px;padding:14px 18px;font-size:12.5px;font-weight:500;color:var(--grey);border-bottom:2px solid transparent;white-space:nowrap;cursor:pointer;transition:all .2s;flex-shrink:0}
+.nav-item{display:flex;align-items:center;gap:8px;padding:14px 18px;font-size:13.5px;font-weight:500;color:var(--grey);border-bottom:2px solid transparent;white-space:nowrap;cursor:pointer;transition:all .2s;flex-shrink:0}
 .nav-item:hover{color:var(--ink)}
 .nav-item.active{color:var(--coral);border-bottom-color:var(--coral)}
-.nav-num{width:20px;height:20px;border-radius:50%;background:var(--grey-l);color:var(--grey);font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .2s}
+.nav-num{width:20px;height:20px;border-radius:50%;background:var(--grey-l);color:var(--grey);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .2s}
 .nav-item.active .nav-num{background:var(--coral);color:#fff}
 
 /* ── Section header ─────────────────────────────────────────────────────── */
 .sec-header{margin-bottom:32px}
-.sec-num{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--coral);margin-bottom:10px}
-.sec-num-badge{width:22px;height:22px;background:var(--coral);color:#fff;border-radius:50%;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.sec-num{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--coral);margin-bottom:10px}
+.sec-num-badge{width:22px;height:22px;background:var(--coral);color:#fff;border-radius:50%;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}
 .sec-h2{font-family:var(--serif);font-size:clamp(26px,4vw,34px);font-weight:400;line-height:1.15;color:var(--ink);letter-spacing:-.3px;margin-bottom:8px}
 .sec-h2 em{font-style:italic;color:var(--coral)}
-.sec-lead{font-size:15px;color:var(--grey);line-height:1.75;max-width:560px;font-weight:300}
+.sec-lead{font-size:16px;color:var(--grey);line-height:1.75;max-width:560px;font-weight:300}
 
 /* ── Step cards ─────────────────────────────────────────────────────────── */
 .steps-grid{display:flex;flex-direction:column;gap:3px;margin-bottom:32px}
 .step-card{display:flex;gap:16px;background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:18px 20px;transition:all .2s;cursor:default}
 .step-card:hover{border-color:var(--coral-m);box-shadow:var(--sh)}
 .step-left{display:flex;flex-direction:column;align-items:center;flex-shrink:0}
-.step-num{width:32px;height:32px;background:var(--coral);color:#fff;border-radius:50%;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.step-num{width:32px;height:32px;background:var(--coral);color:#fff;border-radius:50%;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .step-line{width:1px;flex:1;background:var(--border);margin:6px 0}
 .step-card:last-child .step-line{display:none}
 .step-emoji{font-size:22px;margin-top:2px}
 .step-body{flex:1}
-.step-title{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:4px;line-height:1.4}
-.step-desc{font-size:13.5px;color:var(--grey);line-height:1.65}
-.step-tag{display:inline-block;font-size:10px;font-weight:700;padding:2px 8px;border-radius:100px;letter-spacing:.3px;margin-bottom:6px}
+.step-title{font-size:16px;font-weight:600;color:var(--ink);margin-bottom:4px;line-height:1.4}
+.step-desc{font-size:14.5px;color:var(--grey);line-height:1.65}
+.step-tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:100px;letter-spacing:.3px;margin-bottom:6px}
 .t-day5{background:rgba(61,145,102,.12);color:var(--sage)}
 .t-trimestral{background:rgba(168,86,55,.12);color:var(--coral)}
 .t-siempre{background:rgba(37,99,235,.1);color:var(--blue)}
 
 /* ── Calendar strip ─────────────────────────────────────────────────────── */
 .calendar{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:20px;margin-bottom:32px}
-.calendar-title{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--grey);margin-bottom:14px}
+.calendar-title{font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--grey);margin-bottom:14px}
 .cal-months{display:grid;grid-template-columns:repeat(12,1fr);gap:3px}
 .cal-month{display:flex;flex-direction:column;align-items:center;gap:4px}
-.cal-label{font-size:9px;font-weight:700;letter-spacing:.3px;text-transform:uppercase;padding:5px 0;border-radius:4px;width:100%;text-align:center;transition:all .2s}
+.cal-label{font-size:10px;font-weight:700;letter-spacing:.3px;text-transform:uppercase;padding:5px 0;border-radius:4px;width:100%;text-align:center;transition:all .2s}
 .cal-label.normal{background:var(--grey-l);color:var(--grey)}
 .cal-label.quarter{background:var(--coral);color:#fff}
 .cal-label.renta{background:var(--sage);color:#fff}
 .cal-dot{width:6px;height:6px;background:var(--sage);border-radius:50%}
 .cal-day{font-size:7px;color:var(--sage);font-weight:700}
 .cal-legend{display:flex;align-items:center;gap:18px;margin-top:12px;padding-top:12px;border-top:1px solid var(--border)}
-.cal-leg-item{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--grey)}
+.cal-leg-item{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--grey)}
 .cal-leg-box{width:12px;height:12px;border-radius:2px}
 .cal-leg-dot{width:8px;height:8px;border-radius:50%;background:var(--sage)}
 
@@ -115,21 +115,21 @@ a{color:inherit;text-decoration:none}
 .drive-box{background:var(--sage-l);border:1px solid var(--sage-m);border-radius:var(--r);padding:24px;margin-bottom:32px}
 .drive-box-head{display:flex;align-items:center;gap:12px;margin-bottom:14px}
 .drive-box-ico{font-size:24px}
-.drive-box-title{font-size:16px;font-weight:600;color:var(--ink)}
-.drive-box-sub{font-size:13px;color:var(--sage);font-weight:500}
-.drive-box-body{font-size:14px;color:var(--ink2);line-height:1.7;margin-bottom:16px}
+.drive-box-title{font-size:17px;font-weight:600;color:var(--ink)}
+.drive-box-sub{font-size:14px;color:var(--sage);font-weight:500}
+.drive-box-body{font-size:15px;color:var(--ink2);line-height:1.7;margin-bottom:16px}
 .drive-path{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--sage-m);border-radius:var(--r-sm);padding:10px 14px;flex-wrap:wrap}
-.drive-folder{display:flex;align-items:center;gap:5px;font-size:12px;font-family:var(--mono);color:var(--sage);font-weight:500;background:var(--sage-l);padding:3px 8px;border-radius:4px}
-.drive-arrow{color:var(--grey-m);font-size:13px}
-.drive-tip{display:flex;align-items:flex-start;gap:10px;background:rgba(45,106,79,.07);border-radius:var(--r-sm);padding:12px;margin-top:14px;font-size:13px;color:var(--ink2);line-height:1.6}
+.drive-folder{display:flex;align-items:center;gap:5px;font-size:13px;font-family:var(--mono);color:var(--sage);font-weight:500;background:var(--sage-l);padding:3px 8px;border-radius:4px}
+.drive-arrow{color:var(--grey-m);font-size:14px}
+.drive-tip{display:flex;align-items:flex-start;gap:10px;background:rgba(45,106,79,.07);border-radius:var(--r-sm);padding:12px;margin-top:14px;font-size:14px;color:var(--ink2);line-height:1.6}
 
 /* ── Doc grid ─────────────────────────────────────────────────────────── */
 .doc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
 .doc-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:16px}
 .doc-card-ico{font-size:22px;margin-bottom:8px}
-.doc-card-title{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:4px}
-.doc-card-body{font-size:13px;color:var(--grey);line-height:1.6}
-.doc-tip{background:var(--gold-l);border:1px solid rgba(180,83,9,.15);border-radius:var(--r-sm);padding:14px;font-size:13.5px;color:var(--gold);line-height:1.65;display:flex;gap:10px}
+.doc-card-title{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.doc-card-body{font-size:14px;color:var(--grey);line-height:1.6}
+.doc-tip{background:var(--gold-l);border:1px solid rgba(180,83,9,.15);border-radius:var(--r-sm);padding:14px;font-size:14.5px;color:var(--gold);line-height:1.65;display:flex;gap:10px}
 
 /* ── Auth options ─────────────────────────────────────────────────────── */
 .auth-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}
@@ -137,30 +137,30 @@ a{color:inherit;text-decoration:none}
 .auth-card:hover{transform:translateY(-2px);box-shadow:var(--sh-lg)}
 .auth-card.rec{background:var(--coral-l);border:1.5px solid var(--coral-m)}
 .auth-card.opt{background:#fff;border:1px solid var(--border)}
-.auth-rec-badge{position:absolute;top:-1px;right:12px;background:var(--coral);color:#fff;font-size:9px;font-weight:700;letter-spacing:.5px;padding:3px 8px;border-radius:0 0 6px 6px}
+.auth-rec-badge{position:absolute;top:-1px;right:12px;background:var(--coral);color:#fff;font-size:10px;font-weight:700;letter-spacing:.5px;padding:3px 8px;border-radius:0 0 6px 6px}
 .auth-emoji{font-size:28px;margin-bottom:10px}
-.auth-letter{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--grey);margin-bottom:6px}
+.auth-letter{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--grey);margin-bottom:6px}
 .auth-card.rec .auth-letter{color:var(--coral)}
-.auth-title{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:6px}
-.auth-body{font-size:12.5px;color:var(--grey);line-height:1.6}
-.auth-note{background:var(--blue-l);border:1px solid rgba(37,99,235,.15);border-radius:var(--r-sm);padding:13px 16px;font-size:13.5px;color:#1e40af;line-height:1.65;display:flex;gap:10px}
+.auth-title{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.auth-body{font-size:13.5px;color:var(--grey);line-height:1.6}
+.auth-note{background:var(--blue-l);border:1px solid rgba(37,99,235,.15);border-radius:var(--r-sm);padding:13px 16px;font-size:14.5px;color:#1e40af;line-height:1.65;display:flex;gap:10px}
 
 /* ── Payment section ─────────────────────────────────────────────────────── */
 .pay-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
 .pay-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:16px}
 .pay-card-ico{font-size:20px;margin-bottom:8px}
-.pay-card-label{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--grey);margin-bottom:4px}
-.pay-card-value{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:4px}
-.pay-card-body{font-size:13px;color:var(--grey);line-height:1.6}
+.pay-card-label{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--grey);margin-bottom:4px}
+.pay-card-value{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.pay-card-body{font-size:14px;color:var(--grey);line-height:1.6}
 
 /* ── Plan table ─────────────────────────────────────────────────────────── */
 .plan-table{width:100%;border-collapse:collapse;border-radius:var(--r);overflow:hidden;border:1px solid var(--border);margin-bottom:12px}
-.plan-table th{background:var(--ink);color:#fff;font-size:11px;font-weight:600;padding:10px 14px;text-align:left;letter-spacing:.3px}
-.plan-table td{padding:10px 14px;font-size:13px;border-bottom:1px solid var(--border);vertical-align:middle}
+.plan-table th{background:var(--ink);color:#fff;font-size:12px;font-weight:600;padding:10px 14px;text-align:left;letter-spacing:.3px}
+.plan-table td{padding:10px 14px;font-size:14px;border-bottom:1px solid var(--border);vertical-align:middle}
 .plan-table tr:last-child td{border-bottom:none}
 .plan-table tr:nth-child(even) td{background:var(--grey-l)}
 .plan-table tr:nth-child(odd) td{background:#fff}
-.plan-price-cell{font-weight:700;color:var(--coral);font-size:15px;white-space:nowrap}
+.plan-price-cell{font-weight:700;color:var(--coral);font-size:16px;white-space:nowrap}
 .plan-name{font-weight:600;color:var(--ink)}
 
 /* ── Checklist ─────────────────────────────────────────────────────────── */
@@ -172,8 +172,8 @@ a{color:inherit;text-decoration:none}
 .check-item.done .check-desc{color:var(--grey)}
 .check-ico{font-size:22px;flex-shrink:0;margin-top:1px}
 .check-body{}
-.check-title{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:3px}
-.check-desc{font-size:13px;color:var(--grey);line-height:1.6}
+.check-title{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:3px}
+.check-desc{font-size:14px;color:var(--grey);line-height:1.6}
 
 /* ── Contact box ─────────────────────────────────────────────────────────── */
 .contact-box{background:var(--sage-l);border:1px solid var(--sage-m);border-radius:var(--r);padding:28px;margin-bottom:32px}
@@ -181,16 +181,16 @@ a{color:inherit;text-decoration:none}
 .contact-rows{display:flex;flex-direction:column;gap:12px}
 .contact-row{display:flex;align-items:center;gap:14px;background:#fff;border-radius:var(--r-sm);padding:13px 16px}
 .contact-row-ico{font-size:20px;flex-shrink:0}
-.contact-row-label{font-size:12px;font-weight:700;color:var(--sage);letter-spacing:.3px;text-transform:uppercase;margin-bottom:2px}
-.contact-row-value{font-size:14px;font-weight:600;color:var(--ink)}
-.contact-row-note{font-size:12px;color:var(--grey)}
+.contact-row-label{font-size:13px;font-weight:700;color:var(--sage);letter-spacing:.3px;text-transform:uppercase;margin-bottom:2px}
+.contact-row-value{font-size:15px;font-weight:600;color:var(--ink)}
+.contact-row-note{font-size:13px;color:var(--grey)}
 
 /* ── Footer ─────────────────────────────────────────────────────────────── */
 .footer{background:var(--ink);padding:40px 0;text-align:center}
 .footer-logo{font-family:var(--serif);font-size:20px;font-weight:400;color:#fff;margin-bottom:8px}
 .footer-logo span{color:var(--coral)}
-.footer-sub{font-size:13px;color:rgba(255,255,255,.4);margin-bottom:24px}
-.footer-final{font-size:14px;color:rgba(255,255,255,.6);line-height:1.75;max-width:420px;margin:0 auto}
+.footer-sub{font-size:14px;color:rgba(255,255,255,.4);margin-bottom:24px}
+.footer-final{font-size:15px;color:rgba(255,255,255,.6);line-height:1.75;max-width:420px;margin:0 auto}
 
 /* ── Divider ─────────────────────────────────────────────────────────────── */
 .divider{height:1px;background:var(--border);margin:48px 0}
@@ -341,7 +341,7 @@ a{color:inherit;text-decoration:none}
         <div class="cal-leg-item"><div class="cal-leg-box" style="background:var(--sage);border-radius:2px"></div>Renta — hasta el 30 de junio</div>
         <div class="cal-leg-item"><div class="cal-leg-dot"></div>Día 5 — nos mandas facturas</div>
       </div>
-      <p style="font-size:11.5px;color:var(--grey);margin-top:10px;line-height:1.6">⚠️ <strong>Enero es el mes más intenso:</strong> se presentan los modelos del 4T (303, 130) más los resúmenes anuales (390 IVA, 190 retenciones, 347 operaciones con terceros). Todo en plazo — tú no tienes que hacer nada.</p>
+      <p style="font-size:12.5px;color:var(--grey);margin-top:10px;line-height:1.6">⚠️ <strong>Enero es el mes más intenso:</strong> se presentan los modelos del 4T (303, 130) más los resúmenes anuales (390 IVA, 190 retenciones, 347 operaciones con terceros). Todo en plazo — tú no tienes que hacer nada.</p>
     </div>
   </div>
 </section>
@@ -400,7 +400,7 @@ a{color:inherit;text-decoration:none}
         Accedes a tu portal en portal.clavia.es y subes allí tus facturas, tickets y justificantes, desde el ordenador o desde el móvil. Quedan guardados en tu espacio privado y tu gestor los revisa desde allí. Sin emails con adjuntos, sin WhatsApps con 40 PDFs.
       </div>
       <div class="drive-tip">
-        <span style="font-size:17px;flex-shrink:0">📱</span>
+        <span style="font-size:18px;flex-shrink:0">📱</span>
         <span><strong>Consejo:</strong> puedes fotografiar un ticket y subirlo en segundos desde donde estés, sin esperar a llegar a casa.</span>
       </div>
     </div>
@@ -472,7 +472,7 @@ a{color:inherit;text-decoration:none}
     </div>
 
     <!-- Oferta de referencia para nuevas altas -->
-    <p style="font-size:11.5px;color:var(--grey);line-height:1.7;margin-bottom:12px">La siguiente oferta es solo para nuevas altas. Tu cuota y el alcance de tu encargo vigente no cambian y se rigen por el acuerdo que ya tienes con Clavia.</p>
+    <p style="font-size:12.5px;color:var(--grey);line-height:1.7;margin-bottom:12px">La siguiente oferta es solo para nuevas altas. Tu cuota y el alcance de tu encargo vigente no cambian y se rigen por el acuerdo que ya tienes con Clavia.</p>
     <table class="plan-table">
       <thead>
         <tr>
@@ -484,17 +484,17 @@ a{color:inherit;text-decoration:none}
       <tbody>
         <tr>
           <td class="plan-name">Completo</td>
-          <td class="plan-price-cell">49 € <span style="font-size:11px;color:var(--grey);font-weight:400">+ IVA</span></td>
-          <td style="font-size:12.5px;color:var(--grey)">Portal y asesor personal · Modelos aplicables · Hasta 75 documentos gestionados/trimestre en total entre facturas emitidas y recibidas, tickets y rectificativas; duplicados no cuentan</td>
+          <td class="plan-price-cell">49 € <span style="font-size:12px;color:var(--grey);font-weight:400">+ IVA</span></td>
+          <td style="font-size:13.5px;color:var(--grey)">Portal y asesor personal · Modelos aplicables · Hasta 75 documentos gestionados/trimestre en total entre facturas emitidas y recibidas, tickets y rectificativas; duplicados no cuentan</td>
         </tr>
         <tr>
           <td class="plan-name">Premium</td>
-          <td class="plan-price-cell">64 € <span style="font-size:11px;color:var(--grey);font-weight:400">+ IVA</span></td>
-          <td style="font-size:12.5px;color:var(--grey)">Portal y asesor personal · Modelos aplicables · Liquidaciones y cobros agrupados complejos con volumen y tareas definidos en una propuesta individual antes de firmar</td>
+          <td class="plan-price-cell">64 € <span style="font-size:12px;color:var(--grey);font-weight:400">+ IVA</span></td>
+          <td style="font-size:13.5px;color:var(--grey)">Portal y asesor personal · Modelos aplicables · Liquidaciones y cobros agrupados complejos con volumen y tareas definidos en una propuesta individual antes de firmar</td>
         </tr>
       </tbody>
     </table>
-    <p style="font-size:11.5px;color:var(--grey);line-height:1.7">
+    <p style="font-size:12.5px;color:var(--grey);line-height:1.7">
       La Declaración de la Renta y los requerimientos de la AEAT se presupuestan aparte según el caso. No se incluyen inspecciones formales, sanciones, recursos, reclamaciones, contencioso ni ejercicios anteriores.
     </p>
   </div>

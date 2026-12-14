@@ -11,7 +11,7 @@
     :root {
       --cream: #f0ede4; --panel: #ffffff; --ink: #19392f; --muted: #56695f;
       --line: rgba(25,57,47, .12); --lime: #3d9166;
-      --sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      --sans: NewsreaderClavia,Georgia,serif;
       --serif: "Fraunces", Georgia, serif;
     }
     * { box-sizing: border-box; }
@@ -22,15 +22,15 @@
     .main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 56px 24px; text-align: center; }
     .card { max-width: 520px; }
     h1 { font-family: var(--serif); font-size: clamp(34px, 5vw, 48px); font-weight: 500; margin: 0 0 16px; }
-    p { color: var(--muted); font-size: 16px; line-height: 1.6; margin: 0 0 8px; }
-    #status { margin-top: 24px; font-size: 12px; color: var(--muted); }
+    p { color: var(--muted); font-size: 17px; line-height: 1.6; margin: 0 0 8px; }
+    #status { margin-top: 24px; font-size: 13px; color: var(--muted); }
     .cookie-banner{position:fixed;bottom:0;left:0;right:0;background:#19392f;z-index:999;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:2px solid #a85637;transform:translateY(0);transition:transform .4s}
     .cookie-banner.hidden{transform:translateY(110%)}
-    .cookie-banner p{font-size:13px;color:rgba(255,255,255,.55);margin:0}
+    .cookie-banner p{font-size:14px;color:rgba(255,255,255,.55);margin:0}
     .cookie-banner a{color:#a85637}
     .cookie-btns{display:flex;gap:10px;flex-shrink:0}
-    .cb-accept{background:#a85637;color:#fff;border:none;padding:9px 20px;border-radius:5px;cursor:pointer;font-size:11px;letter-spacing:1px;font-family:var(--sans)}
-    .cb-reject{background:transparent;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.4);padding:9px 16px;border-radius:5px;cursor:pointer;font-size:11px;font-family:var(--sans)}
+    .cb-accept{background:#a85637;color:#fff;border:none;padding:9px 20px;border-radius:5px;cursor:pointer;font-size:12px;letter-spacing:1px;font-family:var(--sans)}
+    .cb-reject{background:transparent;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.4);padding:9px 16px;border-radius:5px;cursor:pointer;font-size:12px;font-family:var(--sans)}
   </style>
   <!--
     Initialise the shared tracker before loading Google. It records the visitor's

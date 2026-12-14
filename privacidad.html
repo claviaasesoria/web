@@ -22,8 +22,8 @@
   --grey:#56695f; --grey2:#8a9890;
   --line:rgba(25,57,47,.1); --line-inv:rgba(255,255,255,.12);
   --serif:'Fraunces',Georgia,serif;
-  --sans:'Plus Jakarta Sans',system-ui,sans-serif;
-  --mono:'JetBrains Mono',monospace;
+  --sans:NewsreaderClavia,Georgia,serif;
+  --mono:NewsreaderClavia,Georgia,serif;
   --r:8px; --rr:16px; --rrr:24px;
 }
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
@@ -47,9 +47,9 @@ nav.stuck{background:rgba(245,249,246,.92);backdrop-filter:blur(20px);border-bot
 .logo-text{font-family:var(--serif);font-size:22px;font-weight:500;color:var(--ink);letter-spacing:-.3px;line-height:1}
 .logo-dot{width:7px;height:7px;background:var(--sage);border-radius:50%;margin-bottom:12px;flex-shrink:0}
 .nav-links{display:flex;align-items:center;gap:32px;list-style:none}
-.nav-links a{font-size:14px;font-weight:500;color:var(--ink2);transition:color .2s}
+.nav-links a{font-size:15px;font-weight:500;color:var(--ink2);transition:color .2s}
 .nav-links a:hover{color:var(--ink)}
-.nav-cta{background:var(--coral);color:#fff;padding:10px 22px;border-radius:100px;font-size:14px;font-weight:700;transition:background .2s,transform .2s}
+.nav-cta{background:var(--coral);color:#fff;padding:10px 22px;border-radius:100px;font-size:15px;font-weight:700;transition:background .2s,transform .2s}
 .nav-cta:hover{background:var(--coral2);transform:translateY(-1px)}
 .ham{display:none;flex-direction:column;gap:5px;cursor:pointer}
 .ham span{display:block;width:22px;height:1.5px;background:var(--ink);border-radius:2px}
@@ -62,35 +62,35 @@ footer{background:var(--forest);padding:48px 0 32px;border-top:1px solid rgba(25
 .flogo{display:flex;align-items:center;gap:4px;margin-bottom:14px;text-decoration:none}
 .flogo-w{font-family:var(--serif);font-size:20px;color:#fff;font-weight:500;line-height:1}
 .flogo-d{width:6px;height:6px;background:var(--sage);border-radius:50%;margin-bottom:10px;flex-shrink:0}
-.ftag{font-size:13px;color:rgba(255,255,255,.35);line-height:1.6;max-width:200px}
-.fh{font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.25);margin-bottom:14px}
+.ftag{font-size:14px;color:rgba(255,255,255,.35);line-height:1.6;max-width:200px}
+.fh{font-family:var(--mono);font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.25);margin-bottom:14px}
 .fli{list-style:none;display:flex;flex-direction:column;gap:10px}
-.fli a{font-size:14px;color:rgba(255,255,255,.45);transition:color .2s}
+.fli a{font-size:15px;color:rgba(255,255,255,.45);transition:color .2s}
 .fli a:hover{color:rgba(255,255,255,.8)}
 .fbot{padding-top:24px;border-top:1px solid rgba(255,255,255,.06);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.fcp{font-size:13px;color:rgba(255,255,255,.25);font-family:var(--mono)}
+.fcp{font-size:14px;color:rgba(255,255,255,.25);font-family:var(--mono)}
 .fleg{display:flex;gap:24px}
-.fleg a{font-size:13px;color:rgba(255,255,255,.25);transition:color .2s}
+.fleg a{font-size:14px;color:rgba(255,255,255,.25);transition:color .2s}
 .fleg a:hover{color:rgba(255,255,255,.5)}
 .cookie-banner{position:fixed;bottom:0;left:0;right:0;background:var(--forest);z-index:999;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:2px solid var(--coral);transform:translateY(0);transition:transform .4s}
 .cookie-banner.hidden{transform:translateY(110%)}
-.cookie-banner p{font-size:13px;color:rgba(255,255,255,.55);margin:0}
+.cookie-banner p{font-size:14px;color:rgba(255,255,255,.55);margin:0}
 .cookie-banner a{color:var(--coral)}
 .cookie-btns{display:flex;gap:10px;flex-shrink:0}
-.cb-accept{background:var(--coral);color:#fff;border:none;padding:9px 20px;border-radius:5px;cursor:pointer;font-family:var(--mono);font-size:11px;letter-spacing:1px}
-.cb-reject{background:transparent;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.4);padding:9px 16px;border-radius:5px;cursor:pointer;font-family:var(--mono);font-size:11px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--sage);margin-bottom:20px}
+.cb-accept{background:var(--coral);color:#fff;border:none;padding:9px 20px;border-radius:5px;cursor:pointer;font-family:var(--mono);font-size:12px;letter-spacing:1px}
+.cb-reject{background:transparent;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.4);padding:9px 16px;border-radius:5px;cursor:pointer;font-family:var(--mono);font-size:12px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--sage);margin-bottom:20px}
 .eyebrow::before{content:'';width:20px;height:1.5px;background:var(--sage)}
 .legal-hero{background:var(--forest);padding:110px 40px 60px;text-align:center}
 .legal-hero h1{font-family:var(--serif);font-size:clamp(28px,3.5vw,44px);font-weight:400;color:#fff;line-height:1.05;margin-bottom:10px}
-.legal-hero p{font-size:13px;color:rgba(255,255,255,.3);font-family:var(--mono);letter-spacing:.5px}
+.legal-hero p{font-size:14px;color:rgba(255,255,255,.3);font-family:var(--mono);letter-spacing:.5px}
 .legal-body{max-width:780px;margin:0 auto;padding:72px 40px 100px}
 .legal-body h2{font-family:var(--serif);font-size:22px;font-weight:400;color:var(--forest);margin:40px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
 .legal-body h2:first-child{margin-top:0}
-.legal-body p{font-size:14.5px;color:var(--grey);line-height:1.85;margin-bottom:14px}
+.legal-body p{font-size:15.5px;color:var(--grey);line-height:1.85;margin-bottom:14px}
 .legal-body p strong{color:var(--forest)}
 .legal-body ul{margin:0 0 16px 20px}
-.legal-body li{font-size:14.5px;color:var(--grey);line-height:1.75;margin-bottom:6px}
+.legal-body li{font-size:15.5px;color:var(--grey);line-height:1.75;margin-bottom:6px}
 @media(max-width:600px){.legal-hero{padding:90px 20px 50px}.legal-body{padding:48px 20px 80px}}
 nav.nav-dark:not(.stuck) .logo-text{color:#fff!important}
 nav.nav-dark:not(.stuck) .nav-links a{color:rgba(255,255,255,.7)!important}
