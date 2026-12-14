@@ -167,6 +167,7 @@
                 <label for="acceptSpecialCategoryData">Doy mi <strong>consentimiento explícito</strong> para que Clavia trate el dato marcado arriba (víctima de terrorismo, discapacidad o víctima de violencia de género) con la única finalidad de tramitar la bonificación de cuota RETA correspondiente. Es un dato de categoría especial (art. 9 RGPD) y solo se usará para este fin.</label>
               </div>
             </div>
+            <div class="field full" id="scopeFieldWrap" style="display:none;margin-top:17px"><label for="agreedScope">Alcance acordado con Clavia <em>*</em></label><textarea id="agreedScope" maxlength="1500" placeholder="Plataformas con las que trabajas, cuántas liquidaciones recibes y cada cuánto, y qué tareas has acordado con Clavia…"></textarea><p class="field-note">Escribe lo que has pactado con Clavia por email. Clavia lo revisa antes de firmar y el servicio solo empieza cuando lo firma. Si aún no lo has acordado, <a href="/consulta/">cuéntanos tu operativa</a>.</p><p class="field-error">Describe el alcance acordado (mínimo 20 caracteres).</p></div>
             <div class="field" style="margin-top:17px"><label for="notes">Algo relevante que debamos saber</label><textarea id="notes" placeholder="Stock importado, facturación inmediata, domicilio comercial diferente, observaciones…"></textarea></div>
           </div>
           <div class="actions"><button class="btn secondary" data-prev>← Atrás</button><button class="btn primary" data-next>Ver revisión <span class="btn-arrow">→</span></button></div>
@@ -367,6 +368,9 @@
       const hasAlta = chosen().includes('alta');
       $('#retaSection').style.display = hasAlta ? '' : 'none';
       $('#startFieldWrap').style.display = hasAlta ? '' : 'none';
+      const hasPremium = chosen().includes('premium');
+      $('#scopeFieldWrap').style.display = hasPremium ? '' : 'none';
+      if(!hasPremium) $('#agreedScope').value = '';
     }
     function updateEpigraphsLimit(){
       const isCompleto = chosen().includes('completo') && !chosen().includes('premium');
@@ -397,6 +401,7 @@
       if(n===2)return ['#name','#nif','#birth','#email','#phone','#address'];
       if(n===3){
         const ids=['#workplace','#activity','#territory'];
+        if(chosen().includes('premium'))ids.push('#agreedScope');
         if(chosen().includes('alta'))ids.unshift('#start','#income','#mutua','#college','#iban');
         return ids;
       }
@@ -408,7 +413,7 @@
       ids.forEach(id=>{
         const el=$(id); if(!el)return;
         const v=(el.value||'').trim();
-        const invalid = id==='#email' ? !isEmailValid(v) : id==='#iban' ? !isIbanValid(v) : !v;
+        const invalid = id==='#email' ? !isEmailValid(v) : id==='#iban' ? !isIbanValid(v) : id==='#agreedScope' ? v.length<20 : !v;
         if(invalid){ setFieldError(el); ok=false; if(!firstInvalid)firstInvalid=el } else { clearFieldError(el) }
       });
       if(firstInvalid){ firstInvalid.closest('.field').scrollIntoView({behavior:'smooth',block:'center'}); firstInvalid.focus({preventScroll:true}) }
@@ -422,7 +427,7 @@
       const turnstileToken = value('[name="cf-turnstile-response"]','');
       if(!turnstileToken){ alert('Completa la verificación de seguridad antes de continuar.'); return; }
       const fields = ['start','name','nif','birth','email','phone','address','workplace','activity','territory',
-        'epigraphs','intra','viesRoi','monthlyDocs','notes','lastReta','flatRate','benefits','pluriactividad',
+        'epigraphs','intra','viesRoi','monthlyDocs','agreedScope','notes','lastReta','flatRate','benefits','pluriactividad',
         'income','clave','certificate','mutua','college','iban'];
       const checks = ['publicLocal','staff','rentedSpace','victimTerrorism','disability','victimGenderViolence',
         'acceptTerms','acceptAutonomo','acceptAltaInmediata','acceptSpecialCategoryData'];
@@ -454,7 +459,7 @@
         validateFinish();
       }
     }
-    $$('#name,#nif,#birth,#email,#phone,#address,#start,#workplace,#activity,#income,#mutua,#college,#iban').forEach(el=>el.addEventListener('input',()=>clearFieldError(el)));
+    $$('#name,#nif,#birth,#email,#phone,#address,#start,#workplace,#activity,#agreedScope,#income,#mutua,#college,#iban').forEach(el=>el.addEventListener('input',()=>clearFieldError(el)));
     $$('[data-next]').forEach(b=>b.addEventListener('click',()=>{
       if(page===1&&chosen().length===0){alert('Selecciona al menos un servicio para continuar.');return}
       if((page===2||page===3)&&!validatePage(page))return;
