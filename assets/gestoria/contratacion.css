@@ -1,0 +1,72 @@
+/* El formulario comparte papel, tinta, salvia y óxido con la portada. */
+body {
+  --canvas: var(--cream);
+  --surface: var(--cream2);
+  --ink-soft: var(--ink2);
+  --muted: var(--grey);
+  --lime: var(--sage);
+  --lime-dark: var(--ink);
+  --cyan: var(--cream3);
+  --cyan-ink: var(--forest);
+}
+
+.sidebar {
+  background: var(--cream2);
+  color: var(--ink);
+  border-right: 1px solid var(--line);
+}
+
+.sidebar .brand-word { font-size: 29px; }
+.side-title { margin-top: 40px; }
+.side-copy, .side-bottom, .side-bottom strong { color: var(--muted); }
+.side-bottom { border-color: var(--line); }
+.test-label, .save, .secure, .eyebrow::before, .note > svg { display: none; }
+.eyebrow { color: var(--coral); }
+
+.steps {
+  border-top: 1px solid var(--ink);
+  gap: 0;
+}
+
+.steps .step {
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  padding: 12px 0;
+}
+
+.steps .step.active, .steps .step.done {
+  background: transparent;
+  color: var(--ink);
+}
+
+.steps .step .step-n {
+  width: 24px;
+  height: auto;
+  display: inline-block;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--coral);
+}
+
+.panel { box-shadow: none; }
+.choice { background: var(--cream2); transition: border-color .2s, background .2s; }
+.choice:hover { border-color: var(--ink); transform: none; }
+.choice:has(input:checked) { background: var(--sage-l); border-color: var(--forest); }
+.choice:has(input:focus-visible) { outline: 2px solid var(--coral); outline-offset: 3px; }
+.choice input { opacity: 1; pointer-events: auto; margin: 0; width: 16px; height: 16px; accent-color: var(--forest); }
+.choice .choice-check { visibility: hidden; width: 16px; height: 16px; }
+.choice .choice-check::after { content: none; }
+
+.btn.primary { background: var(--forest); color: var(--cream); }
+.btn.primary:hover:not(:disabled) { background: var(--forest2); transform: none; }
+.btn.secondary { border-color: var(--line); }
+.note { background: var(--cream3); border-color: var(--line); }
+.bill { background: var(--forest); }
+.bill-help, .bill .tiny, .bill-total span { color: var(--cream3); }
+.summary-item { border-color: var(--line); }
+.summary-block h3, .legal-body h4 { color: var(--forest); }
+
+@media (max-width: 840px) {
+  .sidebar { border-right: 0; border-bottom: 1px solid var(--line); }
+}
