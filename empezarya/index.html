@@ -249,7 +249,7 @@
               <h4>9. Reclamaciones y jurisdicción</h4>
               <p>Los medios para presentar quejas y reclamaciones son info@clavia.es y la vía postal indicada en el punto 1. Para cualquier controversia derivada de esta hoja de encargo, ambas partes se someten a los juzgados y tribunales que legalmente correspondan, con referencia profesional en Valencia, sin perjuicio del derecho del cliente a acudir a plataformas de resolución extrajudicial de conflictos de consumo cuando le sea aplicable.</p>
             </div>
-            <div class="legal-actions"><button type="button" id="printTerms">Imprimir condiciones</button></div>
+            <div class="legal-actions" id="downloadTermsActions" hidden><a id="downloadTerms" download>Descargar condiciones (PDF)</a></div>
           </details>
 
           <div class="accept-group">
@@ -311,6 +311,14 @@
       $('#legalCompleto').style.display = hasCompleto ? '' : 'none';
       $('#legalPremium').style.display = hasPremium ? '' : 'none';
       const hasMonthly = hasCompleto||hasPremium;
+      const actions = $('#downloadTermsActions');
+      const download = $('#downloadTerms');
+      const pdf = hasAlta && hasCompleto ? 'hoja-encargo-alta-completo.pdf'
+        : hasAlta ? 'hoja-encargo-alta.pdf' : 'hoja-encargo-completo.pdf';
+      actions.hidden = !hasAny || requiresQuote();
+      actions.style.display = actions.hidden ? 'none' : '';
+      if(actions.hidden) download.removeAttribute('href');
+      else download.href = `/empezarya/${pdf}?v=20261214`;
       $('#legalDuration').style.display = hasMonthly ? '' : 'none';
       $('#legalMonthlyObligations').style.display = hasMonthly ? '' : 'none';
       $('#legalMonthlyAttention').style.display = hasMonthly ? '' : 'none';
@@ -453,7 +461,6 @@
     $$('#accept, #acceptTerms, #acceptAltaInmediata, #acceptAutonomo, #acceptSpecialCategoryData').forEach(el=>el.addEventListener('change',validateFinish));
     $$('#victimTerrorism, #disability, #victimGenderViolence').forEach(el=>el.addEventListener('change',updateSpecialCategoryConsentVisibility));
     $('#finish').addEventListener('click',startSignwellContract);
-    $('#printTerms').addEventListener('click',()=>window.print());
     $$('input[name="service"]').forEach(i=>i.addEventListener('change',()=>{if(i.value==='completo'&&i.checked)$('input[value="premium"]').checked=false;if(i.value==='premium'&&i.checked)$('input[value="completo"]').checked=false;updateAltaVisibility();updateEpigraphsLimit();updateMonthlyDocsLimit();validateFinish();}));
     $('#epigraphs').addEventListener('change',validateFinish);
     $('#monthlyDocs').addEventListener('change',validateFinish);
