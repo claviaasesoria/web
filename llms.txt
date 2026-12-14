@@ -16,7 +16,7 @@
 ## Servicios principales
 
 - Plan Completo: 49 EUR + IVA al mes. Asesor personal y portal incluidos; modelos 303, 130, 111, 115 y 349 y anuales 390, 190, 180 y 347 cuando procedan. Hasta 75 documentos gestionados al trimestre en total entre facturas emitidas y recibidas, tickets y rectificativas; los duplicados no cuentan otra vez.
-- Plan Premium: 64 EUR + IVA al mes como punto de partida para liquidaciones de plataformas y cobros agrupados complejos. Antes de firmar se pactan por escrito el volumen, las tareas y cualquier trabajo adicional: no hay cupo numérico Premium anunciado ni plantilla genérica de firma.
+- Plan Premium: 64 EUR + IVA al mes como cuota base para liquidaciones de plataformas y cobros agrupados complejos. Se firma desde la web: el cliente escribe en el campo obligatorio «Alcance acordado» lo pactado con Clavia; Clavia revisa ese alcance, rellena la cuota y firma en segundo lugar, y el servicio no empieza hasta esa firma. Si el alcance no encaja, Clavia no firma y contacta con el cliente. No hay cupo numérico Premium anunciado.
 - Superar el cupo de Completo exige revisión y presupuesto previos, sin recargo automático. La emisión delegada y tratamientos especiales se pactan aparte.
 - Declaración de la Renta y requerimientos de la AEAT: se presupuestan aparte según el caso.
 - Los planes Completo y Premium se preparan para nuevas altas. La cuota y el alcance de clientes ya contratados se rigen por su acuerdo individual.
