@@ -102,9 +102,9 @@
             <div class="choice-grid">
               <label class="choice"><input type="checkbox" name="service" value="alta" checked><span class="choice-check"></span><h3>Alta como autónomo/a</h3><p>Hacienda (036), RETA y revisión del encuadre inicial. Incluye ROI/VIES si procede.</p><div class="choice-price">49 € + IVA <span>· pago único</span></div></label>
               <label class="choice"><input type="checkbox" name="service" value="completo"><span class="choice-check"></span><h3>Plan Completo</h3><p>Asesor personal, portal y modelos aplicables. Hasta 75 documentos gestionados por trimestre, emitidas y recibidas juntas, tickets y rectificativas incluidos.</p><div class="choice-price">49 € + IVA <span>· / mes</span></div></label>
-              <label class="choice"><input type="checkbox" name="service" value="premium"><span class="choice-check"></span><h3>Plan Premium</h3><p>Asesor personal, portal y trabajo pactado para liquidaciones y cobros agrupados complejos. Requiere revisión y propuesta antes de firmar.</p><div class="choice-price">64 € + IVA <span>· / mes</span></div></label>
+              <label class="choice"><input type="checkbox" name="service" value="premium"><span class="choice-check"></span><h3>Plan Premium</h3><p>Asesor personal, portal y trabajo para liquidaciones y cobros agrupados complejos. En la hoja de encargo escribirás el alcance que has acordado con Clavia.</p><div class="choice-price">64 € + IVA <span>· / mes</span></div></label>
             </div>
-            <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 10v6m0-9h.01"/></svg><div><strong>El alta y la gestión mensual son servicios distintos.</strong> Premium, con o sin alta, necesita revisión individual antes de firmar. <a href="/consulta/">Cuéntanos tu operativa</a>.</div></div>
+            <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 10v6m0-9h.01"/></svg><div><strong>El alta y la gestión mensual son servicios distintos.</strong> Con Premium, en la hoja de encargo tendrás que escribir el alcance que has acordado con Clavia; Clavia lo revisa y firma después. Si aún no lo has acordado, <a href="/consulta/">cuéntanos tu operativa</a> antes.</div></div>
           </div>
           <div class="actions"><span></span><button class="btn primary" data-next>Continuar <span class="btn-arrow">→</span></button></div>
         </section>
@@ -180,7 +180,7 @@
             </div>
             <div class="bill"><div class="tiny">Resumen económico</div><div class="line-bill"></div><div id="billItems"></div><p class="bill-help" id="billHelp" style="margin-top:16px"></p></div>
           </div>
-          <div id="quoteNotice" class="note" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4m0 4h.01"/></svg><div><strong>Esta selección requiere propuesta individual.</strong> Premium y los casos fuera del alcance ordinario pasan primero por consulta, sin firma automática. <a href="/consulta/">Consultar mi caso</a>.</div></div>
+          <div id="quoteNotice" class="note" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4m0 4h.01"/></svg><div><strong>Esta selección requiere propuesta individual.</strong> Los casos fuera del alcance ordinario pasan primero por consulta, sin firma automática. <a href="/consulta/">Consultar mi caso</a>.</div></div>
           <div class="divider"></div>
           <div class="field-grid"><div class="field full"><label for="payment">Forma de cobro</label><input id="payment" value="Stripe, tanto para el alta como para la mensualidad" readonly><p class="field-note">El alta se cobra como pago puntual una vez tramitada; la cuota mensual se configura también con Stripe. Hoy no se realiza ningún cargo.</p></div></div>
 
@@ -211,8 +211,8 @@
               </div>
 
               <div id="legalPremium" style="display:none;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 14px">
-                <p style="font-weight:800;color:var(--ink);margin:0 0 8px">Plan Premium — 64 € + IVA / mes · sujeto a propuesta individual</p>
-                <p><strong>Alcance:</strong> asesor personal, portal, modelos 303, 130, 111, 115, 349 y anuales 390, 190, 180 y 347 cuando correspondan, y trabajo delimitado para liquidaciones y cobros agrupados complejos. Se acordarán por escrito plataformas, volumen y tareas antes de generar la hoja de encargo.</p>
+                <p style="font-weight:800;color:var(--ink);margin:0 0 8px">Plan Premium — 64 € + IVA / mes (cuota base)</p>
+                <p><strong>Alcance:</strong> asesor personal, portal, modelos 303, 130, 111, 115, 349 y anuales 390, 190, 180 y 347 cuando correspondan, y trabajo delimitado para liquidaciones y cobros agrupados complejos. Antes de firmar, escribirás en la hoja de encargo el alcance acordado con Clavia (plataformas, volumen y tareas); Clavia lo revisa y firma después, y el servicio solo empieza entonces.</p>
                 <p><strong>No incluido por defecto:</strong> la Renta, requerimientos AEAT, inspecciones, recursos, emisión delegada, OSS o tratamientos especiales de IVA. Se valoran aparte o se incorporan expresamente a la propuesta individual.</p>
                 <p><strong>Ámbito y limitaciones:</strong> solo para personas físicas autónomas o profesionales residentes fiscales en España sujetas al régimen general de IVA en Península y Baleares. Se excluyen sociedades, Canarias, Ceuta, Melilla, País Vasco y Navarra. No incluye gestión laboral de terceros; el modelo 111, cuando proceda, se limita al ámbito fiscal.</p>
               </div>
@@ -280,11 +280,11 @@
     function scopeRequiresQuote(){
       const services=chosen();
       const monthlyDocs=$('#monthlyDocs').value;
-      if(monthlyDocs!=='hasta75')return true;
       const hasCompleto=services.includes('completo');
       const hasPremium=services.includes('premium');
+      if(hasPremium)return false;
+      if(monthlyDocs!=='hasta75')return true;
       if(hasCompleto && monthlyDocs!=='hasta75')return true;
-      if(hasPremium)return true;
       return false;
     }
     function territoryRequiresReview(){return $('#territory').value !== 'peninsula_baleares_general_iva'}
@@ -296,7 +296,7 @@
       let lines=[];
       if(c.includes('alta')){lines.push({label:'Alta como autónomo/a',base:fmt(49),iva:fmt(49*0.21),total:fmt(49*1.21),suffix:'',when:'Se factura al completar el trámite en Hacienda y RETA'})}
       if(c.includes('completo')){lines.push({label:'Plan Completo · mensual',base:fmt(49),iva:fmt(49*0.21),total:fmt(49*1.21),suffix:'/mes',when:'Stripe · primer cobro al activarse el servicio'})}
-      if(c.includes('premium')){lines.push({label:'Plan Premium · mensual, sujeto a propuesta',base:fmt(64),iva:fmt(64*0.21),total:fmt(64*1.21),suffix:'/mes',when:'No hay firma automática: primero se acuerda el alcance'})}
+      if(c.includes('premium')){lines.push({label:'Plan Premium · mensual (cuota base)',base:fmt(64),iva:fmt(64*0.21),total:fmt(64*1.21),suffix:'/mes',when:'Stripe · primer cobro cuando Clavia firme tras revisar el alcance'})}
       if(lines.length===0)lines.push({label:'Sin servicio seleccionado',base:'—',iva:'',total:'',suffix:'',when:''});
       $('#billItems').innerHTML=lines.map(l=>`<div class="bill-row" style="flex-direction:column;align-items:flex-start;gap:4px;padding:12px 0"><div style="display:flex;justify-content:space-between;width:100%"><span>${l.label}</span><b style="color:#fff;font-weight:800">${l.base}${l.suffix} <span style="font-weight:500;color:#9aa8b2">+ IVA</span></b></div>${l.total?`<div style="display:flex;justify-content:space-between;width:100%;font-size:12px;color:#8ba79a"><span>IVA (${l.iva})</span><span>Total: ${l.total}${l.suffix}</span></div>`:''}${l.when?`<span style="font-size:11px;color:#8ba79a">${l.when}</span>`:''}</div>`).join('');
       $('#billHelp').textContent = 'Hoy no se realiza ningún cargo. Cada importe se cobra por separado, en el momento indicado.';
@@ -314,7 +314,9 @@
       const hasMonthly = hasCompleto||hasPremium;
       const actions = $('#downloadTermsActions');
       const download = $('#downloadTerms');
-      const pdf = hasAlta && hasCompleto ? 'hoja-encargo-alta-completo.pdf'
+      const pdf = hasAlta && hasPremium ? 'hoja-encargo-alta-premium.pdf'
+        : hasPremium ? 'hoja-encargo-premium.pdf'
+        : hasAlta && hasCompleto ? 'hoja-encargo-alta-completo.pdf'
         : hasAlta ? 'hoja-encargo-alta.pdf' : 'hoja-encargo-completo.pdf';
       actions.hidden = !hasAny || requiresQuote();
       actions.style.display = actions.hidden ? 'none' : '';
