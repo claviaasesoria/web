@@ -76,6 +76,11 @@ No. La Declaración de la Renta se presupuesta aparte desde 65 EUR + IVA, según
 - [Modelo 115 de retenciones del alquiler](https://clavia.es/modelo-115-autonomos)
 - [Recargo de equivalencia](https://clavia.es/recargo-equivalencia-autonomos)
 - [Calculadora de IVA e IRPF trimestral para autónomos](https://clavia.es/calculadora-iva-irpf-autonomos): simulación local gratuita de 303, 130 y anticipos del REDA, con reglas diferenciadas 2026–2027 y fuentes oficiales.
+- [Cuentas de fondeo: impuestos en España 2027](https://clavia.es/blog/impuestos-cuentas-fondeo-espana-2027): Cómo declarar payouts de prop firms en España: IRPF, alta de autónomo, IVA, ROI, gastos de challenges y un ejemplo de impuestos trimestrales para 2027.
+- [Alta de autónomo para traders de cuentas fondeadas](https://clavia.es/blog/autonomo-trader-cuentas-fondeo): Cuándo darse de alta como autónomo si cobras payouts de cuentas fondeadas: modelo 036, RETA, epígrafe IAE, habitualidad y primer cobro en España.
+- [IVA, ROI y facturas de traders financiados](https://clavia.es/blog/iva-roi-facturas-traders-fondeo): Cómo facturar payouts a prop firms de la UE y de terceros países, declarar el IVA de challenges, tramitar el ROI y cumplimentar los modelos 303 y 349.
+- [Gastos deducibles de challenges y resets](https://clavia.es/blog/gastos-challenges-cuentas-fondeo): Cuándo deducir challenges, resets y comisiones de cuentas de fondeo en España, cómo declarar su IVA y cómo contabilizar los reembolsos con ejemplos.
+- [Payouts por Wise, divisas y modelo 720](https://clavia.es/blog/payouts-wise-traders-modelo-720): ¿Cobras payouts de cuentas de fondeo por Wise? Aprende a declarar los ingresos en euros, justificar comisiones y comprobar si debes presentar el modelo 720.
 - [Factura de un músico por un concierto: IVA del 10% o del 21%](https://clavia.es/blog/factura-musico-concierto-iva-irpf): caso ficticio con desglose numérico, límites y fuentes oficiales.
 - [Creadores de contenido: declarar cobros netos y comisiones de plataformas](https://clavia.es/blog/creador-contenido-comisiones-plataformas-iva): caso ficticio con desglose numérico, límites y fuentes oficiales.
 - [Facturar a empresas de Alemania y Estados Unidos desde España](https://clavia.es/blog/facturar-empresa-alemania-estados-unidos-autonomo): caso ficticio con desglose numérico, límites y fuentes oficiales.
