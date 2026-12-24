@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
   <title>¡Recibido! · Clavia</title>
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261213-1">
   <link rel="preload" href="/assets/gestoria/logo/typefaces/05.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,8 +38,30 @@
     Initialise the shared tracker before loading Google. It records the visitor's
     Consent Mode choice first, then configures GA4 and Google Ads.
   -->
-  <script src="/assets/clavia-tracking.js?v=20261224-1"></script>
-  <script>window.ClaviaTracking.init();</script>
+  <script src="/assets/clavia-ga4-lead.js?v=20261224-3"></script>
+  <script>
+    // A cached pre-update form may still navigate with its confirmation pair.
+    // Scrub before analytics loads; preserve only the existing first-party
+    // confirmation attempt. A direct, repeated or legacy URL never emits a lead.
+    (() => {
+      const params = new URLSearchParams(window.location.search);
+      const leadId = params.get("lead_id");
+      const token = params.get("conversion_token");
+      if (window.location.search || window.location.hash) {
+        try { window.history.replaceState(null, "", window.location.pathname); } catch (_) {}
+      }
+      if (leadId && token && window.ClaviaLeadMeasurement) {
+        window.ClaviaLeadMeasurement.confirm(200, leadId, token);
+      }
+    })();
+  </script>
+  <script src="/assets/clavia-tracking.js?v=20261224-3"></script>
+  <script>
+    // Fail closed rather than let Google see an unsanitized legacy URL.
+    if (!window.location.search && !window.location.hash) {
+      window.ClaviaTracking.init({allowEnhancedConversions:false});
+    }
+  </script>
 <link rel="stylesheet" href="/assets/gestoria/tema-nuevo.css">
 <link rel="stylesheet" href="/assets/gestoria/site-shell.css?v=20261214">
 </head>
@@ -73,7 +96,7 @@
   function acceptCookies(){
     localStorage.setItem('clavia_consent','accepted');
     document.getElementById('cookieBanner').classList.add('hidden');
-    if(typeof gtag==='function') gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});
+    if(typeof gtag==='function') gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'denied',ad_personalization:'granted'});
   }
   function rejectCookies(){
     localStorage.setItem('clavia_consent','rejected');
@@ -84,41 +107,7 @@
   </script>
 
   <script>
-    const CONFIRM_ENDPOINT = "https://clavia-leads-api.noisy-sea-21c2.workers.dev/api/leads/confirm";
-    const CONVERSION_SEND_TO = "AW-17976955492/2yR3CIi4m-gcEOSkivxC";
-    const statusEl = document.getElementById("status");
-
-    (async () => {
-      const params = new URLSearchParams(window.location.search);
-      const leadId = params.get("lead_id");
-      const conversionToken = params.get("conversion_token");
-
-      // The requested conversion point is the displayed thank-you page itself.
-      // Do not depend on URL parameters or a network round-trip: a completed
-      // navigation here must always emit the Google Ads conversion event.
-      gtag("event", "conversion", { send_to: CONVERSION_SEND_TO });
-      statusEl.textContent = "Confirmado.";
-
-      // Best-effort follow-up call: dedupe on the server side and, when possible,
-      // attach Enhanced Conversions user data (hashed) to the same conversion via
-      // gtag('set','user_data', ...) before any further hits on this page load.
-      if (leadId && conversionToken) {
-        try {
-          const response = await fetch(CONFIRM_ENDPOINT, {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ lead_id: leadId, conversion_token: conversionToken })
-          });
-          const data = await response.json();
-          const attribution = window.ClaviaTracking.attribution();
-          if (data.user_data && attribution.ad_user_data_consent === "granted") {
-            gtag("set", "user_data", data.user_data);
-          }
-        } catch (error) {
-          // Silent by design: the conversion already fired above regardless.
-        }
-      }
-    })();
+    document.getElementById("status").textContent = "Confirmado.";
   </script>
 <script src="/assets/gestoria/site-shell.js?v=20261214" defer></script>
 </body>

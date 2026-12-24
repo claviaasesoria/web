@@ -104,9 +104,9 @@
     .cb-reject{background:transparent;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.4);padding:9px 16px;border-radius:5px;cursor:pointer;font-size:12px;font-family:var(--sans)}
   </style>
   <!-- El tracker conserva atribución de Google/UTM sin disparar conversiones aquí. -->
-  <script src="/assets/clavia-tracking.js?v=20261224-1"></script>
-  <script src="/assets/clavia-ga4-lead.js?v=20261224-1"></script>
-  <script>ClaviaTracking.init({trackClicks:true})</script>
+  <script src="/assets/clavia-tracking.js?v=20261224-3"></script>
+  <script src="/assets/clavia-ga4-lead.js?v=20261224-3"></script>
+  <script>ClaviaTracking.init({trackClicks:true,allowEnhancedConversions:false})</script>
 <link rel="stylesheet" href="/assets/gestoria/tema-nuevo.css">
 <link rel="stylesheet" href="/assets/gestoria/site-shell.css?v=20261214">
 </head>
@@ -185,7 +185,7 @@
   function acceptCookies(){
     localStorage.setItem('clavia_consent','accepted');
     document.getElementById('cookieBanner').classList.add('hidden');
-    if(typeof gtag==='function') gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});
+    if(typeof gtag==='function') gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'denied',ad_personalization:'granted'});
   }
   function rejectCookies(){
     localStorage.setItem('clavia_consent','rejected');
@@ -213,9 +213,13 @@
       if (button.disabled || !form.reportValidity()) return;
 
       const formData = new FormData(form);
-      const attribution = (window.ClaviaTracking && window.ClaviaTracking.attribution)
-        ? window.ClaviaTracking.attribution()
-        : { lead_source: "consulta_directa" };
+      const attribution = Object.assign(
+        {},
+        (window.ClaviaTracking && window.ClaviaTracking.attribution)
+          ? window.ClaviaTracking.attribution()
+          : { lead_source: "consulta_directa" },
+        { ad_user_data_consent: "denied" }
+      );
 
       const payload = {
         diagnostic: false,
@@ -242,17 +246,22 @@
         if (response.status !== 201 && response.status !== 200) {
           throw new Error(data.error || "No se pudo enviar tu consulta.");
         }
-        // Only a successful Worker response can create a GA4 lead. Reporting is
-        // consent-gated, dedicated to GA4, and must never disrupt the form.
+        // Only an accepted Worker result can produce a conversion. GA4 and Ads
+        // report independently, with consent and dedupe; first-party confirmation
+        // is separate and never supplies Google with contact data or identifiers.
         if (window.ClaviaLeadMeasurement) {
-          try { await window.ClaviaLeadMeasurement.report(response.status, data.lead_id); } catch (_) {}
+          const measurement = window.ClaviaLeadMeasurement;
+          try {
+            await Promise.allSettled([
+              Promise.resolve().then(() => measurement.report(response.status, data.lead_id)),
+              Promise.resolve().then(() => measurement.reportAds ? measurement.reportAds(response.status, data.lead_id) : false),
+              Promise.resolve().then(() => measurement.confirm ? measurement.confirm(response.status, data.lead_id, data.conversion_token) : false)
+            ]);
+          } catch (_) { /* A measurement failure must not block the confirmation page. */ }
         }
-        // The form navigates only after a successful Worker response. The thank-you
-        // page confirms the lead and records the Google Ads conversion.
-        const params = new URLSearchParams();
-        params.set("lead_id", data.lead_id);
-        if (data.conversion_token) params.set("conversion_token", data.conversion_token);
-        window.location.href = `gracias.html?${params.toString()}`;
+        // Do not put lead identifiers or confirmation tokens in browser history,
+        // referral URLs, Google page views or analytics.
+        window.location.href = "gracias.html";
       } catch (error) {
         showResult("error", error.message || "Error de red. Inténtalo de nuevo.");
         button.disabled = false;

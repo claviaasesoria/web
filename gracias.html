@@ -4,22 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
 <title>¡Recibido! · Clavia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><circle cx='256' cy='256' r='256' fill='%23f0ede4'/><text x='258' y='348' font-family='Georgia,serif' font-size='310' fill='%2319392f' text-anchor='middle'>c</text><circle cx='368' cy='118' r='44' fill='%233D9166'/></svg>">
 <link rel="preload" href="/assets/gestoria/logo/typefaces/05.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/gestoria/logo/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
 
-<!-- GA4 + conversiones: Consent Mode v2 -->
+<!-- Página de agradecimiento legacy: visita analítica, nunca conversión. -->
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 var _cv=localStorage.getItem('clavia_consent')==='accepted';
-gtag('consent','default',_cv?{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'}:{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});
-gtag('set','url_passthrough',true);
-(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-JMYYM5NKN8';document.head.appendChild(s)})();
-gtag('js',new Date());gtag('config','G-JMYYM5NKN8');gtag('config','AW-17976955492',{'allow_enhanced_conversions':true});
-gtag('event','generate_lead',{event_category:'Lead',event_label:'Formulario Web',value:1});
-gtag('event','lead2_gracias',{event_category:'Lead',event_label:'Formulario Tally',value:1});
-gtag('event','conversion',{send_to:'AW-17976955492/2yR3CIi4m-gcEOSkivxC'});
+gtag('consent','default',_cv?{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'denied',ad_personalization:'granted'}:{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});
+try{if(window.location.search||window.location.hash)window.history.replaceState(null,'',window.location.pathname)}catch(_){}
+if(!window.location.search&&!window.location.hash){
+  gtag('set','url_passthrough',true);
+  gtag('set','user_data',{});
+  (function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-JMYYM5NKN8';document.head.appendChild(s)})();
+  gtag('js',new Date());gtag('config','G-JMYYM5NKN8');gtag('config','AW-17976955492',{'allow_enhanced_conversions':false});
+}
 </script>
 
 <style>
@@ -194,7 +196,7 @@ nav{padding:18px 0;border-bottom:1px solid var(--line);background:var(--cream)}
 function acceptCookies(){
   localStorage.setItem('clavia_consent','accepted');
   document.getElementById('cookieBanner').classList.add('hidden');
-  gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});
+  gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'denied',ad_personalization:'granted'});
 }
 function rejectCookies(){
   localStorage.setItem('clavia_consent','rejected');

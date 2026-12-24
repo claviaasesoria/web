@@ -13,6 +13,9 @@
   var GA_ID = 'G-JMYYM5NKN8';
   var ADS_ID = 'AW-17976955492';
   var ATTRIBUTION_TTL_MS = 30 * 24 * 60 * 60 * 1000;
+  // Consultation and its confirmation pages opt out of all Google UPD. A
+  // subsequent init() on the same page must not reverse the opt-out.
+  var allowEnhancedConversions = true;
 
   function parseStored(){
     try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); }
@@ -122,7 +125,7 @@
     } catch(e){}
     stored.first_referrer = externalReferrer(stored.first_referrer);
     stored.source_inferred = inferSource(stored);
-    stored.ad_user_data_consent = 'granted';
+    stored.ad_user_data_consent = allowEnhancedConversions ? 'granted' : 'denied';
     stored.ad_personalization_consent = 'granted';
     return clean(stored);
   }
@@ -168,7 +171,7 @@
       gtag('consent','default', granted ? {
         analytics_storage:'granted',
         ad_storage:'granted',
-        ad_user_data:'granted',
+        ad_user_data:allowEnhancedConversions ? 'granted' : 'denied',
         ad_personalization:'granted'
       } : {
         analytics_storage:'denied',
@@ -179,6 +182,12 @@
       });
       gtag('set', 'url_passthrough', true);
       window.__claviaConsentDefault = true;
+    }
+    if(!allowEnhancedConversions){
+      // Deny advertiser use of contact data even when storage is consented;
+      // clear any tag-wide UPD before the Google script/configuration runs.
+      gtag('consent','update',{ad_user_data:'denied'});
+      gtag('set','user_data',{});
     }
     if(!document.querySelector('script[src*="googletagmanager.com/gtag/js?id=' + GA_ID + '"]')){
       var script = document.createElement('script');
@@ -194,7 +203,7 @@
     [GA_ID, ADS_ID].forEach(function(id){
       if(!window.__claviaConfiguredIds[id]){
         if(id === ADS_ID){
-          gtag('config', id, {'allow_enhanced_conversions': true});
+          gtag('config', id, {'allow_enhanced_conversions': allowEnhancedConversions});
         } else {
           gtag('config', id);
         }
@@ -204,7 +213,7 @@
   }
 
   function track(name, params){
-    if(typeof window.gtag === 'function') gtag('event', name, params || {});
+    if(typeof window.gtag === 'function') gtag('event', name, allowEnhancedConversions ? (params || {}) : Object.assign({}, params || {}, {user_data:{}}));
   }
 
   function trackClicks(){
@@ -237,6 +246,7 @@
   var consentListenerAdded = false;
   function init(options){
     options = options || {};
+    if(options.allowEnhancedConversions === false) allowEnhancedConversions = false;
     saveAttribution();
     if(options.gtag !== false) ensureGtag();
     if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded',decorateLinks,{once:true});
