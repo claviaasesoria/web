@@ -8,6 +8,7 @@
 - [Sobre Clavia](https://clavia.es/sobre-clavia): historia, criterios de trabajo y especialización.
 - [Juan Redondo](https://clavia.es/autor/juan-redondo): responsable de Clavia y autor de sus contenidos fiscales.
 - [Criterios editoriales](https://clavia.es/criterios-editoriales): fuentes oficiales, revisión, límites y política de correcciones.
+- [Portal fiscal de clientes](https://clavia.es/portal-fiscal-autonomos): demostración pública con datos ficticios, herramienta de emisión, gastos, contabilidad y modelos revisados incluidos en la cuota de gestoría. El espacio privado requiere identificación; no es una suscripción SaaS independiente.
 - [Guías fiscales para autónomos](https://clavia.es/guias-autonomos): mapa temático de altas, trimestres, facturación, Renta y Seguridad Social.
 - [Gestoría online para autónomos](https://clavia.es/autonomos): servicios, precios, alcance y preguntas frecuentes.
 - [Gestoría para autónomos en Valencia](https://clavia.es/gestoria-autonomos-valencia): servicio local online para Valencia y su área metropolitana.
@@ -32,8 +33,8 @@ Los precios, condiciones y exclusiones vigentes deben comprobarse siempre en la 
 - [Freelances digitales](https://clavia.es/especialidades/freelances-digitales): diseñadores, programadores, copywriters, consultores digitales.
 - [Músicos y artistas](https://clavia.es/especialidades/musicos-artistas): cachets, derechos, retenciones artísticas, RETA.
 - [Influencers y creadores](https://clavia.es/especialidades/influencers): plataformas, DAC7, colaboraciones, ingresos mixtos.
-- [Autónomos con clientes extranjeros — UE y extracomunitarios](https://clavia.es/especialidades/nomadas-digitales): IVA intracomunitario, ISP extracomunitario, Modelo 349, divisas.
-- [Autónomos con clientes en Latinoamérica](https://clavia.es/especialidades/clientes-latinoamerica): Chile, México, Colombia, Argentina. Sin IVA, sin Modelo 349, convenio de doble imposición, certificado de residencia fiscal.
+- [Autónomos con clientes extranjeros — UE y extracomunitarios](https://clavia.es/especialidades/nomadas-digitales): IVA según localización, ROI/VIES, Modelo 349 cuando proceda y divisas.
+- [Autónomos con clientes en Latinoamérica](https://clavia.es/especialidades/clientes-latinoamerica): Chile, México, Colombia, Argentina. IVA según reglas de localización, convenios y certificado de residencia fiscal; no aplicar reglas absolutas sobre retención en origen.
 
 ## Perfiles habituales de clientes
 
@@ -48,13 +49,13 @@ Los precios, condiciones y exclusiones vigentes deben comprobarse siempre en la 
 ## Preguntas frecuentes que Clavia responde
 
 **¿Tengo que cobrar IVA si facturo a una empresa en Chile, México o Colombia?**
-No. Los servicios B2B a empresas extracomunitarias no están sujetos a IVA español (art. 69.Uno.1º LIVA). La factura se emite sin IVA con mención expresa a dicho artículo. No hay Modelo 349 para estas operaciones (el 349 es solo para países de la UE).
+Por regla general, los servicios B2B a empresarios establecidos fuera de la UE no están sujetos a IVA español (art. 69.Uno.1º LIVA), salvo las reglas especiales aplicables. No procede Modelo 349 por esas operaciones.
 
 **¿Me pueden retener impuestos en origen si facturo desde España a Latinoamérica?**
-España tiene convenios de doble imposición (CDI) con Chile (2004), México (1994), Colombia (2008) y Argentina (2013), entre otros. Si eres residente fiscal en España y no tienes establecimiento permanente en el país del cliente, los ingresos tributan solo en España. Para que el cliente no aplique retención local, se necesita un Certificado de Residencia Fiscal expedido por la AEAT (gratuito). En Clavia ayudamos a obtenerlo y explicamos al cliente cómo usarlo.
+Depende del convenio vigente, del tipo de renta y de cada operación. El certificado de residencia acredita la residencia española y puede permitir beneficios del convenio, pero no elimina automáticamente toda retención. Revisar la posible deducción o devolución en origen y los límites legales. Convenios: Chile (BOE-A-2004-1897), México (BOE-A-1994-23743 y BOE-A-2017-7905), Colombia (BOE-A-2008-17209), Argentina (BOE-A-2014-373).
 
 **¿Qué modelos presenta un autónomo que factura solo a clientes extranjeros?**
-Modelo 303 (IVA trimestral, aunque la mayoría de ingresos sean sin IVA), Modelo 130 (IRPF fraccionado trimestral), y los resúmenes anuales 390, 190 y 347 si corresponde. El Modelo 349 solo si hay operaciones con empresas de la UE.
+Los modelos 303, 130, 390, 190 y 347 se presentan cuando existe obligación. El Modelo 349 procede para operaciones intracomunitarias declarables, con su periodicidad aplicable.
 
 **¿Cuánto cuesta darse de alta como autónomo en Clavia?**
 El alta en Hacienda (Modelo 036) y en la Seguridad Social (RETA) tiene un coste único de 49 EUR + IVA. La gestión mensual posterior parte de 49 EUR + IVA/mes (Plan Completo). No hay permanencia.

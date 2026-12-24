@@ -265,7 +265,7 @@
           <video class="portal-film-mobile" poster="/assets/gestoria/portal-demo-poster-mobile.webp" data-src="/assets/gestoria/portal-demo-film-mobile.mp4" width="1350" height="1800" muted loop playsinline preload="none" aria-label="Recorrido visual vertical del portal"></video>
         </div>
       </figure>
-      <div class="portal-outro"><p>Las funciones del portal están incluidas en tu cuota de gestoría. La emisión por ti no equivale a que Clavia prepare cada factura: el trabajo de emisión delegada, las liquidaciones y los casos especiales se delimitan en tu propuesta.</p><a class="inline-link" href="#precios">Ver los planes <span aria-hidden="true">↘︎</span></a></div>
+      <div class="portal-outro"><p>Las funciones del portal están incluidas en tu cuota de gestoría. La emisión por ti no equivale a que Clavia prepare cada factura: el trabajo de emisión delegada, las liquidaciones y los casos especiales se delimitan en tu propuesta.</p><div><a class="inline-link" href="/portal-fiscal-autonomos">Conoce el portal fiscal <span aria-hidden="true">↗︎</span></a><br><a class="inline-link" href="#precios">Ver los planes <span aria-hidden="true">↘︎</span></a></div></div>
     </div>
   </section>
 
@@ -335,5 +335,7 @@ function acceptCookies(){localStorage.setItem('clavia_consent','accepted');docum
 function rejectCookies(){localStorage.setItem('clavia_consent','rejected');document.getElementById('cookieBanner').classList.add('hidden');if(window.gtag)gtag('consent','update',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'})}
 if(localStorage.getItem('clavia_consent'))document.getElementById('cookieBanner').classList.add('hidden');
 </script>
+<script src="/assets/clavia-tracking.js?v=20261224-1"></script>
+<script>window.ClaviaTracking.init({gtag:false});</script>
 </body>
 </html>

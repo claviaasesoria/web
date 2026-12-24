@@ -75,18 +75,6 @@
   force = true
 
 [[redirects]]
-  from = "/especialidades"
-  to = "/especialidades/musicos-artistas"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/especialidades/"
-  to = "/especialidades/musicos-artistas"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/blog/retencion-irpf-facturas-autonomos.html"
   to = "/blog/retencion-irpf-facturas-autonomos"
   status = 301

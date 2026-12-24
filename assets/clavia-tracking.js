@@ -47,11 +47,27 @@
     });
   }
 
+  function consentGranted(){
+    return localStorage.getItem('clavia_consent') === 'accepted';
+  }
+
+  function externalReferrer(ref){
+    if(!ref) return '';
+    try {
+      var u = new URL(ref);
+      if(u.protocol !== 'http:' && u.protocol !== 'https:') return '';
+      var h = u.hostname.toLowerCase();
+      if(h === 'clavia.es' || h.endsWith('.clavia.es') || h === window.location.hostname.toLowerCase()) return '';
+      return ref;
+    } catch(e){ return ''; }
+  }
+
   function inferSource(data){
     if(data.gclid || data.gbraid || data.wbraid) return 'google_ads';
     if(data.utm_source || data.utm_medium) return [data.utm_source || 'unknown', data.utm_medium || 'unknown'].join('/');
-    var ref = data.first_referrer || document.referrer || '';
-    if(ref.indexOf('google.') !== -1) return 'google_organic_or_unknown';
+    // Never use the current document.referrer as a fallback for an existing first touch.
+    var ref = externalReferrer(data.first_referrer);
+    if(ref && /(^|\.)google\.[a-z.]+$/i.test(new URL(ref).hostname)) return 'google_organic_or_unknown';
     if(ref) {
       try { return 'referral:' + new URL(ref).hostname; }
       catch(e){ return 'referral'; }
@@ -68,6 +84,7 @@
   }
 
   function saveAttribution(){
+    if(!consentGranted()) return;
     var params = new URLSearchParams(window.location.search);
     var current = {};
     TRACKING_KEYS.forEach(function(key){
@@ -85,8 +102,9 @@
     var merged = Object.assign({}, stored, current);
     merged.clavia_session_id = stored.clavia_session_id || sessionId();
     merged.landing_page = stored.landing_page || window.location.pathname;
-    merged.landing_query = stored.landing_query || window.location.search;
-    merged.first_referrer = stored.first_referrer || document.referrer || '';
+    merged.landing_query = Object.prototype.hasOwnProperty.call(stored,'landing_query') ? stored.landing_query : window.location.search;
+    // Deliberately preserve an empty first referrer. A same-site navigation isn't acquisition.
+    merged.first_referrer = Object.prototype.hasOwnProperty.call(stored,'first_referrer') ? externalReferrer(stored.first_referrer) : externalReferrer(document.referrer);
     merged.captured_at = stored.captured_at || new Date().toISOString();
     merged.source_inferred = inferSource(merged);
     localStorage.setItem(STORAGE_KEY, JSON.stringify(merged));
@@ -94,25 +112,31 @@
   }
 
   function attribution(){
+    if(!consentGranted()) return {source_inferred:'consent_denied_or_unknown',ad_user_data_consent:'denied',ad_personalization_consent:'denied'};
+    // Consent may have been accepted after init, on this same page.
+    if(attributionExpired(parseStored())) saveAttribution();
     var stored = parseStored();
     try {
       var sessionStored = JSON.parse(sessionStorage.getItem(STORAGE_KEY) || '{}');
       stored = Object.assign({}, stored, sessionStored);
     } catch(e){}
-    var consentGranted = localStorage.getItem('clavia_consent') === 'accepted';
-    stored.ad_user_data_consent = consentGranted ? 'granted' : 'denied';
-    stored.ad_personalization_consent = consentGranted ? 'granted' : 'denied';
+    stored.first_referrer = externalReferrer(stored.first_referrer);
+    stored.source_inferred = inferSource(stored);
+    stored.ad_user_data_consent = 'granted';
+    stored.ad_personalization_consent = 'granted';
     return clean(stored);
   }
 
   function withTracking(url, extra){
     var data = attribution();
     var filtered = {};
-    META_KEYS.concat(TRACKING_KEYS).forEach(function(key){
-      if(data[key]) filtered[key] = data[key];
-    });
-    filtered.page_before_tally = window.location.pathname + window.location.search;
-    filtered.source_inferred = inferSource(Object.assign({}, data, filtered));
+    if(consentGranted()){
+      META_KEYS.concat(TRACKING_KEYS).forEach(function(key){
+        if(data[key]) filtered[key] = data[key];
+      });
+      filtered.page_before_tally = window.location.pathname + window.location.search;
+      filtered.source_inferred = inferSource(Object.assign({}, data, filtered));
+    }
     var merged = Object.assign({}, filtered, clean(extra || {}));
     var target;
     try { target = new URL(url, window.location.origin); }
@@ -124,6 +148,7 @@
   }
 
   function decorateLinks(){
+    if(!consentGranted()) return;
     var selector = [
       'a[href^="/empezar"]',
       'a[href^="/contratar"]',
@@ -209,11 +234,23 @@
     if(redirect) redirect.value = withTracking('https://clavia.es/gracias', {lead_source:'web3forms'});
   }
 
+  var consentListenerAdded = false;
   function init(options){
     options = options || {};
     saveAttribution();
     if(options.gtag !== false) ensureGtag();
-    decorateLinks();
+    if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded',decorateLinks,{once:true});
+    else decorateLinks();
+    if(!consentListenerAdded){
+      // Cookie-banner inline handlers update the preference before the click bubbles.
+      document.addEventListener('click',function(e){
+        if(e.target.closest && e.target.closest('#cookieBanner button, .cookie-banner button') && consentGranted()){
+          saveAttribution();
+          decorateLinks();
+        }
+      });
+      consentListenerAdded = true;
+    }
     if(options.trackClicks) trackClicks();
     if(options.formId) applyFormAttribution(options.formId);
   }
