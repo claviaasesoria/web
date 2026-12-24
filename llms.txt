@@ -75,6 +75,7 @@ No. La Declaración de la Renta se presupuesta aparte desde 65 EUR + IVA, según
 - [Modelo 349 de operaciones intracomunitarias](https://clavia.es/modelo-349-autonomos)
 - [Modelo 115 de retenciones del alquiler](https://clavia.es/modelo-115-autonomos)
 - [Recargo de equivalencia](https://clavia.es/recargo-equivalencia-autonomos)
+- [Novedades fiscales para autónomos 2027](https://clavia.es/blog/novedades-fiscales-autonomos-2027): RDL 43/2026 convalidado, régimen voluntario anual de IVA, pagos fraccionados del IRPF y medidas del cierre de 2026.
 - [Retenciones de IRPF en facturas](https://clavia.es/blog/retencion-irpf-facturas-autonomos)
 - [Gastos deducibles de autónomos](https://clavia.es/blog/gastos-deducibles-autonomos-2026)
 - [Cuánto cuesta ser autónomo](https://clavia.es/blog/cuanto-cuesta-ser-autonomo-2026)
