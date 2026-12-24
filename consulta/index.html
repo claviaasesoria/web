@@ -105,6 +105,7 @@
   </style>
   <!-- El tracker conserva atribución de Google/UTM sin disparar conversiones aquí. -->
   <script src="/assets/clavia-tracking.js?v=20261224-1"></script>
+  <script src="/assets/clavia-ga4-lead.js?v=20261224-1"></script>
   <script>ClaviaTracking.init({trackClicks:true})</script>
 <link rel="stylesheet" href="/assets/gestoria/tema-nuevo.css">
 <link rel="stylesheet" href="/assets/gestoria/site-shell.css?v=20261214">
@@ -209,7 +210,7 @@
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
       result.className = "result";
-      if (!form.reportValidity()) return;
+      if (button.disabled || !form.reportValidity()) return;
 
       const formData = new FormData(form);
       const attribution = (window.ClaviaTracking && window.ClaviaTracking.attribution)
@@ -240,6 +241,11 @@
         const data = await response.json();
         if (response.status !== 201 && response.status !== 200) {
           throw new Error(data.error || "No se pudo enviar tu consulta.");
+        }
+        // Only a successful Worker response can create a GA4 lead. Reporting is
+        // consent-gated, dedicated to GA4, and must never disrupt the form.
+        if (window.ClaviaLeadMeasurement) {
+          try { await window.ClaviaLeadMeasurement.report(response.status, data.lead_id); } catch (_) {}
         }
         // The form navigates only after a successful Worker response. The thank-you
         // page confirms the lead and records the Google Ads conversion.
