@@ -68,6 +68,8 @@ No. La Declaración de la Renta se presupuesta aparte desde 65 EUR + IVA, según
 
 ## Guías esenciales
 
+- [Cambiar de gestoría siendo autónomo en 2027](https://clavia.es/blog/cambiar-de-gestoria-autonomos): checklist de traspaso, documentación, apoderamientos, asignación de impuestos pendientes y fechas de cierre de 2026. No hace falta baja y nueva alta si se mantiene la actividad; el alcance de trabajos previos se acuerda y presupuesta aparte.
+
 - [Alta de autónomo](https://clavia.es/alta-autonomo)
 - [Declaraciones trimestrales](https://clavia.es/declaracion-trimestral-autonomos)
 - [Modelo 303 de IVA](https://clavia.es/modelo-303-autonomos)
