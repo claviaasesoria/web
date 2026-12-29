@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>¡Recibido! · Clavia</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261213-1">
+  <link rel="preload" href="/assets/gestoria/logo/typefaces/05.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/gestoria/logo/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    :root {
+      --cream: #f0ede4; --panel: #ffffff; --ink: #19392f; --muted: #56695f;
+      --line: rgba(25,57,47, .12); --lime: #3d9166;
+      --sans: NewsreaderClavia,Georgia,serif;
+      --serif: "Fraunces", Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; color: var(--ink); background: var(--cream); font-family: var(--sans); display: flex; flex-direction: column; }
+    .nav { height: 72px; border-bottom: 1px solid var(--line); display: flex; align-items: center; padding: 0 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 4px; font-family: var(--serif); font-size: 23px; color: var(--ink); text-decoration: none; }
+    .dot { width: 7px; height: 7px; border-radius: 999px; background: var(--lime); margin-bottom: 13px; }
+    .main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 56px 24px; text-align: center; }
+    .card { max-width: 520px; }
+    h1 { font-family: var(--serif); font-size: clamp(34px, 5vw, 48px); font-weight: 500; margin: 0 0 16px; }
+    p { color: var(--muted); font-size: 17px; line-height: 1.6; margin: 0 0 8px; }
+    #status { margin-top: 24px; font-size: 13px; color: var(--muted); }
+    .cookie-banner{position:fixed;bottom:0;left:0;right:0;background:#19392f;z-index:999;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:2px solid #a85637;transform:translateY(0);transition:transform .4s}
+    .cookie-banner.hidden{transform:translateY(110%)}
+    .cookie-banner p{font-size:14px;color:rgba(255,255,255,.55);margin:0}
+    .cookie-banner a{color:#a85637}
+    .cookie-btns{display:flex;gap:10px;flex-shrink:0}
+    .cb-accept{background:#a85637;color:#fff;border:none;padding:9px 20px;border-radius:5px;cursor:pointer;font-size:12px;letter-spacing:1px;font-family:var(--sans)}
+    .cb-reject{background:transparent;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.4);padding:9px 16px;border-radius:5px;cursor:pointer;font-size:12px;font-family:var(--sans)}
+  </style>
+  <!--
+    Initialise the shared tracker before loading Google. It records the visitor's
+    Consent Mode choice first, then configures GA4 and Google Ads.
+  -->
+  <script src="/assets/clavia-ga4-lead.js?v=20261224-3"></script>
+  <script>
+    // A cached pre-update form may still navigate with its confirmation pair.
+    // Scrub before analytics loads; preserve only the existing first-party
+    // confirmation attempt. A direct, repeated or legacy URL never emits a lead.
+    (() => {
+      const params = new URLSearchParams(window.location.search);
+      const leadId = params.get("lead_id");
+      const token = params.get("conversion_token");
+      if (window.location.search || window.location.hash) {
+        try { window.history.replaceState(null, "", window.location.pathname); } catch (_) {}
+      }
+      if (leadId && token && window.ClaviaLeadMeasurement) {
+        window.ClaviaLeadMeasurement.confirm(200, leadId, token);
+      }
+    })();
+  </script>
+  <script src="/assets/clavia-tracking.js?v=20261224-3"></script>
+  <script>
+    // Fail closed rather than let Google see an unsanitized legacy URL.
+    if (!window.location.search && !window.location.hash) {
+      window.ClaviaTracking.init({allowEnhancedConversions:false});
+    }
+  </script>
+<link rel="stylesheet" href="/assets/gestoria/tema-nuevo.css">
+<link rel="stylesheet" href="/assets/gestoria/site-shell.css?v=20261214">
+</head>
+<body>
+  <div class="sh-header" role="banner">
+  <div class="sh-inner">
+    <a class="sh-logo" href="/asesoria-fiscal-online/" aria-label="Clavia, volver a la asesoría"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a>
+    <div class="sh-desktop-nav" role="navigation" aria-label="Navegación principal"><a href="/asesoria-fiscal-online/#como-funciona">Cómo funciona</a><a href="/asesoria-fiscal-online/#portal-fiscal">El portal</a><a href="/asesoria-fiscal-online/#precios">Planes</a></div>
+    <a href="/asesoria-fiscal-online/consulta/" class="sh-action">Cuéntanos tu caso <span aria-hidden="true">↗︎</span></a>
+    <button class="sh-toggle" type="button" aria-controls="sh-mobile-nav" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
+  </div>
+  <div class="sh-mobile-nav" id="sh-mobile-nav" role="navigation" aria-label="Menú móvil" hidden><a href="/asesoria-fiscal-online/#como-funciona">Cómo funciona</a><a href="/asesoria-fiscal-online/#portal-fiscal">El portal</a><a href="/asesoria-fiscal-online/#precios">Planes</a><a href="/asesoria-fiscal-online/consulta/">Cuéntanos tu caso</a></div>
+</div>
+
+  <main class="main">
+    <div class="card">
+      <h1>¡Recibido!</h1>
+      <p>Hemos guardado tu consulta correctamente. Te responderemos por email o WhatsApp en horario laboral lo antes posible.</p>
+      <p>Si no ves nuestra respuesta, revisa las carpetas de spam o promociones y añade <a href="mailto:info@clavia.es">info@clavia.es</a> a tus contactos.</p>
+      <p>También puedes <a href="https://wa.me/34634450038" target="_blank" rel="noopener noreferrer">escribirnos por WhatsApp</a>.</p>
+      <p id="status"></p>
+    </div>
+  </main>
+
+  <div class="sh-footer" role="contentinfo"><div class="sh-footer-inner"><a class="sh-logo" href="/asesoria-fiscal-online/" aria-label="Clavia, volver a la asesoría"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a><div class="sh-footer-cols"><p>Despacho privado de asesoría fiscal y contable online.<br>Atención desde Valencia por email y WhatsApp.<br><a href="mailto:info@clavia.es">info@clavia.es</a></p><div><a href="/asesoria-fiscal-online/#como-funciona">Cómo funciona</a><a href="/asesoria-fiscal-online/#portal-fiscal">El portal</a><a href="/asesoria-fiscal-online/#precios">Planes</a></div><div><a href="/aviso-legal">Aviso legal</a><a href="/privacidad">Privacidad</a><a href="/cookies">Cookies</a><a href="/seguridad">Seguridad</a></div></div></div></div>
+<div class="cookie-banner" id="cookieBanner">
+    <p>Usamos cookies técnicas y analíticas para mejorar tu experiencia. <a href="/cookies">Política de cookies</a></p>
+    <div class="cookie-btns">
+      <button class="cb-reject" onclick="rejectCookies()">Solo necesarias</button>
+      <button class="cb-accept" onclick="acceptCookies()">Aceptar</button>
+    </div>
+  </div>
+  <script>
+  function acceptCookies(){
+    localStorage.setItem('clavia_consent','accepted');
+    document.getElementById('cookieBanner').classList.add('hidden');
+    if(typeof gtag==='function') gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'denied',ad_personalization:'granted'});
+  }
+  function rejectCookies(){
+    localStorage.setItem('clavia_consent','rejected');
+    document.getElementById('cookieBanner').classList.add('hidden');
+    if(typeof gtag==='function') gtag('consent','update',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+  }
+  if(localStorage.getItem('clavia_consent')) document.getElementById('cookieBanner').classList.add('hidden');
+  </script>
+
+  <script>
+    document.getElementById("status").textContent = "Confirmado.";
+  </script>
+<script src="/assets/gestoria/site-shell.js?v=20261214" defer></script>
+</body>
+</html>
