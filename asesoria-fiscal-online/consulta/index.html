@@ -114,11 +114,11 @@
   <div class="sh-header" role="banner">
   <div class="sh-inner">
     <a class="sh-logo" href="/asesoria-fiscal-online/" aria-label="Clavia, volver a la asesoría"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a>
-    <div class="sh-desktop-nav" role="navigation" aria-label="Navegación principal"><a href="/asesoria-fiscal-online/#como-funciona">Cómo funciona</a><a href="/asesoria-fiscal-online/#portal-fiscal">El portal</a><a href="/asesoria-fiscal-online/#precios">Planes</a></div>
+    <div class="sh-desktop-nav" role="navigation" aria-label="Navegación principal"><a href="/asesoria-fiscal-online/#proceso">Cómo funciona</a><a href="/asesoria-fiscal-online/#portal">El portal</a><a href="/asesoria-fiscal-online/#precios">Planes</a></div>
     <a href="/asesoria-fiscal-online/consulta/" class="sh-action">Cuéntanos tu caso <span aria-hidden="true">↗︎</span></a>
     <button class="sh-toggle" type="button" aria-controls="sh-mobile-nav" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
   </div>
-  <div class="sh-mobile-nav" id="sh-mobile-nav" role="navigation" aria-label="Menú móvil" hidden><a href="/asesoria-fiscal-online/#como-funciona">Cómo funciona</a><a href="/asesoria-fiscal-online/#portal-fiscal">El portal</a><a href="/asesoria-fiscal-online/#precios">Planes</a><a href="/asesoria-fiscal-online/consulta/">Cuéntanos tu caso</a></div>
+  <div class="sh-mobile-nav" id="sh-mobile-nav" role="navigation" aria-label="Menú móvil" hidden><a href="/asesoria-fiscal-online/#proceso">Cómo funciona</a><a href="/asesoria-fiscal-online/#portal">El portal</a><a href="/asesoria-fiscal-online/#precios">Planes</a><a href="/asesoria-fiscal-online/consulta/">Cuéntanos tu caso</a></div>
 </div>
 
   <main class="main">
@@ -154,6 +154,7 @@
             <select id="current_status" name="current_status" required>
               <option value="">Selecciona una opción</option>
               <option value="Ya soy autónomo">Ya soy autónomo</option>
+              <option value="Voy a darme de alta">Estoy planificando mi actividad</option>
               <option value="Solo necesito orientación">Solo necesito orientación</option>
             </select>
           </div>
@@ -172,7 +173,7 @@
     <p class="fineprint">Respondemos en horario laboral lo antes posible. Tus datos solo se usan para atender tu consulta.</p>
   </main>
 
-  <div class="sh-footer" role="contentinfo"><div class="sh-footer-inner"><a class="sh-logo" href="/asesoria-fiscal-online/" aria-label="Clavia, volver a la asesoría"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a><div class="sh-footer-cols"><p>Despacho privado de asesoría fiscal y contable online.<br>Atención desde Valencia por email y WhatsApp.<br><a href="mailto:info@clavia.es">info@clavia.es</a></p><div><a href="/asesoria-fiscal-online/#como-funciona">Cómo funciona</a><a href="/asesoria-fiscal-online/#portal-fiscal">El portal</a><a href="/asesoria-fiscal-online/#precios">Planes</a></div><div><a href="/aviso-legal">Aviso legal</a><a href="/privacidad">Privacidad</a><a href="/cookies">Cookies</a><a href="/seguridad">Seguridad</a></div></div></div></div>
+  <div class="sh-footer" role="contentinfo"><div class="sh-footer-inner"><a class="sh-logo" href="/asesoria-fiscal-online/" aria-label="Clavia, volver a la asesoría"><span>clavia</span><i class="sh-dot" aria-hidden="true"></i></a><div class="sh-footer-cols"><p>Despacho privado de asesoría fiscal y contable online.<br>Atención desde Valencia por email y WhatsApp.<br><a href="mailto:info@clavia.es">info@clavia.es</a></p><div><a href="/asesoria-fiscal-online/#proceso">Cómo funciona</a><a href="/asesoria-fiscal-online/#portal">El portal</a><a href="/asesoria-fiscal-online/#precios">Planes</a></div><div><a href="/aviso-legal">Aviso legal</a><a href="/privacidad">Privacidad</a><a href="/cookies">Cookies</a><a href="/seguridad">Seguridad</a></div></div></div></div>
 <div class="cookie-banner" id="cookieBanner">
     <p>Usamos cookies técnicas y analíticas para mejorar tu experiencia. <a href="/cookies">Política de cookies</a></p>
     <div class="cookie-btns">
@@ -246,15 +247,16 @@
           throw new Error(data.error || "No se pudo enviar tu consulta.");
         }
         // Only an accepted Worker result can produce a conversion. GA4 and Ads
-        // report independently, with consent and dedupe; first-party confirmation
+        // report independently, with consent and dedupe. A server-deduplicated lead
+        // never emits either event again, across sessions; first-party confirmation
         // is separate and never supplies Google with contact data or identifiers.
-        if (window.ClaviaLeadMeasurement) {
+        if (data.deduplicated !== true && window.ClaviaLeadMeasurement) {
           const measurement = window.ClaviaLeadMeasurement;
           try {
             await Promise.allSettled([
               Promise.resolve().then(() => measurement.report(response.status, data.lead_id)),
               Promise.resolve().then(() => measurement.reportAds ? measurement.reportAds(response.status, data.lead_id) : false),
-              Promise.resolve().then(() => measurement.confirm ? measurement.confirm(response.status, data.lead_id, data.conversion_token) : false)
+              Promise.resolve().then(() => measurement.confirm && data.conversion_token ? measurement.confirm(response.status, data.lead_id, data.conversion_token) : false)
             ]);
           } catch (_) { /* A measurement failure must not block the confirmation page. */ }
         }
