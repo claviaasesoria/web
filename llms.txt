@@ -88,6 +88,7 @@ No. La Declaración de la Renta se presupuesta aparte desde 65 EUR + IVA, según
 - [Factura de un músico por un concierto: IVA del 10% o del 21%](https://clavia.es/blog/factura-musico-concierto-iva-irpf): caso ficticio con desglose numérico, límites y fuentes oficiales.
 - [Creadores de contenido: declarar cobros netos y comisiones de plataformas](https://clavia.es/blog/creador-contenido-comisiones-plataformas-iva): caso ficticio con desglose numérico, límites y fuentes oficiales.
 - [Facturar a empresas de Alemania y Estados Unidos desde España](https://clavia.es/blog/facturar-empresa-alemania-estados-unidos-autonomo): caso ficticio con desglose numérico, límites y fuentes oficiales.
+- [Autónomo contractor en España: trabajar para una empresa extranjera en 2027](https://clavia.es/blog/autonomo-contractor-empresa-extranjera): actividad independiente, alta, fiscalidad de servicios B2B y ejemplo mensual de 3.000 EUR.
 - [Novedades fiscales para autónomos 2027](https://clavia.es/blog/novedades-fiscales-autonomos-2027): RDL 43/2026 convalidado, régimen voluntario anual de IVA, pagos fraccionados del IRPF y medidas del cierre de 2026.
 - [Retenciones de IRPF en facturas](https://clavia.es/blog/retencion-irpf-facturas-autonomos)
 - [Gastos deducibles de autónomos](https://clavia.es/blog/gastos-deducibles-autonomos-2026)
